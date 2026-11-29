@@ -1,128 +1,6 @@
 {
-  "updated_at": "2026-11-28T03:44:37",
+  "updated_at": "2026-11-29T02:50:20",
   "days": {
-    "2026-11-21": [
-      {
-        "name": "oovi",
-        "slug": "oovi",
-        "desc": "Your own team of AI on your desktop",
-        "desc_zh": "Your own team of AI on your desktop",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/oovi",
-        "product_link": "https://www.producthunt.com/r/p/1325665?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Omi CLI",
-        "slug": "omi-cli",
-        "desc": "AI coding agents that work while you're away.",
-        "desc_zh": "AI coding agents that work while you're away.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/omi-cli",
-        "product_link": "https://www.producthunt.com/r/p/1325043?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Resurf",
-        "slug": "resurf-2",
-        "desc": "Personal Knowledge Base & Bookmark Manager for Mac",
-        "desc_zh": "Personal Knowledge Base & Bookmark Manager for Mac",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/resurf-2",
-        "product_link": "https://www.producthunt.com/r/p/1325452?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Verge: Corner Controls",
-        "slug": "verge-corner-controls",
-        "desc": "Swipe a screen corner to set brightness, volume and more",
-        "desc_zh": "Swipe a screen corner to set brightness, volume and more",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/verge-corner-controls",
-        "product_link": "https://www.producthunt.com/r/p/1325261?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Spikely",
-        "slug": "spikely",
-        "desc": "Startup Metric Alerts for iPhone, Mac and Apple Watch",
-        "desc_zh": "Startup Metric Alerts for iPhone, Mac and Apple Watch",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/spikely",
-        "product_link": "https://www.producthunt.com/r/p/1325145?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tesla Self-Driving V15",
-        "slug": "tesla",
-        "desc": "Upgrading every part of the end-to-end driving network",
-        "desc_zh": "Upgrading every part of the end-to-end driving network",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tesla",
-        "product_link": "https://www.producthunt.com/r/p/1325852?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Chat with Work",
-        "slug": "chat-with-work",
-        "desc": "AI bots in Europe. They work. You decide.",
-        "desc_zh": "AI bots in Europe. They work. You decide.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/chat-with-work",
-        "product_link": "https://www.producthunt.com/r/p/1325086?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Letter Visitors",
-        "slug": "visitors",
-        "desc": "See website visitors on your website itself",
-        "desc_zh": "See website visitors on your website itself",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/visitors",
-        "product_link": "https://www.producthunt.com/r/p/1326030?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Jot",
-        "slug": "jot-15",
-        "desc": "One key for everything you do with text",
-        "desc_zh": "One key for everything you do with text",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/jot-15",
-        "product_link": "https://www.producthunt.com/r/p/1325114?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Othor AI",
-        "slug": "othor-ai",
-        "desc": "Your Head of Intelligence. Know what your numbers are hiding",
-        "desc_zh": "Your Head of Intelligence. Know what your numbers are hiding",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/othor-ai",
-        "product_link": "https://www.producthunt.com/r/p/1325243?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Prates",
-        "slug": "prates",
-        "desc": "Learns how you write, then writes exactly as you would",
-        "desc_zh": "学习你如何写作，然后完全按照你的方式写作",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/prates",
-        "product_link": "https://www.producthunt.com/r/p/1325372?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "VibeCode.surf",
-        "slug": "vibecode-surf",
-        "desc": "AI code editor where agents build, run and test your app",
-        "desc_zh": "AI code editor where agents build, run and test your app",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vibecode-surf",
-        "product_link": "https://www.producthunt.com/r/p/1325269?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-11-22": [
       {
         "name": "Replit Missions",
@@ -322,6 +200,36 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/pushary",
         "product_link": "https://www.producthunt.com/r/p/1326480?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Tano",
+        "slug": "tano",
+        "desc": "Korean vocabulary app that skips the words you know",
+        "desc_zh": "韩语词汇应用程序可跳过您知道的单词",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tano",
+        "product_link": "https://www.producthunt.com/r/p/1326649?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ro",
+        "slug": "ro",
+        "desc": "I won't bother you",
+        "desc_zh": "我不会打扰你",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ro",
+        "product_link": "https://www.producthunt.com/r/p/1326578?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Tallhorn",
+        "slug": "tallhorn",
+        "desc": "A native MongoDB® client where AI agents ask before writing",
+        "desc_zh": "原生 MongoDB® 客户端，AI 代理在写入前进行询问",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tallhorn",
+        "product_link": "https://www.producthunt.com/r/p/1326339?app_id=339",
         "source": "feed"
       }
     ],
@@ -927,6 +835,36 @@
         "ph_link": "https://www.producthunt.com/products/spark-ai-7",
         "product_link": "https://www.producthunt.com/r/p/1330200?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Cognition SWE-2.1",
+        "slug": "cognition-swe-2-1",
+        "desc": "A long-horizon coding model with a 10x faster Ultrafast mode",
+        "desc_zh": "具有速度快 10 倍的超快模式的长视野编码模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/cognition-swe-2-1",
+        "product_link": "https://www.producthunt.com/r/p/1329643?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "gutcheck",
+        "slug": "gutcheck-2",
+        "desc": "Check your gut against the internet, inside Claude Code",
+        "desc_zh": "在克劳德代码中通过互联网检查你的直觉",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/gutcheck-2",
+        "product_link": "https://www.producthunt.com/r/p/1328913?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "airoom",
+        "slug": "airoom",
+        "desc": "An open-source control room for your Claude Code agents",
+        "desc_zh": "为您的 Claude Code 代理提供的开源控制室",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/airoom",
+        "product_link": "https://www.producthunt.com/r/p/1329859?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-11-25": [
@@ -1239,6 +1177,26 @@
         "ph_link": "https://www.producthunt.com/products/periscope-4",
         "product_link": "https://www.producthunt.com/r/p/1331479?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Bento",
+        "slug": "bento-11",
+        "desc": "Runnable lessons and interactive maps of GitHub repos",
+        "desc_zh": "GitHub 存储库的可运行课程和交互式地图",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/bento-11",
+        "product_link": "https://www.producthunt.com/r/p/1330956?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Superrelay",
+        "slug": "superrelay",
+        "desc": "One inbox for every app you ship, never priced per ticket",
+        "desc_zh": "您发布的每个应用程序都有一个收件箱，从不按票定价",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/superrelay",
+        "product_link": "https://www.producthunt.com/r/p/1330341?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-11-26": [
@@ -1310,6 +1268,58 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/contral",
         "product_link": "https://www.producthunt.com/r/p/1331740?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-11-27": [
+      {
+        "name": "NOVA",
+        "slug": "nova-26",
+        "desc": "Development to deployment, and everything after.",
+        "desc_zh": "开发到部署，以及之后的一切。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nova-26",
+        "product_link": "https://www.producthunt.com/r/p/1333341?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "RankTheSearch",
+        "slug": "rankthesearch",
+        "desc": "Make the TikTok posts your buyers are already searching for",
+        "desc_zh": "发布您的买家已经在搜索的 TikTok 帖子",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rankthesearch",
+        "product_link": "https://www.producthunt.com/r/p/1333847?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Stacktrace",
+        "slug": "stacktrace",
+        "desc": "Real-time steering and guardrails for AI agents",
+        "desc_zh": "人工智能代理的实时转向和护栏",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/stacktrace",
+        "product_link": "https://www.producthunt.com/r/p/1333877?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "OpenCrawl",
+        "slug": "opencrawl",
+        "desc": "Multiplayer for your coding agents",
+        "desc_zh": "适合您的编码代理的多人游戏",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/opencrawl",
+        "product_link": "https://www.producthunt.com/r/p/1333878?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Wender Desktop",
+        "slug": "wender",
+        "desc": "A 100% free Paper alternative",
+        "desc_zh": "100% 免费的纸质替代品",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/wender",
+        "product_link": "https://www.producthunt.com/r/p/1333594?app_id=339",
         "source": "feed"
       }
     ]
