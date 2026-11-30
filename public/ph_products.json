@@ -1,238 +1,6 @@
 {
-  "updated_at": "2026-11-29T02:50:20",
+  "updated_at": "2026-11-30T03:07:15",
   "days": {
-    "2026-11-22": [
-      {
-        "name": "Replit Missions",
-        "slug": "replit",
-        "desc": "Set a budget, coordinate teams of AI agents,",
-        "desc_zh": "Set a budget, coordinate teams of AI agents,",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/replit",
-        "product_link": "https://www.producthunt.com/r/p/1326572?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Branchery",
-        "slug": "branchery",
-        "desc": "Branchery, a Git client for Mac",
-        "desc_zh": "Branchery, a Git client for Mac",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/branchery",
-        "product_link": "https://www.producthunt.com/r/p/1326770?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Open Source Solana Wallet",
-        "slug": "open-source-solana-wallet",
-        "desc": "Your own keys, your very own network",
-        "desc_zh": "Your own keys, your very own network",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/open-source-solana-wallet",
-        "product_link": "https://www.producthunt.com/r/p/1326816?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Omi Work",
-        "slug": "omi-work",
-        "desc": "Omi can build anything. Now it finds your next 100 customers",
-        "desc_zh": "Omi can build anything. Now it finds your next 100 customers",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/omi-work",
-        "product_link": "https://www.producthunt.com/r/p/1326090?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Kopyo",
-        "slug": "kopyo",
-        "desc": "The Mac clipboard manager that remembers everything",
-        "desc_zh": "The Mac clipboard manager that remembers everything",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/kopyo",
-        "product_link": "https://www.producthunt.com/r/p/1326464?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Plango",
-        "slug": "plango",
-        "desc": "Plango lets your AI agents work all night - safely",
-        "desc_zh": "Plango lets your AI agents work all night - safely",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/plango",
-        "product_link": "https://www.producthunt.com/r/p/1326568?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Ashwa",
-        "slug": "ashwa",
-        "desc": "Your AI companion that never forgets what you say",
-        "desc_zh": "Your AI companion that never forgets what you say",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ashwa",
-        "product_link": "https://www.producthunt.com/r/p/1326727?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Inkling 2 Mini",
-        "slug": "tinker-2",
-        "desc": "26B looped model for coding on your laptop",
-        "desc_zh": "26B looped model for coding on your laptop",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tinker-2",
-        "product_link": "https://www.producthunt.com/r/p/1327037?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "FigmaMCP",
-        "slug": "figmamcp",
-        "desc": "Let Claude Code or Codex edit your open Figma file",
-        "desc_zh": "Let Claude Code or Codex edit your open Figma file",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/figmamcp",
-        "product_link": "https://www.producthunt.com/r/p/1326848?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "LeanTake",
-        "slug": "leantake",
-        "desc": "4.1 MB native Mac screen recorder — zero export wait",
-        "desc_zh": "4.1 MB native Mac screen recorder — zero export wait",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/leantake",
-        "product_link": "https://www.producthunt.com/r/p/1326269?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Strict",
-        "slug": "strict",
-        "desc": "Run GitHub Actions on any spare Mac or Linux machine",
-        "desc_zh": "Run GitHub Actions on any spare Mac or Linux machine",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/strict",
-        "product_link": "https://www.producthunt.com/r/p/1326826?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Mobile Agent Testers",
-        "slug": "mobile-agent-testers",
-        "desc": "Free open-source AI agents that beta-test your app on phones",
-        "desc_zh": "Free open-source AI agents that beta-test your app on phones",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/mobile-agent-testers",
-        "product_link": "https://www.producthunt.com/r/p/1326513?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SparrowDesk Phone Calls",
-        "slug": "sparrowdesk",
-        "desc": "Phone support in the same inbox as email, chat & WhatsApp",
-        "desc_zh": "电话支持与电子邮件、聊天和 WhatsApp 位于同一个收件箱中",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/sparrowdesk",
-        "product_link": "https://www.producthunt.com/r/p/1327242?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Rotara",
-        "slug": "rotara",
-        "desc": "Mac workspaces, one flick away",
-        "desc_zh": "Mac 工作区，一键即达",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/rotara",
-        "product_link": "https://www.producthunt.com/r/p/1326558?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "mindyOne",
-        "slug": "mindyone",
-        "desc": "Your Instagram DMs. Now with an AI receptionist.",
-        "desc_zh": "您的 Instagram 私信。现在有人工智能接待员。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/mindyone",
-        "product_link": "https://www.producthunt.com/r/p/1326778?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "doola MCP",
-        "slug": "doola-mcp",
-        "desc": "Start and run your US company from your AI assistant",
-        "desc_zh": "从您的人工智能助手启动并运营您的美国公司",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/doola-mcp",
-        "product_link": "https://www.producthunt.com/r/p/1326680?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "eluna",
-        "slug": "eluna",
-        "desc": "Period tracker for couples that explains WHY, not just WHEN",
-        "desc_zh": "Period tracker for couples that explains WHY, not just WHEN",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/eluna",
-        "product_link": "https://www.producthunt.com/r/p/1326465?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Watch Reader",
-        "slug": "watch-reader",
-        "desc": "Books and articles, read aloud on your Apple Watch",
-        "desc_zh": "Books and articles, read aloud on your Apple Watch",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/watch-reader",
-        "product_link": "https://www.producthunt.com/r/p/1326096?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "snibl",
-        "slug": "snibl",
-        "desc": "Save highlighted text from any app, then ask AI about it",
-        "desc_zh": "Save highlighted text from any app, then ask AI about it",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/snibl",
-        "product_link": "https://www.producthunt.com/r/p/1326302?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Pushary Calls",
-        "slug": "pushary",
-        "desc": "Miss your AI agent’s ping? Pushary calls you.",
-        "desc_zh": "Miss your AI agent’s ping? Pushary calls you.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/pushary",
-        "product_link": "https://www.producthunt.com/r/p/1326480?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tano",
-        "slug": "tano",
-        "desc": "Korean vocabulary app that skips the words you know",
-        "desc_zh": "韩语词汇应用程序可跳过您知道的单词",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tano",
-        "product_link": "https://www.producthunt.com/r/p/1326649?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ro",
-        "slug": "ro",
-        "desc": "I won't bother you",
-        "desc_zh": "我不会打扰你",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ro",
-        "product_link": "https://www.producthunt.com/r/p/1326578?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tallhorn",
-        "slug": "tallhorn",
-        "desc": "A native MongoDB® client where AI agents ask before writing",
-        "desc_zh": "原生 MongoDB® 客户端，AI 代理在写入前进行询问",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tallhorn",
-        "product_link": "https://www.producthunt.com/r/p/1326339?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-11-23": [
       {
         "name": "tday.com",
@@ -542,6 +310,46 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/chickytutor",
         "product_link": "https://www.producthunt.com/r/p/1328245?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Aide",
+        "slug": "aide-4",
+        "desc": "Minimalist Activity Monitor for Mac",
+        "desc_zh": "适用于 Mac 的极简活动监视器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/aide-4",
+        "product_link": "https://www.producthunt.com/r/p/1328767?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Bobble.do",
+        "slug": "bobble-do",
+        "desc": "Every Mac deserves its own bobblehead",
+        "desc_zh": "每台 Mac 都值得拥有自己的摇头娃娃",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/bobble-do",
+        "product_link": "https://www.producthunt.com/r/p/1328322?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "T-Scriptor for iPhone & iPad",
+        "slug": "t-scriptor",
+        "desc": "Free on-device lecture notes, Pencil sync & your own AI",
+        "desc_zh": "免费设备上的讲义、铅笔同步和您自己的人工智能",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/t-scriptor",
+        "product_link": "https://www.producthunt.com/r/p/1328187?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "GLM-5.4",
+        "slug": "z-ai",
+        "desc": "Z.ai's first loop transformer, built for coding",
+        "desc_zh": "Z.ai 的第一个循环变压器，专为编码而设计",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/z-ai",
+        "product_link": "https://www.producthunt.com/r/p/1327489?app_id=339",
         "source": "feed"
       }
     ],
@@ -864,6 +672,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/airoom",
         "product_link": "https://www.producthunt.com/r/p/1329859?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Rudimate",
+        "slug": "rudimate",
+        "desc": "Generate drum grooves, read the notes, and play along",
+        "desc_zh": "生成鼓节奏、阅读音符并一起演奏",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rudimate",
+        "product_link": "https://www.producthunt.com/r/p/1329055?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "DeskVac",
+        "slug": "deskvac",
+        "desc": "A robot vacuum that tidies your Mac desktop",
+        "desc_zh": "一款可以清理 Mac 桌面的扫地机器人",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/deskvac",
+        "product_link": "https://www.producthunt.com/r/p/1330034?app_id=339",
         "source": "feed"
       }
     ],
@@ -1197,6 +1025,36 @@
         "ph_link": "https://www.producthunt.com/products/superrelay",
         "product_link": "https://www.producthunt.com/r/p/1330341?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "mellow",
+        "slug": "mellow-9",
+        "desc": "Call AI friends and practice speaking 8 languages",
+        "desc_zh": "打电话给 AI 朋友并练习说 8 种语言",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/mellow-9",
+        "product_link": "https://www.producthunt.com/r/p/1330663?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "PostMount",
+        "slug": "postmount",
+        "desc": "IMAP, POP3 & SMTP for Legacy Apps on Microsoft 365",
+        "desc_zh": "适用于 Microsoft 365 上旧应用程序的 IMAP、POP3 和 SMTP",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/postmount",
+        "product_link": "https://www.producthunt.com/r/p/1330251?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "DissNation",
+        "slug": "dissnation",
+        "desc": "Archive of all diss tracks! And their hidden meaninngs...",
+        "desc_zh": "所有 diss 曲目的存档！以及它们隐藏的含义...",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dissnation",
+        "product_link": "https://www.producthunt.com/r/p/1330936?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-11-26": [
@@ -1269,6 +1127,26 @@
         "ph_link": "https://www.producthunt.com/products/contral",
         "product_link": "https://www.producthunt.com/r/p/1331740?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Voice Cursor",
+        "slug": "voice-cursor",
+        "desc": "Speak to your computer. It handles the rest",
+        "desc_zh": "对你的电脑说话。它处理其余的事情",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/voice-cursor",
+        "product_link": "https://www.producthunt.com/r/p/1331908?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Nextcloud Office Desktop",
+        "slug": "nextcloud",
+        "desc": "Europe's open-source alternative to Microsoft Office",
+        "desc_zh": "欧洲 Microsoft Office 的开源替代品",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nextcloud",
+        "product_link": "https://www.producthunt.com/r/p/1332717?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-11-27": [
@@ -1320,6 +1198,58 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/wender",
         "product_link": "https://www.producthunt.com/r/p/1333594?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Munito AI",
+        "slug": "munito-ai",
+        "desc": "EU inference API for open models, private by default",
+        "desc_zh": "用于开放模型的欧盟推理 API，默认为私有",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/munito-ai",
+        "product_link": "https://www.producthunt.com/r/p/1333880?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-11-28": [
+      {
+        "name": "Pulldog",
+        "slug": "pulldog",
+        "desc": "All your PRs. In your pocket.",
+        "desc_zh": "你所有的 PR。在你的口袋里。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/pulldog",
+        "product_link": "https://www.producthunt.com/r/p/1334462?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Yalqen Browser",
+        "slug": "yalqen-browser",
+        "desc": "An open-source Arc alternative built for developers",
+        "desc_zh": "为开发人员构建的开源 Arc 替代方案",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/yalqen-browser",
+        "product_link": "https://www.producthunt.com/r/p/1334942?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Scholar Search by Context.dev",
+        "slug": "context-dev",
+        "desc": "Find research papers from what you half remember",
+        "desc_zh": "从您半记得的内容中查找研究论文",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/context-dev",
+        "product_link": "https://www.producthunt.com/r/p/1335253?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Skillland",
+        "slug": "skillland",
+        "desc": "Agent skills, scored before you install them",
+        "desc_zh": "代理技能，在安装之前就已评分",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/skillland",
+        "product_link": "https://www.producthunt.com/r/p/1334936?app_id=339",
         "source": "feed"
       }
     ]
