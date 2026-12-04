@@ -1,118 +1,6 @@
 {
-  "updated_at": "2026-12-03T21:21:10",
+  "updated_at": "2026-12-04T10:57:55",
   "days": {
-    "2026-11-26": [
-      {
-        "name": "RightFont 2026",
-        "slug": "rightfont",
-        "desc": "The right font, right now.",
-        "desc_zh": "The right font, right now.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/rightfont",
-        "product_link": "https://www.producthunt.com/r/p/1332620?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Depost AI",
-        "slug": "depost-ai",
-        "desc": "The LinkedIn AI agent that learns what works for your brand",
-        "desc_zh": "The LinkedIn AI agent that learns what works for your brand",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/depost-ai",
-        "product_link": "https://www.producthunt.com/r/p/1332760?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Woomool",
-        "slug": "woomool",
-        "desc": "AI Canvas where thinking becomes tangible",
-        "desc_zh": "AI Canvas where thinking becomes tangible",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/woomool",
-        "product_link": "https://www.producthunt.com/r/p/1332846?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Onset",
-        "slug": "onset",
-        "desc": "AI reviews, titles and thumbnails for YouTube creators",
-        "desc_zh": "AI reviews, titles and thumbnails for YouTube creators",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/onset",
-        "product_link": "https://www.producthunt.com/r/p/1332445?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Ploid",
-        "slug": "ploid",
-        "desc": "People search for AI agents, across 2B+ profiles",
-        "desc_zh": "People search for AI agents, across 2B+ profiles",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ploid",
-        "product_link": "https://www.producthunt.com/r/p/1332536?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Form Action Store",
-        "slug": "form-action-store",
-        "desc": "Discover, create and grow with powerful digital tools.",
-        "desc_zh": "Discover, create and grow with powerful digital tools.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/form-action-store",
-        "product_link": "https://www.producthunt.com/r/p/1332478?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Contral",
-        "slug": "contral",
-        "desc": "The AI coding agent that checks its work and teaches you",
-        "desc_zh": "The AI coding agent that checks its work and teaches you",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/contral",
-        "product_link": "https://www.producthunt.com/r/p/1331740?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Voice Cursor",
-        "slug": "voice-cursor",
-        "desc": "Speak to your computer. It handles the rest",
-        "desc_zh": "对你的电脑说话。它处理其余的事情",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/voice-cursor",
-        "product_link": "https://www.producthunt.com/r/p/1331908?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Nextcloud Office Desktop",
-        "slug": "nextcloud",
-        "desc": "Europe's open-source alternative to Microsoft Office",
-        "desc_zh": "欧洲 Microsoft Office 的开源替代品",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/nextcloud",
-        "product_link": "https://www.producthunt.com/r/p/1332717?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Obvious",
-        "slug": "obvious",
-        "desc": "Build your dream software factory",
-        "desc_zh": "建立您梦想的软件工厂",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/obvious",
-        "product_link": "https://www.producthunt.com/r/p/1332215?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Rook for Agent Assurance",
-        "slug": "lambdatest",
-        "desc": "Test your AI agents across workflows, tools and actions",
-        "desc_zh": "Test your AI agents across workflows, tools and actions",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/lambdatest",
-        "product_link": "https://www.producthunt.com/r/p/1332042?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-11-27": [
       {
         "name": "NOVA",
@@ -212,6 +100,36 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/withvibe",
         "product_link": "https://www.producthunt.com/r/p/1333601?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Zeniscan",
+        "slug": "zeniscan",
+        "desc": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+        "desc_zh": "5 分钟内可访问性风险扫描和 AI 代理准备就绪",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/zeniscan",
+        "product_link": "https://www.producthunt.com/r/p/1333246?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "finerd split",
+        "slug": "finerd-split",
+        "desc": "An AI agent for splitting expenses in your group chat",
+        "desc_zh": "用于在群聊中分摊费用的 AI 代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/finerd-split",
+        "product_link": "https://www.producthunt.com/r/p/1333200?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Pictory",
+        "slug": "pictory",
+        "desc": "Make complete videos in Pictory, Claude, or ChatGPT",
+        "desc_zh": "在 Pictory、Claude 或 ChatGPT 中制作完整的视频",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/pictory",
+        "product_link": "https://www.producthunt.com/r/p/1333591?app_id=339",
         "source": "feed"
       }
     ],
@@ -496,6 +414,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/faraday-4",
         "product_link": "https://www.producthunt.com/r/p/1336929?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "sploithound",
+        "slug": "sploithound",
+        "desc": "Spot fake exploits and hidden malware in GitHub repos",
+        "desc_zh": "发现 GitHub 存储库中的虚假漏洞和隐藏恶意软件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/sploithound",
+        "product_link": "https://www.producthunt.com/r/p/1336773?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Heatglass",
+        "slug": "heatglass",
+        "desc": "See where your Mac is hot, and which app is behind it",
+        "desc_zh": "查看您的 Mac 哪些地方最热门，以及哪个应用程序最热门",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/heatglass",
+        "product_link": "https://www.producthunt.com/r/p/1337459?app_id=339",
         "source": "feed"
       }
     ],
@@ -841,6 +779,16 @@
         "ph_link": "https://www.producthunt.com/products/kai-9001",
         "product_link": "https://www.producthunt.com/r/p/1339741?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "AI Mobile Testing",
+        "slug": "qa-tech",
+        "desc": "QA agents test and verify your app before every release",
+        "desc_zh": "QA 代理在每次发布之前测试和验证您的应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/qa-tech",
+        "product_link": "https://www.producthunt.com/r/p/1338738?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-02": [
@@ -972,6 +920,278 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/orbit-413",
         "product_link": "https://www.producthunt.com/r/p/1339822?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Google Search Console AI Insights",
+        "slug": "google",
+        "desc": "Track your website's visibility in Google AI Search",
+        "desc_zh": "跟踪您的网站在 Google AI 搜索中的曝光度",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/google",
+        "product_link": "https://www.producthunt.com/r/p/1340597?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Laravel Rust",
+        "slug": "laravel-framework",
+        "desc": "Laravel's full-stack framework, reimagined in Rust",
+        "desc_zh": "Laravel 的全栈框架，用 Rust 重新构想",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/laravel-framework",
+        "product_link": "https://www.producthunt.com/r/p/1341217?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Laravel Go",
+        "slug": "laravel-framework",
+        "desc": "Laravel's developer experience meets the power of Go",
+        "desc_zh": "Laravel 的开发者体验与 Go 的力量相结合",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/laravel-framework",
+        "product_link": "https://www.producthunt.com/r/p/1341196?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "NotchOne",
+        "slug": "notchone",
+        "desc": "Claude Code and Codex, living in your notch",
+        "desc_zh": "Claude Code 和 Codex，生活在您的水平上",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/notchone",
+        "product_link": "https://www.producthunt.com/r/p/1340173?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Rho SAFEs",
+        "slug": "rho",
+        "desc": "Send a SAFE as fast as your investor said yes",
+        "desc_zh": "在您的投资者同意后尽快发送 SAFE",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rho",
+        "product_link": "https://www.producthunt.com/r/p/1340733?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Invio Xero MCP Connector",
+        "slug": "invio-xero-mcp-connector",
+        "desc": "Xero MCP Connector for Multi-Entity Businesses",
+        "desc_zh": "适用于多实体企业的 Xero MCP 连接器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/invio-xero-mcp-connector",
+        "product_link": "https://www.producthunt.com/r/p/1339896?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "name": "Doodle 1.0 for Windows",
+        "slug": "doodle-5",
+        "desc": "Talk into any app, get meeting notes, grow new skills",
+        "desc_zh": "与任何应用程序交谈、获取会议记录、培养新技能",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/doodle-5",
+        "product_link": "https://www.producthunt.com/r/p/1342942?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Netclicker",
+        "slug": "netclicker",
+        "desc": "Turn your phone into a streaming remote for your computer",
+        "desc_zh": "将您的手机变成计算机的流媒体遥控器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/netclicker",
+        "product_link": "https://www.producthunt.com/r/p/1341986?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "MiniMax M4",
+        "slug": "minimax",
+        "desc": "Scaling intelligence under compute constraints",
+        "desc_zh": "在计算限制下扩展智能",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/minimax",
+        "product_link": "https://www.producthunt.com/r/p/1342606?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Duospot",
+        "slug": "duospot",
+        "desc": "Leave a photo in the spot it was taken",
+        "desc_zh": "在拍摄地点留下一张照片",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/duospot",
+        "product_link": "https://www.producthunt.com/r/p/1342452?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Chrupio",
+        "slug": "chrupio",
+        "desc": "Records Slack huddles, knows voices, runs on Claude Code",
+        "desc_zh": "记录 Slack 会议、识别声音、在 Claude Code 上运行",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/chrupio",
+        "product_link": "https://www.producthunt.com/r/p/1342287?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "MAI Transcribe 2.5",
+        "slug": "mai-image-2-3",
+        "desc": "Speech-to-text for 65 languages at $0.10 per audio hour",
+        "desc_zh": "65 种语言的语音转文本服务，每音频小时 0.10 美元",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/mai-image-2-3",
+        "product_link": "https://www.producthunt.com/r/p/1342226?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Padistry",
+        "slug": "padistry-trackpad-haptics-gestures",
+        "desc": "Textures and shortcuts for your Mac trackpad",
+        "desc_zh": "Mac 触控板的纹理和快捷方式",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+        "product_link": "https://www.producthunt.com/r/p/1342088?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Dots for ChatGPT Plus",
+        "slug": "dots-by-openai",
+        "desc": "Your always-on AI agent now available on ChatGPT Plus",
+        "desc_zh": "ChatGPT Plus 现已提供您始终在线的 AI 代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dots-by-openai",
+        "product_link": "https://www.producthunt.com/r/p/1342142?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Notchy",
+        "slug": "notchy-2",
+        "desc": "The notch Windows never had. Now it talks back.",
+        "desc_zh": "Windows 从未有过的缺口。现在它又回话了。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/notchy-2",
+        "product_link": "https://www.producthunt.com/r/p/1342167?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Stuck Hunt",
+        "slug": "stuck-hunt",
+        "desc": "Rex session cleanup game",
+        "desc_zh": "雷克斯会话清理游戏",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/stuck-hunt",
+        "product_link": "https://www.producthunt.com/r/p/1341927?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Capies",
+        "slug": "capies",
+        "desc": "Your desktop companion for a smoother workflow",
+        "desc_zh": "您的桌面伴侣，让工作流程更顺畅",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/capies",
+        "product_link": "https://www.producthunt.com/r/p/1342292?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Daymoon",
+        "slug": "daymoon",
+        "desc": "Can ChatGPT read your docs? Find out and fix what it can't",
+        "desc_zh": "ChatGPT 可以读取您的文档吗？找出并解决无法解决的问题",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/daymoon",
+        "product_link": "https://www.producthunt.com/r/p/1341758?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Deeta",
+        "slug": "deeta",
+        "desc": "Remembers what you need to know about your contacts",
+        "desc_zh": "记住您需要了解的有关联系人的信息",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/deeta",
+        "product_link": "https://www.producthunt.com/r/p/1342382?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Ripply Notes",
+        "slug": "ripply-notes",
+        "desc": "Sticky notes for your ChatGPT, Claude and Gemini chats",
+        "desc_zh": "ChatGPT、Claude 和 Gemini 聊天的便签",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ripply-notes",
+        "product_link": "https://www.producthunt.com/r/p/1342194?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Loupe",
+        "slug": "loupe-7",
+        "desc": "Point at your Mac app. Your agent fixes it.",
+        "desc_zh": "指向您的 Mac 应用程序。你的代理修复它。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/loupe-7",
+        "product_link": "https://www.producthunt.com/r/p/1342659?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Propello",
+        "slug": "propello-2",
+        "desc": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
+        "desc_zh": "与 Claude、Codex 或 Gemini 一起构建。以 8 美元/月的价格启动应用程序。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/propello-2",
+        "product_link": "https://www.producthunt.com/r/p/1342986?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Experiential Observability",
+        "slug": "experiential-labs",
+        "desc": "Agent first observability",
+        "desc_zh": "代理第一可观测性",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/experiential-labs",
+        "product_link": "https://www.producthunt.com/r/p/1342842?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "MacEx",
+        "slug": "macex",
+        "desc": "The Pro Finder for your Mac. Find files by describing them!",
+        "desc_zh": "适用于 Mac 的 Pro Finder。通过描述来查找文件！",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/macex",
+        "product_link": "https://www.producthunt.com/r/p/1342154?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Thren",
+        "slug": "thren",
+        "desc": "AI agents that reason over your team's real knowledge",
+        "desc_zh": "人工智能代理可以根据您团队的真实知识进行推理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/thren",
+        "product_link": "https://www.producthunt.com/r/p/1341873?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "1send",
+        "slug": "1send",
+        "desc": "Let your app, or your AI agent, send email in one call",
+        "desc_zh": "让您的应用程序或 AI 代理一次调用即可发送电子邮件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/1send",
+        "product_link": "https://www.producthunt.com/r/p/1342502?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Trotta Mail",
+        "slug": "trotta",
+        "desc": "Email for AI agents, screened before they read it",
+        "desc_zh": "人工智能代理的电子邮件，在阅读之前经过筛选",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/trotta",
+        "product_link": "https://www.producthunt.com/r/p/1342332?app_id=339",
         "source": "feed"
       }
     ]
