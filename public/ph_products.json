@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-12-05T03:18:39",
+  "updated_at": "2026-12-06T02:59:04",
   "days": {
-    "2026-11-28": [
-      {
-        "name": "Pulldog",
-        "slug": "pulldog",
-        "desc": "All your PRs. In your pocket.",
-        "desc_zh": "你所有的 PR。在你的口袋里。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/pulldog",
-        "product_link": "https://www.producthunt.com/r/p/1334462?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Yalqen Browser",
-        "slug": "yalqen-browser",
-        "desc": "An open-source Arc alternative built for developers",
-        "desc_zh": "为开发人员构建的开源 Arc 替代方案",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/yalqen-browser",
-        "product_link": "https://www.producthunt.com/r/p/1334942?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Scholar Search by Context.dev",
-        "slug": "context-dev",
-        "desc": "Find research papers from what you half remember",
-        "desc_zh": "从您半记得的内容中查找研究论文",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/context-dev",
-        "product_link": "https://www.producthunt.com/r/p/1335253?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Skillland",
-        "slug": "skillland",
-        "desc": "Agent skills, scored before you install them",
-        "desc_zh": "代理技能，在安装之前就已评分",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/skillland",
-        "product_link": "https://www.producthunt.com/r/p/1334936?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-11-30": [
       {
         "name": "Tend",
@@ -303,6 +261,36 @@
         "ph_link": "https://www.producthunt.com/products/heatglass",
         "product_link": "https://www.producthunt.com/r/p/1337459?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "ccdeck",
+        "slug": "ccdeck",
+        "desc": "Credit card comparison sourced directly from provider terms",
+        "desc_zh": "直接来自提供商条款的信用卡比较",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ccdeck",
+        "product_link": "https://www.producthunt.com/r/p/1337856?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Excalideo",
+        "slug": "excalideo",
+        "desc": "The video editor for humans and AI agents",
+        "desc_zh": "适用于人类和人工智能代理的视频编辑器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/excalideo",
+        "product_link": "https://www.producthunt.com/r/p/1337833?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Backup Atlas",
+        "slug": "backup-atlas",
+        "desc": "Menu-bar companion for Apple's Time Machine",
+        "desc_zh": "Apple Time Machine 的菜单栏伴侣",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/backup-atlas",
+        "product_link": "https://www.producthunt.com/r/p/1337092?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-11-29": [
@@ -364,6 +352,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/socialtap",
         "product_link": "https://www.producthunt.com/r/p/1336060?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hannes Free Music Tools",
+        "slug": "hannes-free-music-tools",
+        "desc": "8 instant Rust-WASM browser music tools",
+        "desc_zh": "8 个即时 Rust-WASM 浏览器音乐工具",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hannes-free-music-tools",
+        "product_link": "https://www.producthunt.com/r/p/1335484?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SHOTCOUNT",
+        "slug": "shotcount",
+        "desc": "AI that counts every basketball shot, live, from your phone",
+        "desc_zh": "人工智能可以通过手机实时统计每一次篮球投篮",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/shotcount",
+        "product_link": "https://www.producthunt.com/r/p/1335803?app_id=339",
         "source": "feed"
       }
     ],
@@ -656,6 +664,46 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/qa-tech",
         "product_link": "https://www.producthunt.com/r/p/1338738?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "DockDoor Pro",
+        "slug": "dockdoor-pro",
+        "desc": "A Mac Dock with window previews, on every display",
+        "desc_zh": "每个显示器上都带有窗口预览的 Mac Dock",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dockdoor-pro",
+        "product_link": "https://www.producthunt.com/r/p/1339434?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Toat",
+        "slug": "toat",
+        "desc": "AI assistant with its own phone, so you can put yours down",
+        "desc_zh": "自带手机的AI助手，让你爱不释手",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/toat",
+        "product_link": "https://www.producthunt.com/r/p/1339632?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Notion Notetaker",
+        "slug": "notion",
+        "desc": "Meeting memory for you, your team and your AI agents",
+        "desc_zh": "为您、您的团队和 AI 代理提供会议记忆",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/notion",
+        "product_link": "https://www.producthunt.com/r/p/1338937?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Burrow for Mac",
+        "slug": "burrow-for-mac-2",
+        "desc": "Finder meets Notion, on your own files",
+        "desc_zh": "Finder 与 Notion 相遇，在您自己的文件上",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/burrow-for-mac-2",
+        "product_link": "https://www.producthunt.com/r/p/1338518?app_id=339",
         "source": "feed"
       }
     ],
@@ -1060,6 +1108,108 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/trotta",
         "product_link": "https://www.producthunt.com/r/p/1342332?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Molmo 3",
+        "slug": "allen-institute-of-artificial-intelligence",
+        "desc": "Open 4B/8B vision-language models with 3D grounding",
+        "desc_zh": "具有 3D 基础的开放 4B/8B 视觉语言模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+        "product_link": "https://www.producthunt.com/r/p/1342905?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Personae",
+        "slug": "personae-4",
+        "desc": "Run multiple Claude accounts at once",
+        "desc_zh": "一次运行多个克劳德帐户",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/personae-4",
+        "product_link": "https://www.producthunt.com/r/p/1343014?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Little Guard",
+        "slug": "little-guard",
+        "desc": "Leave agents running and lock it if someone touches your Mac",
+        "desc_zh": "让代理保持运行并在有人触摸您的 Mac 时将其锁定",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/little-guard",
+        "product_link": "https://www.producthunt.com/r/p/1341502?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Deskora",
+        "slug": "deskora-desktop-effects-for-mac",
+        "desc": "Animated seasonal effects over your Mac desktop",
+        "desc_zh": "Mac 桌面上的动画季节效果",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+        "product_link": "https://www.producthunt.com/r/p/1342138?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "arewepostquantum.com",
+        "slug": "polylane",
+        "desc": "Check if your website uses post-quantum TLS",
+        "desc_zh": "检查您的网站是否使用后量子 TLS",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/polylane",
+        "product_link": "https://www.producthunt.com/r/p/1342541?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Writer Mode",
+        "slug": "writer-mode",
+        "desc": "A calm, accessible workspace for writing, research & AI",
+        "desc_zh": "一个适合写作、研究和人工智能的平静、方便的工作空间",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/writer-mode",
+        "product_link": "https://www.producthunt.com/r/p/1342643?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "name": "Naksa",
+        "slug": "naksa",
+        "desc": "Free self-hostable PDF signing, whiteboard & diagram studio",
+        "desc_zh": "免费的自托管 PDF 签名、白板和图表工作室",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/naksa",
+        "product_link": "https://www.producthunt.com/r/p/1343623?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "AsoX",
+        "slug": "asox",
+        "desc": "ASO with Apple Ads data for indie iOS & Android developers",
+        "desc_zh": "面向独立 iOS 和 Android 开发者的 ASO 与 Apple 广告数据",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/asox",
+        "product_link": "https://www.producthunt.com/r/p/1343184?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Quantum Guard for Mac",
+        "slug": "quantum-guard-for-mac",
+        "desc": "Find and fix the post-quantum gaps on your Mac",
+        "desc_zh": "查找并修复 Mac 上的后量子间隙",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/quantum-guard-for-mac",
+        "product_link": "https://www.producthunt.com/r/p/1343589?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Lineage",
+        "slug": "lineage-4",
+        "desc": "git log --graph for research papers",
+        "desc_zh": "git log——研究论文图表",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/lineage-4",
+        "product_link": "https://www.producthunt.com/r/p/1343495?app_id=339",
         "source": "feed"
       }
     ]
