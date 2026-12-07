@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:59:04",
+  "updated_at": "2026-12-07T03:02:32",
   "days": {
     "2026-11-30": [
       {
@@ -291,87 +291,15 @@
         "ph_link": "https://www.producthunt.com/products/backup-atlas",
         "product_link": "https://www.producthunt.com/r/p/1337092?app_id=339",
         "source": "feed"
-      }
-    ],
-    "2026-11-29": [
-      {
-        "name": "TrueDraft CAD",
-        "slug": "truedraft-cad",
-        "desc": "Open-source 2D/3D multi-story floor plan CAD in your browser",
-        "desc_zh": "在浏览器中开源 2D/3D 多层平面图 CAD",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/truedraft-cad",
-        "product_link": "https://www.producthunt.com/r/p/1335793?app_id=339",
-        "source": "feed"
       },
       {
-        "name": "Nevermind",
-        "slug": "nevermind-2",
-        "desc": "The agent-native knowledge base",
-        "desc_zh": "代理原生知识库",
+        "name": "the kluc",
+        "slug": "the-kluc",
+        "desc": "Key, BPM and loudness for DJs, offline on Mac and Windows",
+        "desc_zh": "Key, BPM and loudness for DJs, offline on Mac and Windows",
         "image": "",
-        "ph_link": "https://www.producthunt.com/products/nevermind-2",
-        "product_link": "https://www.producthunt.com/r/p/1336006?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "jager.social",
-        "slug": "jager-social",
-        "desc": "Clean up your late-night posts from WhatsApp or Telegram",
-        "desc_zh": "Clean up your late-night posts from WhatsApp or Telegram",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/jager-social",
-        "product_link": "https://www.producthunt.com/r/p/1335703?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "But First",
-        "slug": "but-first-read-then-scroll",
-        "desc": "Your feed stays locked until you've read for the day",
-        "desc_zh": "Your feed stays locked until you've read for the day",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/but-first-read-then-scroll",
-        "product_link": "https://www.producthunt.com/r/p/1335961?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "DeskBop",
-        "slug": "deskbop",
-        "desc": "Per-app volume for your Mac, plus a buddy who dances",
-        "desc_zh": "Per-app volume for your Mac, plus a buddy who dances",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/deskbop",
-        "product_link": "https://www.producthunt.com/r/p/1336502?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SocialTap",
-        "slug": "socialtap",
-        "desc": "Social media data API for developers and AI agents",
-        "desc_zh": "Social media data API for developers and AI agents",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/socialtap",
-        "product_link": "https://www.producthunt.com/r/p/1336060?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Hannes Free Music Tools",
-        "slug": "hannes-free-music-tools",
-        "desc": "8 instant Rust-WASM browser music tools",
-        "desc_zh": "8 个即时 Rust-WASM 浏览器音乐工具",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/hannes-free-music-tools",
-        "product_link": "https://www.producthunt.com/r/p/1335484?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SHOTCOUNT",
-        "slug": "shotcount",
-        "desc": "AI that counts every basketball shot, live, from your phone",
-        "desc_zh": "人工智能可以通过手机实时统计每一次篮球投篮",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/shotcount",
-        "product_link": "https://www.producthunt.com/r/p/1335803?app_id=339",
+        "ph_link": "https://www.producthunt.com/products/the-kluc",
+        "product_link": "https://www.producthunt.com/r/p/1337063?app_id=339",
         "source": "feed"
       }
     ],
@@ -704,6 +632,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/burrow-for-mac-2",
         "product_link": "https://www.producthunt.com/r/p/1338518?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "2026 Year in Code",
+        "slug": "2026-year-in-code",
+        "desc": "Your coding year summarized with GitHub Wrapped",
+        "desc_zh": "Your coding year summarized with GitHub Wrapped",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/2026-year-in-code",
+        "product_link": "https://www.producthunt.com/r/p/1338542?app_id=339",
         "source": "feed"
       }
     ],
@@ -1169,6 +1107,36 @@
         "ph_link": "https://www.producthunt.com/products/writer-mode",
         "product_link": "https://www.producthunt.com/r/p/1342643?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "HideTheRest",
+        "slug": "hidetherest",
+        "desc": "Hide, blur or black out any part of your Mac screen.",
+        "desc_zh": "Hide, blur or black out any part of your Mac screen.",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hidetherest",
+        "product_link": "https://www.producthunt.com/r/p/1341627?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Taonest",
+        "slug": "taonest",
+        "desc": "Share everyday moments around the interests you love",
+        "desc_zh": "Share everyday moments around the interests you love",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/taonest",
+        "product_link": "https://www.producthunt.com/r/p/1341878?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "slug": "qwen3",
+        "desc": "The first open-weight Qwen4 model built for local setups",
+        "desc_zh": "The first open-weight Qwen4 model built for local setups",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/qwen3",
+        "product_link": "https://www.producthunt.com/r/p/1342770?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-04": [
@@ -1210,6 +1178,38 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/lineage-4",
         "product_link": "https://www.producthunt.com/r/p/1343495?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Rex by Superlogical",
+        "slug": "superlogical",
+        "desc": "The magical, modern terminal",
+        "desc_zh": "The magical, modern terminal",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/superlogical",
+        "product_link": "https://www.producthunt.com/r/p/1343135?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "PandaProbe",
+        "slug": "pandaprobe",
+        "desc": "Help your agents make fewer mistakes.",
+        "desc_zh": "Help your agents make fewer mistakes.",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/pandaprobe",
+        "product_link": "https://www.producthunt.com/r/p/1343080?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "name": "Spyfolio",
+        "slug": "spyfolio",
+        "desc": "SaaS competitor analysis with 48-hour email updates",
+        "desc_zh": "SaaS competitor analysis with 48-hour email updates",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/spyfolio",
+        "product_link": "https://www.producthunt.com/r/p/1345312?app_id=339",
         "source": "feed"
       }
     ]
