@@ -1,308 +1,6 @@
 {
-  "updated_at": "2026-12-07T03:02:32",
+  "updated_at": "2026-12-08T07:26:50",
   "days": {
-    "2026-11-30": [
-      {
-        "name": "Tend",
-        "slug": "tend-6",
-        "desc": "let anyone book a paid meeting with you",
-        "desc_zh": "让任何人与您预订付费会议",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tend-6",
-        "product_link": "https://www.producthunt.com/r/p/1338030?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Apple Music Replay ’26",
-        "slug": "apple",
-        "desc": "Your 2026 in music, and every year before it",
-        "desc_zh": "音乐界的 2026 年以及之前的每一年",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/apple",
-        "product_link": "https://www.producthunt.com/r/p/1337995?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tally",
-        "slug": "tally-15",
-        "desc": "Your expenses, tracked by AI",
-        "desc_zh": "由人工智能跟踪您的支出",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tally-15",
-        "product_link": "https://www.producthunt.com/r/p/1337667?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Rho Incorporation",
-        "slug": "rho",
-        "desc": "Incorporate your LLC or Delaware C-corp today",
-        "desc_zh": "立即注册您的有限责任公司或特拉华州 C 型企业",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/rho",
-        "product_link": "https://www.producthunt.com/r/p/1337531?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Inba",
-        "slug": "inba",
-        "desc": "A group chat where your AI agents share context",
-        "desc_zh": "您的 AI 代理可以共享上下文的群聊",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/inba",
-        "product_link": "https://www.producthunt.com/r/p/1337804?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Reckon",
-        "slug": "reckon-2",
-        "desc": "a natural-language calculator",
-        "desc_zh": "自然语言计算器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/reckon-2",
-        "product_link": "https://www.producthunt.com/r/p/1337153?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tably",
-        "slug": "tably-5",
-        "desc": "A new way to type: autocomplete that knows your work",
-        "desc_zh": "一种新的打字方式：了解您的工作的自动完成功能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tably-5",
-        "product_link": "https://www.producthunt.com/r/p/1337572?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Wrap",
-        "slug": "wrap-for-mac",
-        "desc": "The Mac recorder that knows what you did",
-        "desc_zh": "知道你做了什么的 Mac 录音机",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/wrap-for-mac",
-        "product_link": "https://www.producthunt.com/r/p/1337046?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Besydr",
-        "slug": "besydr",
-        "desc": "A self-learning supervisor for coding agents",
-        "desc_zh": "编码代理的自学习主管",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/besydr",
-        "product_link": "https://www.producthunt.com/r/p/1337907?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Aulopolis 2.0",
-        "slug": "aulopolis-slides",
-        "desc": "Turn ideas into interactive web presentations with AI",
-        "desc_zh": "利用 AI 将想法转化为交互式网络演示",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aulopolis-slides",
-        "product_link": "https://www.producthunt.com/r/p/1337901?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Browser Layer",
-        "slug": "browser-layer",
-        "desc": "A terminal browser for AI agents",
-        "desc_zh": "AI代理的终端浏览器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/browser-layer",
-        "product_link": "https://www.producthunt.com/r/p/1337380?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ViNote",
-        "slug": "vinote",
-        "desc": "Auto Note Taker for Google Meet, Zoom and Teams",
-        "desc_zh": "适用于 Google Meet、Zoom 和 Teams 的自动记事本",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vinote",
-        "product_link": "https://www.producthunt.com/r/p/1337858?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Xiaomi-Lens-0",
-        "slug": "xiaomi-lens-0",
-        "desc": "A 4B open model that points to objects at pixel level",
-        "desc_zh": "一个4B开放模型，以像素级别指向对象",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/xiaomi-lens-0",
-        "product_link": "https://www.producthunt.com/r/p/1337041?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Raybeam",
-        "slug": "raybeam",
-        "desc": "Share Part of Your Screen on macOS",
-        "desc_zh": "在 macOS 上共享部分屏幕",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/raybeam",
-        "product_link": "https://www.producthunt.com/r/p/1337351?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Upgaze",
-        "slug": "upgaze",
-        "desc": "A teleprompter in your MacBook's notch, right by the camera",
-        "desc_zh": "MacBook 凹口内摄像头旁边的提词器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/upgaze",
-        "product_link": "https://www.producthunt.com/r/p/1337597?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Mistral Clipstral",
-        "slug": "mistral-7b",
-        "desc": "Mistral's 1.2B open model for multimodal retrieval",
-        "desc_zh": "Mistral 的 1.2B 多模态检索开放模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/mistral-7b",
-        "product_link": "https://www.producthunt.com/r/p/1337127?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Bare Page",
-        "slug": "bare-page",
-        "desc": "One page for whatever you need to write down right now",
-        "desc_zh": "一页可记录您现在需要写下的任何内容",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/bare-page",
-        "product_link": "https://www.producthunt.com/r/p/1337710?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "AWS Quick Docs, Sheets & Slides",
-        "slug": "aws-quick-docs-sheets-slides",
-        "desc": "Amazon's AI-native alternative to Microsoft Office",
-        "desc_zh": "亚马逊的 Microsoft Office 的 AI 原生替代品",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-        "product_link": "https://www.producthunt.com/r/p/1337958?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "CouchClash",
-        "slug": "couchclash",
-        "desc": "Party trivia on your TV. Everyone plays on their phone.",
-        "desc_zh": "电视上播放派对琐事。每个人都玩手机。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/couchclash",
-        "product_link": "https://www.producthunt.com/r/p/1337829?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Software Factory Security",
-        "slug": "permit-io",
-        "desc": "Access control for fleets of AI coding agents",
-        "desc_zh": "Access control for fleets of AI coding agents",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/permit-io",
-        "product_link": "https://www.producthunt.com/r/p/1337689?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tailwing",
-        "slug": "tailwing",
-        "desc": "The most private AI note-taker, free and on your Mac",
-        "desc_zh": "The most private AI note-taker, free and on your Mac",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tailwing",
-        "product_link": "https://www.producthunt.com/r/p/1337934?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Referat",
-        "slug": "referat",
-        "desc": "Private meeting recorder: transcript, speakers, summary",
-        "desc_zh": "Private meeting recorder: transcript, speakers, summary",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/referat",
-        "product_link": "https://www.producthunt.com/r/p/1337067?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "athletedata MCP",
-        "slug": "athletedata-mcp",
-        "desc": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "desc_zh": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/athletedata-mcp",
-        "product_link": "https://www.producthunt.com/r/p/1337391?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Faraday for iPhone",
-        "slug": "faraday-4",
-        "desc": "The quickest, most organised inbox for you. Web, Mac, iOS",
-        "desc_zh": "The quickest, most organised inbox for you. Web, Mac, iOS",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/faraday-4",
-        "product_link": "https://www.producthunt.com/r/p/1336929?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "sploithound",
-        "slug": "sploithound",
-        "desc": "Spot fake exploits and hidden malware in GitHub repos",
-        "desc_zh": "发现 GitHub 存储库中的虚假漏洞和隐藏恶意软件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/sploithound",
-        "product_link": "https://www.producthunt.com/r/p/1336773?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Heatglass",
-        "slug": "heatglass",
-        "desc": "See where your Mac is hot, and which app is behind it",
-        "desc_zh": "查看您的 Mac 哪些地方最热门，以及哪个应用程序最热门",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/heatglass",
-        "product_link": "https://www.producthunt.com/r/p/1337459?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ccdeck",
-        "slug": "ccdeck",
-        "desc": "Credit card comparison sourced directly from provider terms",
-        "desc_zh": "直接来自提供商条款的信用卡比较",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ccdeck",
-        "product_link": "https://www.producthunt.com/r/p/1337856?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Excalideo",
-        "slug": "excalideo",
-        "desc": "The video editor for humans and AI agents",
-        "desc_zh": "适用于人类和人工智能代理的视频编辑器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/excalideo",
-        "product_link": "https://www.producthunt.com/r/p/1337833?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Backup Atlas",
-        "slug": "backup-atlas",
-        "desc": "Menu-bar companion for Apple's Time Machine",
-        "desc_zh": "Apple Time Machine 的菜单栏伴侣",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/backup-atlas",
-        "product_link": "https://www.producthunt.com/r/p/1337092?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "the kluc",
-        "slug": "the-kluc",
-        "desc": "Key, BPM and loudness for DJs, offline on Mac and Windows",
-        "desc_zh": "Key, BPM and loudness for DJs, offline on Mac and Windows",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/the-kluc",
-        "product_link": "https://www.producthunt.com/r/p/1337063?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-01": [
       {
         "name": "Snuggly",
@@ -643,6 +341,16 @@
         "ph_link": "https://www.producthunt.com/products/2026-year-in-code",
         "product_link": "https://www.producthunt.com/r/p/1338542?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Cruise",
+        "slug": "cruise-2",
+        "desc": "Open-source software factory: from ticket to reviewed PR",
+        "desc_zh": "Open-source software factory: from ticket to reviewed PR",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/cruise-2",
+        "product_link": "https://www.producthunt.com/r/p/1339401?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-02": [
@@ -834,6 +542,56 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/invio-xero-mcp-connector",
         "product_link": "https://www.producthunt.com/r/p/1339896?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SubQ Savant",
+        "slug": "subq-savant",
+        "desc": "A 4M-token reasoning model for long documents and code",
+        "desc_zh": "A 4M-token reasoning model for long documents and code",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/subq-savant",
+        "product_link": "https://www.producthunt.com/r/p/1340510?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Postproxy Ads",
+        "slug": "postproxy",
+        "desc": "Boost posts and run ad campaigns via API or your agent",
+        "desc_zh": "Boost posts and run ad campaigns via API or your agent",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/postproxy",
+        "product_link": "https://www.producthunt.com/r/p/1340495?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Alesia",
+        "slug": "alesia",
+        "desc": "On-device AI Firewall for Agents, Data & Shadow AI",
+        "desc_zh": "On-device AI Firewall for Agents, Data & Shadow AI",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/alesia",
+        "product_link": "https://www.producthunt.com/r/p/1341048?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Gemini 4 Live & Live Translate",
+        "slug": "gemini-6",
+        "desc": "Faster live voice AI and speech translation in 70+ languages",
+        "desc_zh": "Faster live voice AI and speech translation in 70+ languages",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/gemini-6",
+        "product_link": "https://www.producthunt.com/r/p/1340596?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Xtensio for Claude and ChatGPT",
+        "slug": "xtensio",
+        "desc": "AI researches, writes, designs. Team edits. Client says yes.",
+        "desc_zh": "AI researches, writes, designs. Team edits. Client says yes.",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/xtensio",
+        "product_link": "https://www.producthunt.com/r/p/1340730?app_id=339",
         "source": "feed"
       }
     ],
@@ -1137,6 +895,16 @@
         "ph_link": "https://www.producthunt.com/products/qwen3",
         "product_link": "https://www.producthunt.com/r/p/1342770?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Featurebase",
+        "slug": "featurebase",
+        "desc": "All your customer-facing tools in one place",
+        "desc_zh": "All your customer-facing tools in one place",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/featurebase",
+        "product_link": "https://www.producthunt.com/r/p/1341842?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-04": [
@@ -1199,6 +967,16 @@
         "ph_link": "https://www.producthunt.com/products/pandaprobe",
         "product_link": "https://www.producthunt.com/r/p/1343080?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "numen",
+        "slug": "numen-2",
+        "desc": "A proactive AI assistant without an app",
+        "desc_zh": "A proactive AI assistant without an app",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/numen-2",
+        "product_link": "https://www.producthunt.com/r/p/1343753?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-05": [
@@ -1210,6 +988,178 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/spyfolio",
         "product_link": "https://www.producthunt.com/r/p/1345312?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Motn 2.0",
+        "slug": "motn-ai",
+        "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+        "desc_zh": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/motn-ai",
+        "product_link": "https://www.producthunt.com/r/p/1345497?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "name": "Ante",
+        "slug": "ante-3",
+        "desc": "The knowledge base for the AI era",
+        "desc_zh": "The knowledge base for the AI era",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ante-3",
+        "product_link": "https://www.producthunt.com/r/p/1347090?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Miga",
+        "slug": "miga",
+        "desc": "Turn TikTok and Instagram recipes into real recipes",
+        "desc_zh": "Turn TikTok and Instagram recipes into real recipes",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/miga",
+        "product_link": "https://www.producthunt.com/r/p/1346700?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Index for Mac",
+        "slug": "unite-for-macos",
+        "desc": "A Finder that finds things for you",
+        "desc_zh": "A Finder that finds things for you",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/unite-for-macos",
+        "product_link": "https://www.producthunt.com/r/p/1346193?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "OpenBase by Afterfault",
+        "slug": "openbase-by-afterfault",
+        "desc": "Browser infrastructure for AI agents",
+        "desc_zh": "Browser infrastructure for AI agents",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/openbase-by-afterfault",
+        "product_link": "https://www.producthunt.com/r/p/1346293?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hook Demo",
+        "slug": "hook-demo",
+        "desc": "Social content for your app, cut from your own footage",
+        "desc_zh": "Social content for your app, cut from your own footage",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hook-demo",
+        "product_link": "https://www.producthunt.com/r/p/1346828?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "HelpRange",
+        "slug": "helprange",
+        "desc": "Let buyers ask their own AI about your data room",
+        "desc_zh": "Let buyers ask their own AI about your data room",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/helprange",
+        "product_link": "https://www.producthunt.com/r/p/1345786?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "egomemo",
+        "slug": "egomemo",
+        "desc": "A Mac notes app that keeps your references in view",
+        "desc_zh": "A Mac notes app that keeps your references in view",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/egomemo",
+        "product_link": "https://www.producthunt.com/r/p/1346759?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Centaur Video",
+        "slug": "centaur-video",
+        "desc": "Create more human videos with help of an AI harness.",
+        "desc_zh": "Create more human videos with help of an AI harness.",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/centaur-video",
+        "product_link": "https://www.producthunt.com/r/p/1347143?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Verduni",
+        "slug": "verduni",
+        "desc": "Language learning, Tap-to-translate PDF & eBook reader",
+        "desc_zh": "Language learning, Tap-to-translate PDF & eBook reader",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/verduni",
+        "product_link": "https://www.producthunt.com/r/p/1346704?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Dimble",
+        "slug": "dimble",
+        "desc": "A different menu bar manager for macOS 27",
+        "desc_zh": "A different menu bar manager for macOS 27",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dimble",
+        "product_link": "https://www.producthunt.com/r/p/1346720?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "HippO",
+        "slug": "hippo-3",
+        "desc": "Your workstation's AI coding agents, in your pocket",
+        "desc_zh": "Your workstation's AI coding agents, in your pocket",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hippo-3",
+        "product_link": "https://www.producthunt.com/r/p/1346975?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "FirstRun",
+        "slug": "firstrun",
+        "desc": "Free AI onboarding audits on your own Claude plan",
+        "desc_zh": "Free AI onboarding audits on your own Claude plan",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/firstrun",
+        "product_link": "https://www.producthunt.com/r/p/1346292?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Virtual Audio Cable",
+        "slug": "virtual-audio-cable",
+        "desc": "Record, route and mix audio between Windows apps",
+        "desc_zh": "Record, route and mix audio between Windows apps",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/virtual-audio-cable",
+        "product_link": "https://www.producthunt.com/r/p/1346337?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Prestream",
+        "slug": "prestream",
+        "desc": "Interview answers in your Mac's notch, 100% local",
+        "desc_zh": "Interview answers in your Mac's notch, 100% local",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/prestream",
+        "product_link": "https://www.producthunt.com/r/p/1346205?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Morrow - Company Brain / Company OS",
+        "slug": "morrow-5",
+        "desc": "One brain for your company's people and AI agents",
+        "desc_zh": "One brain for your company's people and AI agents",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/morrow-5",
+        "product_link": "https://www.producthunt.com/r/p/1345959?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Opaline",
+        "slug": "rudel",
+        "desc": "Local analytics for Claude Code, Codex and Antigravity",
+        "desc_zh": "Local analytics for Claude Code, Codex and Antigravity",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rudel",
+        "product_link": "https://www.producthunt.com/r/p/1346519?app_id=339",
         "source": "feed"
       }
     ]
