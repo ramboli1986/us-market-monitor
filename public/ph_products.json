@@ -1,358 +1,6 @@
 {
-  "updated_at": "2026-12-10T10:10:10",
+  "updated_at": "2026-12-11T11:23:16",
   "days": {
-    "2026-12-03": [
-      {
-        "name": "Doodle 1.0 for Windows",
-        "slug": "doodle-5",
-        "desc": "Talk into any app, get meeting notes, grow new skills",
-        "desc_zh": "与任何应用程序交谈、获取会议记录、培养新技能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/doodle-5",
-        "product_link": "https://www.producthunt.com/r/p/1342942?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Netclicker",
-        "slug": "netclicker",
-        "desc": "Turn your phone into a streaming remote for your computer",
-        "desc_zh": "将您的手机变成计算机的流媒体遥控器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/netclicker",
-        "product_link": "https://www.producthunt.com/r/p/1341986?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "MiniMax M4",
-        "slug": "minimax",
-        "desc": "Scaling intelligence under compute constraints",
-        "desc_zh": "在计算限制下扩展智能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/minimax",
-        "product_link": "https://www.producthunt.com/r/p/1342606?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Duospot",
-        "slug": "duospot",
-        "desc": "Leave a photo in the spot it was taken",
-        "desc_zh": "在拍摄地点留下一张照片",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/duospot",
-        "product_link": "https://www.producthunt.com/r/p/1342452?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Chrupio",
-        "slug": "chrupio",
-        "desc": "Records Slack huddles, knows voices, runs on Claude Code",
-        "desc_zh": "记录 Slack 会议、识别声音、在 Claude Code 上运行",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/chrupio",
-        "product_link": "https://www.producthunt.com/r/p/1342287?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "MAI Transcribe 2.5",
-        "slug": "mai-image-2-3",
-        "desc": "Speech-to-text for 65 languages at $0.10 per audio hour",
-        "desc_zh": "65 种语言的语音转文本服务，每音频小时 0.10 美元",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/mai-image-2-3",
-        "product_link": "https://www.producthunt.com/r/p/1342226?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Padistry",
-        "slug": "padistry-trackpad-haptics-gestures",
-        "desc": "Textures and shortcuts for your Mac trackpad",
-        "desc_zh": "Mac 触控板的纹理和快捷方式",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
-        "product_link": "https://www.producthunt.com/r/p/1342088?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Dots for ChatGPT Plus",
-        "slug": "dots-by-openai",
-        "desc": "Your always-on AI agent now available on ChatGPT Plus",
-        "desc_zh": "ChatGPT Plus 现已提供您始终在线的 AI 代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/dots-by-openai",
-        "product_link": "https://www.producthunt.com/r/p/1342142?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Notchy",
-        "slug": "notchy-2",
-        "desc": "The notch Windows never had. Now it talks back.",
-        "desc_zh": "Windows 从未有过的缺口。现在它又回话了。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/notchy-2",
-        "product_link": "https://www.producthunt.com/r/p/1342167?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Stuck Hunt",
-        "slug": "stuck-hunt",
-        "desc": "Rex session cleanup game",
-        "desc_zh": "雷克斯会话清理游戏",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/stuck-hunt",
-        "product_link": "https://www.producthunt.com/r/p/1341927?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Capies",
-        "slug": "capies",
-        "desc": "Your desktop companion for a smoother workflow",
-        "desc_zh": "您的桌面伴侣，让工作流程更顺畅",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/capies",
-        "product_link": "https://www.producthunt.com/r/p/1342292?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Daymoon",
-        "slug": "daymoon",
-        "desc": "Can ChatGPT read your docs? Find out and fix what it can't",
-        "desc_zh": "ChatGPT 可以读取您的文档吗？找出并解决无法解决的问题",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/daymoon",
-        "product_link": "https://www.producthunt.com/r/p/1341758?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Deeta",
-        "slug": "deeta",
-        "desc": "Remembers what you need to know about your contacts",
-        "desc_zh": "记住您需要了解的有关联系人的信息",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/deeta",
-        "product_link": "https://www.producthunt.com/r/p/1342382?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Ripply Notes",
-        "slug": "ripply-notes",
-        "desc": "Sticky notes for your ChatGPT, Claude and Gemini chats",
-        "desc_zh": "ChatGPT、Claude 和 Gemini 聊天的便签",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ripply-notes",
-        "product_link": "https://www.producthunt.com/r/p/1342194?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Loupe",
-        "slug": "loupe-7",
-        "desc": "Point at your Mac app. Your agent fixes it.",
-        "desc_zh": "指向您的 Mac 应用程序。你的代理修复它。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/loupe-7",
-        "product_link": "https://www.producthunt.com/r/p/1342659?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Propello",
-        "slug": "propello-2",
-        "desc": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
-        "desc_zh": "与 Claude、Codex 或 Gemini 一起构建。以 8 美元/月的价格启动应用程序。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/propello-2",
-        "product_link": "https://www.producthunt.com/r/p/1342986?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Experiential Observability",
-        "slug": "experiential-labs",
-        "desc": "Agent first observability",
-        "desc_zh": "代理第一可观测性",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/experiential-labs",
-        "product_link": "https://www.producthunt.com/r/p/1342842?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "MacEx",
-        "slug": "macex",
-        "desc": "The Pro Finder for your Mac. Find files by describing them!",
-        "desc_zh": "适用于 Mac 的 Pro Finder。通过描述来查找文件！",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/macex",
-        "product_link": "https://www.producthunt.com/r/p/1342154?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Thren",
-        "slug": "thren",
-        "desc": "AI agents that reason over your team's real knowledge",
-        "desc_zh": "人工智能代理可以根据您团队的真实知识进行推理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/thren",
-        "product_link": "https://www.producthunt.com/r/p/1341873?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "1send",
-        "slug": "1send",
-        "desc": "Let your app, or your AI agent, send email in one call",
-        "desc_zh": "让您的应用程序或 AI 代理一次调用即可发送电子邮件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/1send",
-        "product_link": "https://www.producthunt.com/r/p/1342502?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Trotta Mail",
-        "slug": "trotta",
-        "desc": "Email for AI agents, screened before they read it",
-        "desc_zh": "人工智能代理的电子邮件，在阅读之前经过筛选",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/trotta",
-        "product_link": "https://www.producthunt.com/r/p/1342332?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Molmo 3",
-        "slug": "allen-institute-of-artificial-intelligence",
-        "desc": "Open 4B/8B vision-language models with 3D grounding",
-        "desc_zh": "具有 3D 基础的开放 4B/8B 视觉语言模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
-        "product_link": "https://www.producthunt.com/r/p/1342905?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Personae",
-        "slug": "personae-4",
-        "desc": "Run multiple Claude accounts at once",
-        "desc_zh": "一次运行多个克劳德帐户",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/personae-4",
-        "product_link": "https://www.producthunt.com/r/p/1343014?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Little Guard",
-        "slug": "little-guard",
-        "desc": "Leave agents running and lock it if someone touches your Mac",
-        "desc_zh": "让代理保持运行并在有人触摸您的 Mac 时将其锁定",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/little-guard",
-        "product_link": "https://www.producthunt.com/r/p/1341502?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Deskora",
-        "slug": "deskora-desktop-effects-for-mac",
-        "desc": "Animated seasonal effects over your Mac desktop",
-        "desc_zh": "Mac 桌面上的动画季节效果",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
-        "product_link": "https://www.producthunt.com/r/p/1342138?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "arewepostquantum.com",
-        "slug": "polylane",
-        "desc": "Check if your website uses post-quantum TLS",
-        "desc_zh": "检查您的网站是否使用后量子 TLS",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/polylane",
-        "product_link": "https://www.producthunt.com/r/p/1342541?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Writer Mode",
-        "slug": "writer-mode",
-        "desc": "A calm, accessible workspace for writing, research & AI",
-        "desc_zh": "一个适合写作、研究和人工智能的平静、方便的工作空间",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/writer-mode",
-        "product_link": "https://www.producthunt.com/r/p/1342643?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "HideTheRest",
-        "slug": "hidetherest",
-        "desc": "Hide, blur or black out any part of your Mac screen.",
-        "desc_zh": "Hide, blur or black out any part of your Mac screen.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/hidetherest",
-        "product_link": "https://www.producthunt.com/r/p/1341627?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Taonest",
-        "slug": "taonest",
-        "desc": "Share everyday moments around the interests you love",
-        "desc_zh": "Share everyday moments around the interests you love",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/taonest",
-        "product_link": "https://www.producthunt.com/r/p/1341878?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Qwen4-35B-A3B",
-        "slug": "qwen3",
-        "desc": "The first open-weight Qwen4 model built for local setups",
-        "desc_zh": "The first open-weight Qwen4 model built for local setups",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/qwen3",
-        "product_link": "https://www.producthunt.com/r/p/1342770?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Featurebase",
-        "slug": "featurebase",
-        "desc": "All your customer-facing tools in one place",
-        "desc_zh": "All your customer-facing tools in one place",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/featurebase",
-        "product_link": "https://www.producthunt.com/r/p/1341842?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ProhostAI",
-        "slug": "prohostai",
-        "desc": "Chat with AI agents & people in group chats, channels + DMs",
-        "desc_zh": "Chat with AI agents & people in group chats, channels + DMs",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/prohostai",
-        "product_link": "https://www.producthunt.com/r/p/1342443?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "OfinTech Desk 2.0",
-        "slug": "ofintech-desk",
-        "desc": "Accounting workspace for computing based on your books",
-        "desc_zh": "Accounting workspace for computing based on your books",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ofintech-desk",
-        "product_link": "https://www.producthunt.com/r/p/1342458?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Mantle | Funding Round Calculator",
-        "slug": "withmantle",
-        "desc": "Model your next round in real time.",
-        "desc_zh": "Model your next round in real time.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/withmantle",
-        "product_link": "https://www.producthunt.com/r/p/1342434?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Context Link",
-        "slug": "context-link",
-        "desc": "The AI company brain that works where you work",
-        "desc_zh": "The AI company brain that works where you work",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/context-link",
-        "product_link": "https://www.producthunt.com/r/p/1342584?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-04": [
       {
         "name": "Naksa",
@@ -1029,6 +677,16 @@
         "ph_link": "https://www.producthunt.com/products/rowel",
         "product_link": "https://www.producthunt.com/r/p/1348550?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Hronika",
+        "slug": "hronika",
+        "desc": "Version control for AI agents",
+        "desc_zh": "AI代理的版本控制",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hronika",
+        "product_link": "https://www.producthunt.com/r/p/1347295?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-08": [
@@ -1170,6 +828,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/powerlifter-tech",
         "product_link": "https://www.producthunt.com/r/p/1349955?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Sarastus",
+        "slug": "sarastus",
+        "desc": "Time your light, meals and sleep to beat jet lag",
+        "desc_zh": "安排好你的照明、进餐和睡眠时间，以克服时差反应",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/sarastus",
+        "product_link": "https://www.producthunt.com/r/p/1349970?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Koyal TTS by Plivo",
+        "slug": "plivo",
+        "desc": "TTS for voice agents native in 14+ languages all <200ms",
+        "desc_zh": "语音代理的 TTS 超过 14 种语言，全部 <200 毫秒",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/plivo",
+        "product_link": "https://www.producthunt.com/r/p/1351358?app_id=339",
         "source": "feed"
       }
     ],
@@ -1332,6 +1010,188 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/tavus",
         "product_link": "https://www.producthunt.com/r/p/1352678?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Nico",
+        "slug": "nico-2",
+        "desc": "AI desktop buddy. Share your screen, talk about anything.",
+        "desc_zh": "AI桌面好友。分享您的屏幕，谈论任何事情。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nico-2",
+        "product_link": "https://www.producthunt.com/r/p/1353274?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Nitrobase",
+        "slug": "nitrobase-2",
+        "desc": "Self-host Supabase, n8n and your apps on your own VPS",
+        "desc_zh": "在您自己的 VPS 上自行托管 Supabase、n8n 和您的应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nitrobase-2",
+        "product_link": "https://www.producthunt.com/r/p/1353187?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Claude Explore",
+        "slug": "claude-explore",
+        "desc": "Find, remix, and share what people make with Claude",
+        "desc_zh": "查找、重新混合并分享人们与 Claude 一起制作的作品",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/claude-explore",
+        "product_link": "https://www.producthunt.com/r/p/1352871?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "name": "Lumo Code",
+        "slug": "proton-2",
+        "desc": "Private AI coding for your terminal",
+        "desc_zh": "为您的终端进行私人人工智能编码",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/proton-2",
+        "product_link": "https://www.producthunt.com/r/p/1355434?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Brandfetch for ChatGPT",
+        "slug": "brandfetch",
+        "desc": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+        "desc_zh": "ChatGPT 中 5000 万多个品牌的真实徽标、颜色和字体",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/brandfetch",
+        "product_link": "https://www.producthunt.com/r/p/1354819?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Pane",
+        "slug": "pane-3",
+        "desc": "Your data, as abstract art: a living wallpaper for Mac",
+        "desc_zh": "您的数据，如抽象艺术：Mac 的动态壁纸",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/pane-3",
+        "product_link": "https://www.producthunt.com/r/p/1355295?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Claude Duet",
+        "slug": "claude-cowork-plugins",
+        "desc": "Your AI coworker that spots what needs attention",
+        "desc_zh": "您的人工智能同事可以发现需要注意的事项",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/claude-cowork-plugins",
+        "product_link": "https://www.producthunt.com/r/p/1355182?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Superintendent",
+        "slug": "superintendent-app",
+        "desc": "SQL desktop app for you and your AI, for CSVs and databases",
+        "desc_zh": "适合您和您的 AI、CSV 和数据库的 SQL 桌面应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/superintendent-app",
+        "product_link": "https://www.producthunt.com/r/p/1355159?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Vibe Kids",
+        "slug": "vibe-kids",
+        "desc": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+        "desc_zh": "面向儿童的 Vibe 编码：制作游戏并教授 AI（5-12 岁儿童）",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vibe-kids",
+        "product_link": "https://www.producthunt.com/r/p/1354818?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Clarify Signals",
+        "slug": "clarify-6",
+        "desc": "Buying signals, right in your CRM.",
+        "desc_zh": "购买信号就在您的 CRM 中。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/clarify-6",
+        "product_link": "https://www.producthunt.com/r/p/1354577?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Behavly",
+        "slug": "behavly-2",
+        "desc": "Agentic Analytics and Lifecycle Email for SaaS",
+        "desc_zh": "适用于 SaaS 的代理分析和生命周期电子邮件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/behavly-2",
+        "product_link": "https://www.producthunt.com/r/p/1354573?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Texthyper",
+        "slug": "texthyper",
+        "desc": "Open source read-it-later app built around highlights",
+        "desc_zh": "围绕亮点构建的开源稍后阅读应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/texthyper",
+        "product_link": "https://www.producthunt.com/r/p/1354505?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "frugl",
+        "slug": "frugl-3",
+        "desc": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+        "desc_zh": "在你的机器上微调 1B LLM。没有云 GPU。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/frugl-3",
+        "product_link": "https://www.producthunt.com/r/p/1354313?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Qwen-SVG",
+        "slug": "qwen4-max-preview",
+        "desc": "Unified Vision, Language & Audio Generation Through Code",
+        "desc_zh": "通过代码生成统一视觉、语言和音频",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/qwen4-max-preview",
+        "product_link": "https://www.producthunt.com/r/p/1354133?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SKYWALL",
+        "slug": "skywall-2",
+        "desc": "Set digital restrictions. Choose when and where to undo them",
+        "desc_zh": "设置数字限制。选择撤消它们的时间和地点",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/skywall-2",
+        "product_link": "https://www.producthunt.com/r/p/1354010?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "OpenNetMeter",
+        "slug": "opennetmeter",
+        "desc": "Know exactly which app is eating your data",
+        "desc_zh": "确切地知道哪个应用程序正在消耗您的数据",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/opennetmeter",
+        "product_link": "https://www.producthunt.com/r/p/1353827?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "TouchBar Layers",
+        "slug": "touchbar-layers",
+        "desc": "Your Claude and Codex limits, live on the Touch Bar",
+        "desc_zh": "您的 Claude 和 Codex 限制在 Touch Bar 上实时显示",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/touchbar-layers",
+        "product_link": "https://www.producthunt.com/r/p/1353605?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Exa 3.1",
+        "slug": "exa-ai",
+        "desc": "Faster search for AI agents, with a bigger structured index",
+        "desc_zh": "更快地搜索人工智能代理，具有更大的结构化索引",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/exa-ai",
+        "product_link": "https://www.producthunt.com/r/p/1354719?app_id=339",
         "source": "feed"
       }
     ]
