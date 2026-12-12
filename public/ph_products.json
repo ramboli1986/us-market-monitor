@@ -1,128 +1,6 @@
 {
-  "updated_at": "2026-12-11T11:23:16",
+  "updated_at": "2026-12-12T11:43:25",
   "days": {
-    "2026-12-04": [
-      {
-        "name": "Naksa",
-        "slug": "naksa",
-        "desc": "Free self-hostable PDF signing, whiteboard & diagram studio",
-        "desc_zh": "免费的自托管 PDF 签名、白板和图表工作室",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/naksa",
-        "product_link": "https://www.producthunt.com/r/p/1343623?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "AsoX",
-        "slug": "asox",
-        "desc": "ASO with Apple Ads data for indie iOS & Android developers",
-        "desc_zh": "面向独立 iOS 和 Android 开发者的 ASO 与 Apple 广告数据",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/asox",
-        "product_link": "https://www.producthunt.com/r/p/1343184?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Quantum Guard for Mac",
-        "slug": "quantum-guard-for-mac",
-        "desc": "Find and fix the post-quantum gaps on your Mac",
-        "desc_zh": "查找并修复 Mac 上的后量子间隙",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/quantum-guard-for-mac",
-        "product_link": "https://www.producthunt.com/r/p/1343589?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Lineage",
-        "slug": "lineage-4",
-        "desc": "git log --graph for research papers",
-        "desc_zh": "git log——研究论文图表",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/lineage-4",
-        "product_link": "https://www.producthunt.com/r/p/1343495?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Rex by Superlogical",
-        "slug": "superlogical",
-        "desc": "The magical, modern terminal",
-        "desc_zh": "The magical, modern terminal",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/superlogical",
-        "product_link": "https://www.producthunt.com/r/p/1343135?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "PandaProbe",
-        "slug": "pandaprobe",
-        "desc": "Help your agents make fewer mistakes.",
-        "desc_zh": "Help your agents make fewer mistakes.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/pandaprobe",
-        "product_link": "https://www.producthunt.com/r/p/1343080?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "numen",
-        "slug": "numen-2",
-        "desc": "A proactive AI assistant without an app",
-        "desc_zh": "A proactive AI assistant without an app",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/numen-2",
-        "product_link": "https://www.producthunt.com/r/p/1343753?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Andromeda Surgical",
-        "slug": "andromeda-surgical",
-        "desc": "iPad training app for robotic semi-autonomous iPad surgery",
-        "desc_zh": "iPad training app for robotic semi-autonomous iPad surgery",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/andromeda-surgical",
-        "product_link": "https://www.producthunt.com/r/p/1344265?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Concourse",
-        "slug": "concourse-2",
-        "desc": "Build proactive finance AI agents on your data",
-        "desc_zh": "Build proactive finance AI agents on your data",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/concourse-2",
-        "product_link": "https://www.producthunt.com/r/p/1343924?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "KidWarden",
-        "slug": "kidwarden",
-        "desc": "Catch dangerous texts on your kid's phone without snooping",
-        "desc_zh": "Catch dangerous texts on your kid's phone without snooping",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/kidwarden",
-        "product_link": "https://www.producthunt.com/r/p/1343166?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Buffy by Freebuff",
-        "slug": "freebuff-2",
-        "desc": "Your 100% free, unlimited personal AI assistant",
-        "desc_zh": "Your 100% free, unlimited personal AI assistant",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/freebuff-2",
-        "product_link": "https://www.producthunt.com/r/p/1344231?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Mina 2.0",
-        "slug": "mina-meeting-assistant",
-        "desc": "AI sales teammate that works the whole call with your reps",
-        "desc_zh": "AI sales teammate that works the whole call with your reps",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/mina-meeting-assistant",
-        "product_link": "https://www.producthunt.com/r/p/1343617?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-05": [
       {
         "name": "Spyfolio",
@@ -152,6 +30,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/nekomi",
         "product_link": "https://www.producthunt.com/r/p/1345665?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SnapDraw 2.0",
+        "slug": "snapdraw",
+        "desc": "Pin a screenshot on top and paste its path into your agent",
+        "desc_zh": "将屏幕截图固定在顶部并将其路径粘贴到您的代理中",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/snapdraw",
+        "product_link": "https://www.producthunt.com/r/p/1344916?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "horin",
+        "slug": "horin",
+        "desc": "a minimalistic, fast, native calendar for macOS",
+        "desc_zh": "适用于 macOS 的简约、快速、原生日历",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/horin",
+        "product_link": "https://www.producthunt.com/r/p/1345447?app_id=339",
         "source": "feed"
       }
     ],
@@ -374,6 +272,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/sayo",
         "product_link": "https://www.producthunt.com/r/p/1346277?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Floodlight",
+        "slug": "floodlight",
+        "desc": "Free, on-device photo and video search",
+        "desc_zh": "免费的设备上照片和视频搜索",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/floodlight",
+        "product_link": "https://www.producthunt.com/r/p/1346463?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hipshot",
+        "slug": "hipshot",
+        "desc": "A waist-level camera for iPhone Duo",
+        "desc_zh": "适用于 iPhone Duo 的腰部摄像头",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hipshot",
+        "product_link": "https://www.producthunt.com/r/p/1346968?app_id=339",
         "source": "feed"
       }
     ],
@@ -687,6 +605,46 @@
         "ph_link": "https://www.producthunt.com/products/hronika",
         "product_link": "https://www.producthunt.com/r/p/1347295?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "PdfMaker",
+        "slug": "pdfmaker",
+        "desc": "Turn HTML and CSS into print-ready CMYK PDF/X files",
+        "desc_zh": "将 HTML 和 CSS 转换为可打印的 CMYK PDF/X 文件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/pdfmaker",
+        "product_link": "https://www.producthunt.com/r/p/1348816?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Echoes",
+        "slug": "echoes-4",
+        "desc": "Call anyone, in any language, in a voice like yours",
+        "desc_zh": "用任何语言，用像您一样的声音给任何人打电话",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/echoes-4",
+        "product_link": "https://www.producthunt.com/r/p/1348657?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Zetdva",
+        "slug": "zetdva",
+        "desc": "Heart rate zones on the iPhone Lock Screen, no watch needed",
+        "desc_zh": "iPhone 锁屏上的心率区域，无需手表",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/zetdva",
+        "product_link": "https://www.producthunt.com/r/p/1347981?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ScreenRide for Tesla",
+        "slug": "screenride-for-tesla",
+        "desc": "Your Tesla's touchscreen as a Mac display and iPhone mirror",
+        "desc_zh": "将 Tesla 的触摸屏用作 Mac 显示屏和 iPhone 镜子",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/screenride-for-tesla",
+        "product_link": "https://www.producthunt.com/r/p/1348962?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-08": [
@@ -848,6 +806,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/plivo",
         "product_link": "https://www.producthunt.com/r/p/1351358?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Pocket Clear",
+        "slug": "pocket-clear-2",
+        "desc": "The 5-second expense tracker",
+        "desc_zh": "5 秒费用追踪器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/pocket-clear-2",
+        "product_link": "https://www.producthunt.com/r/p/1350740?app_id=339",
         "source": "feed"
       }
     ],
@@ -1192,6 +1160,68 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/exa-ai",
         "product_link": "https://www.producthunt.com/r/p/1354719?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Weaver",
+        "slug": "weaver-5",
+        "desc": "Your proactive AI agent for email and message",
+        "desc_zh": "您的电子邮件和消息主动人工智能代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/weaver-5",
+        "product_link": "https://www.producthunt.com/r/p/1355076?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Claude Duet",
+        "slug": "claude",
+        "desc": "Proactive AI agent for work",
+        "desc_zh": "主动式 AI 工作代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/claude",
+        "product_link": "https://www.producthunt.com/r/p/1355028?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "name": "GPT-6.3 Astra",
+        "slug": "openai",
+        "desc": "OpenAI's new flagship that sees, hears and works for hours",
+        "desc_zh": "OpenAI 的新旗舰可连续数小时观看、聆听和工作",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/openai",
+        "product_link": "https://www.producthunt.com/r/p/1356662?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SoloRiff",
+        "slug": "soloriff",
+        "desc": "AI sales agent that finds buyers, demos and closes",
+        "desc_zh": "人工智能销售代理寻找买家、演示并成交",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/soloriff",
+        "product_link": "https://www.producthunt.com/r/p/1356257?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Roma",
+        "slug": "roma-2",
+        "desc": "The to-do list for your AI agents",
+        "desc_zh": "AI 代理的待办事项列表",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/roma-2",
+        "product_link": "https://www.producthunt.com/r/p/1356260?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "POKO",
+        "slug": "poko",
+        "desc": "Your pet cat with superpowers",
+        "desc_zh": "你的宠物猫拥有超能力",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/poko",
+        "product_link": "https://www.producthunt.com/r/p/1357161?app_id=339",
         "source": "feed"
       }
     ]
