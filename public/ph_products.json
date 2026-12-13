@@ -1,58 +1,6 @@
 {
-  "updated_at": "2026-12-12T11:43:25",
+  "updated_at": "2026-12-13T09:27:47",
   "days": {
-    "2026-12-05": [
-      {
-        "name": "Spyfolio",
-        "slug": "spyfolio",
-        "desc": "SaaS competitor analysis with 48-hour email updates",
-        "desc_zh": "SaaS competitor analysis with 48-hour email updates",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/spyfolio",
-        "product_link": "https://www.producthunt.com/r/p/1345312?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Motn 2.0",
-        "slug": "motn-ai",
-        "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas",
-        "desc_zh": "Make video ads in Claude & ChatGPT, edit them on a canvas",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/motn-ai",
-        "product_link": "https://www.producthunt.com/r/p/1345497?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Nekomi",
-        "slug": "nekomi",
-        "desc": "Mixed-language AI subtitles on web, Premiere & Resolve",
-        "desc_zh": "Mixed-language AI subtitles on web, Premiere & Resolve",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/nekomi",
-        "product_link": "https://www.producthunt.com/r/p/1345665?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SnapDraw 2.0",
-        "slug": "snapdraw",
-        "desc": "Pin a screenshot on top and paste its path into your agent",
-        "desc_zh": "将屏幕截图固定在顶部并将其路径粘贴到您的代理中",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/snapdraw",
-        "product_link": "https://www.producthunt.com/r/p/1344916?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "horin",
-        "slug": "horin",
-        "desc": "a minimalistic, fast, native calendar for macOS",
-        "desc_zh": "适用于 macOS 的简约、快速、原生日历",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/horin",
-        "product_link": "https://www.producthunt.com/r/p/1345447?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-06": [
       {
         "name": "Ante",
@@ -292,6 +240,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/hipshot",
         "product_link": "https://www.producthunt.com/r/p/1346968?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Agent+ by Tarrasmart",
+        "slug": "agent-by-tarrasmart",
+        "desc": "Every missed chat in one inbox, plus tools to sell",
+        "desc_zh": "每一次错过的聊天都集中在一个收件箱中，以及可销售的工具",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/agent-by-tarrasmart",
+        "product_link": "https://www.producthunt.com/r/p/1345918?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "BrewPing",
+        "slug": "brewping",
+        "desc": "Control coding agents from your phone over your LAN",
+        "desc_zh": "通过 LAN 通过手机控制编码代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/brewping",
+        "product_link": "https://www.producthunt.com/r/p/1346980?app_id=339",
         "source": "feed"
       }
     ],
@@ -644,6 +612,76 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/screenride-for-tesla",
         "product_link": "https://www.producthunt.com/r/p/1348962?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "WorkTada",
+        "slug": "worktada",
+        "desc": "Your free work portfolio",
+        "desc_zh": "您的免费工作组合",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/worktada",
+        "product_link": "https://www.producthunt.com/r/p/1348954?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Matter Mail",
+        "slug": "matter-mail",
+        "desc": "Swipe through new mail and keep ongoing emails together",
+        "desc_zh": "滑动浏览新邮件并将正在进行的电子邮件放在一起",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/matter-mail",
+        "product_link": "https://www.producthunt.com/r/p/1348803?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "LocalBrief",
+        "slug": "localbrief",
+        "desc": "100% offline AI meeting recorder & studio for iPhone & Mac",
+        "desc_zh": "适用于 iPhone 和 Mac 的 100% 离线 AI 会议录音机和工作室",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/localbrief",
+        "product_link": "https://www.producthunt.com/r/p/1348986?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Rigvane",
+        "slug": "rigvane",
+        "desc": "Your PC's vitals in one small transparent Windows widget",
+        "desc_zh": "您的 PC 生命体征尽在一个小型透明 Windows 小部件中",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rigvane",
+        "product_link": "https://www.producthunt.com/r/p/1347939?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "yPrompt",
+        "slug": "yprompt",
+        "desc": "Read your script right next to the camera",
+        "desc_zh": "在相机旁边阅读您的脚本",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/yprompt",
+        "product_link": "https://www.producthunt.com/r/p/1348534?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ScrubiMail",
+        "slug": "scrubimail",
+        "desc": "Validate emails, before you send them",
+        "desc_zh": "在发送之前验证电子邮件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/scrubimail",
+        "product_link": "https://www.producthunt.com/r/p/1347784?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "PATCH SHELF",
+        "slug": "patch-shelf",
+        "desc": "Synthesizer Patch Sheets, MIDI & SysEx Recall",
+        "desc_zh": "合成器补丁表、MIDI 和 SysEx 调用",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/patch-shelf",
+        "product_link": "https://www.producthunt.com/r/p/1349181?app_id=339",
         "source": "feed"
       }
     ],
@@ -1181,6 +1219,26 @@
         "ph_link": "https://www.producthunt.com/products/claude",
         "product_link": "https://www.producthunt.com/r/p/1355028?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "LockView",
+        "slug": "lockview",
+        "desc": "Watch videos, browse the web and share apps on a locked Mac",
+        "desc_zh": "在锁定的 Mac 上观看视频、浏览网页和共享应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/lockview",
+        "product_link": "https://www.producthunt.com/r/p/1355088?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Gemini Transcribe 1 & Live 1",
+        "slug": "gemini-6",
+        "desc": "Google's speech-to-text for live calls and long recordings",
+        "desc_zh": "Google 用于实时通话和长时间录音的语音转文本功能",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/gemini-6",
+        "product_link": "https://www.producthunt.com/r/p/1354535?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-11": [
@@ -1222,6 +1280,68 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/poko",
         "product_link": "https://www.producthunt.com/r/p/1357161?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Aucert",
+        "slug": "aucert",
+        "desc": "AI experts that test your mobile app on every build",
+        "desc_zh": "人工智能专家在每个版本上测试您的移动应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/aucert",
+        "product_link": "https://www.producthunt.com/r/p/1356393?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Free AI Mastering",
+        "slug": "free-ai-mastering",
+        "desc": "AI mastering that runs in your browser – no upload to master",
+        "desc_zh": "AI mastering that runs in your browser – no upload to master",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/free-ai-mastering",
+        "product_link": "https://www.producthunt.com/r/p/1357136?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "DocsAlot Support Widget",
+        "slug": "docsalot-2",
+        "desc": "AI support answers from your docs, right on your website",
+        "desc_zh": "AI 支持您的文档中的答案，就在您的网站上",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/docsalot-2",
+        "product_link": "https://www.producthunt.com/r/p/1356712?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "name": "CabinCRM",
+        "slug": "cabincrm",
+        "desc": "A simple CRM that lives on your Mac. Pay once",
+        "desc_zh": "运行在 Mac 上的简单 CRM。支付一次",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/cabincrm",
+        "product_link": "https://www.producthunt.com/r/p/1357281?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "LittlePost",
+        "slug": "littlepost",
+        "desc": "Talk to your phone, and a real photo postcard is mailed",
+        "desc_zh": "对你的手机说话，一张真实的照片明信片就会寄出",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/littlepost",
+        "product_link": "https://www.producthunt.com/r/p/1357662?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Kite",
+        "slug": "kite-14",
+        "desc": "A calm, private, sidebar-first browser for Mac",
+        "desc_zh": "适用于 Mac 的平静、私密、侧边栏优先的浏览器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/kite-14",
+        "product_link": "https://www.producthunt.com/r/p/1357246?app_id=339",
         "source": "feed"
       }
     ]
