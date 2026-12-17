@@ -1,258 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:45:37",
+  "updated_at": "2026-12-17T02:04:43",
   "days": {
-    "2026-12-09": [
-      {
-        "name": "Ideogram 4.6 Dev",
-        "slug": "ideogram",
-        "desc": "Open-weights image editing model you can run on 24 GB",
-        "desc_zh": "Open-weights image editing model you can run on 24 GB",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ideogram",
-        "product_link": "https://www.producthunt.com/r/p/1352597?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Paranormal Activity Monitor",
-        "slug": "paranormal-activity-monitor",
-        "desc": "Kill what your agent left running on your Mac.",
-        "desc_zh": "Kill what your agent left running on your Mac.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/paranormal-activity-monitor",
-        "product_link": "https://www.producthunt.com/r/p/1352607?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Dotmail by OpenAI",
-        "slug": "openai",
-        "desc": "Give your ChatGPT agent its own email address",
-        "desc_zh": "Give your ChatGPT agent its own email address",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/openai",
-        "product_link": "https://www.producthunt.com/r/p/1351922?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SendMQ",
-        "slug": "sendmq",
-        "desc": "One API for background jobs and webhooks",
-        "desc_zh": "One API for background jobs and webhooks",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/sendmq",
-        "product_link": "https://www.producthunt.com/r/p/1352505?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Laminary",
-        "slug": "laminary",
-        "desc": "Each team's AI sees pending, in progress, and complete code",
-        "desc_zh": "Each team's AI sees pending, in progress, and complete code",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/laminary",
-        "product_link": "https://www.producthunt.com/r/p/1352275?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "baton",
-        "slug": "baton-10",
-        "desc": "Keep coding when one Claude subscription runs out",
-        "desc_zh": "Keep coding when one Claude subscription runs out",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/baton-10",
-        "product_link": "https://www.producthunt.com/r/p/1352336?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Encore",
-        "slug": "encore-3",
-        "desc": "Let your agent ship to production in your own cloud",
-        "desc_zh": "Let your agent ship to production in your own cloud",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/encore-3",
-        "product_link": "https://www.producthunt.com/r/p/1352551?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "camelRun by camelAI",
-        "slug": "camelai",
-        "desc": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-        "desc_zh": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/camelai",
-        "product_link": "https://www.producthunt.com/r/p/1352983?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Dicta",
-        "slug": "dicta-2",
-        "desc": "Local dictation with voice triggers for custom actions",
-        "desc_zh": "Local dictation with voice triggers for custom actions",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/dicta-2",
-        "product_link": "https://www.producthunt.com/r/p/1353028?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Programmable Tooltip for Mac",
-        "slug": "programmable-tooltip-for-mac",
-        "desc": "Select text and instantly run any custom action you created",
-        "desc_zh": "Select text and instantly run any custom action you created",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
-        "product_link": "https://www.producthunt.com/r/p/1353201?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "AI Search Console by Writesonic",
-        "slug": "writesonic-2",
-        "desc": "Search Console for ChatGPT: from mention to conversion",
-        "desc_zh": "Search Console for ChatGPT: from mention to conversion",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/writesonic-2",
-        "product_link": "https://www.producthunt.com/r/p/1353406?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "MiniMax Code",
-        "slug": "minimax",
-        "desc": "Coding harness and desktop agent built for token efficiency",
-        "desc_zh": "Coding harness and desktop agent built for token efficiency",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/minimax",
-        "product_link": "https://www.producthunt.com/r/p/1351803?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "TakTakBeam",
-        "slug": "taktakbeam",
-        "desc": "Send files with light, iPhone to Android",
-        "desc_zh": "Send files with light, iPhone to Android",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/taktakbeam",
-        "product_link": "https://www.producthunt.com/r/p/1353559?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Gemini Minis",
-        "slug": "g-suite-2",
-        "desc": "An agent model built for privacy and teamwork",
-        "desc_zh": "An agent model built for privacy and teamwork",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/g-suite-2",
-        "product_link": "https://www.producthunt.com/r/p/1352652?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Recap",
-        "slug": "recap-10",
-        "desc": "Open-source session replay that runs in your own Supabase",
-        "desc_zh": "Open-source session replay that runs in your own Supabase",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/recap-10",
-        "product_link": "https://www.producthunt.com/r/p/1352288?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tavus PAL Portal",
-        "slug": "tavus",
-        "desc": "In-person AI kiosk that talks, listens and takes orders",
-        "desc_zh": "In-person AI kiosk that talks, listens and takes orders",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tavus",
-        "product_link": "https://www.producthunt.com/r/p/1352678?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Nico",
-        "slug": "nico-2",
-        "desc": "AI desktop buddy. Share your screen, talk about anything.",
-        "desc_zh": "AI桌面好友。分享您的屏幕，谈论任何事情。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/nico-2",
-        "product_link": "https://www.producthunt.com/r/p/1353274?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Nitrobase",
-        "slug": "nitrobase-2",
-        "desc": "Self-host Supabase, n8n and your apps on your own VPS",
-        "desc_zh": "在您自己的 VPS 上自行托管 Supabase、n8n 和您的应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/nitrobase-2",
-        "product_link": "https://www.producthunt.com/r/p/1353187?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Claude Explore",
-        "slug": "claude-explore",
-        "desc": "Find, remix, and share what people make with Claude",
-        "desc_zh": "查找、重新混合并分享人们与 Claude 一起制作的作品",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/claude-explore",
-        "product_link": "https://www.producthunt.com/r/p/1352871?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Monid: Free Social API",
-        "slug": "monid",
-        "desc": "Scrape TikTok, YouTube, Reddit for free.",
-        "desc_zh": "Scrape TikTok, YouTube, Reddit for free.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/monid",
-        "product_link": "https://www.producthunt.com/r/p/1353210?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Klex Bots",
-        "slug": "klex-bots",
-        "desc": "Open Source AI Teammates for your Business",
-        "desc_zh": "为您的企业提供开源 AI 队友",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/klex-bots",
-        "product_link": "https://www.producthunt.com/r/p/1352368?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Duplo",
-        "slug": "duplo-2",
-        "desc": "The financial operating system for African businesses",
-        "desc_zh": "非洲企业的金融操作系统",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/duplo-2",
-        "product_link": "https://www.producthunt.com/r/p/1352263?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "AIDesigner Desktop",
-        "slug": "aidesigner",
-        "desc": "A design canvas your AI agents can work on",
-        "desc_zh": "您的人工智能代理可以使用的设计画布",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aidesigner",
-        "product_link": "https://www.producthunt.com/r/p/1353183?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Anime.js Editor",
-        "slug": "anime-js-editor",
-        "desc": "Animation editor for the web",
-        "desc_zh": "网络动画编辑器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/anime-js-editor",
-        "product_link": "https://www.producthunt.com/r/p/1352152?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Gleap 2",
-        "slug": "gleap",
-        "desc": "AI agents that turn user support tickets into merged code",
-        "desc_zh": "人工智能代理将用户支持票转化为合并代码",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/gleap",
-        "product_link": "https://www.producthunt.com/r/p/1351854?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-10": [
       {
         "name": "Lumo Code",
@@ -1162,6 +910,36 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/willow-voice",
         "product_link": "https://www.producthunt.com/r/p/1364381?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Opendive",
+        "slug": "opendive-2",
+        "desc": "Open-source Skydive alternative for Windows and macOS",
+        "desc_zh": "Open-source Skydive alternative for Windows and macOS",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/opendive-2",
+        "product_link": "https://www.producthunt.com/r/p/1364459?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Nemotron 3.5 Decision",
+        "slug": "nvidia",
+        "desc": "Intelligent Decision-Making for AI Agents",
+        "desc_zh": "Intelligent Decision-Making for AI Agents",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nvidia",
+        "product_link": "https://www.producthunt.com/r/p/1364453?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Clypy Teams",
+        "slug": "clypy",
+        "desc": "Saved replies for your whole team, on every device",
+        "desc_zh": "Saved replies for your whole team, on every device",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/clypy",
+        "product_link": "https://www.producthunt.com/r/p/1364586?app_id=339",
         "source": "feed"
       }
     ]
