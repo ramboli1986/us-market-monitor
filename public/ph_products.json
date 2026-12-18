@@ -1,268 +1,6 @@
 {
-  "updated_at": "2026-12-17T02:04:43",
+  "updated_at": "2026-12-18T01:10:21",
   "days": {
-    "2026-12-10": [
-      {
-        "name": "Lumo Code",
-        "slug": "proton-2",
-        "desc": "Private AI coding for your terminal",
-        "desc_zh": "为您的终端进行私人人工智能编码",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/proton-2",
-        "product_link": "https://www.producthunt.com/r/p/1355434?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Brandfetch for ChatGPT",
-        "slug": "brandfetch",
-        "desc": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
-        "desc_zh": "ChatGPT 中 5000 万多个品牌的真实徽标、颜色和字体",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/brandfetch",
-        "product_link": "https://www.producthunt.com/r/p/1354819?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Pane",
-        "slug": "pane-3",
-        "desc": "Your data, as abstract art: a living wallpaper for Mac",
-        "desc_zh": "您的数据，如抽象艺术：Mac 的动态壁纸",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/pane-3",
-        "product_link": "https://www.producthunt.com/r/p/1355295?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Claude Duet",
-        "slug": "claude-cowork-plugins",
-        "desc": "Your AI coworker that spots what needs attention",
-        "desc_zh": "您的人工智能同事可以发现需要注意的事项",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/claude-cowork-plugins",
-        "product_link": "https://www.producthunt.com/r/p/1355182?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Superintendent",
-        "slug": "superintendent-app",
-        "desc": "SQL desktop app for you and your AI, for CSVs and databases",
-        "desc_zh": "适合您和您的 AI、CSV 和数据库的 SQL 桌面应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/superintendent-app",
-        "product_link": "https://www.producthunt.com/r/p/1355159?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Vibe Kids",
-        "slug": "vibe-kids",
-        "desc": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
-        "desc_zh": "面向儿童的 Vibe 编码：制作游戏并教授 AI（5-12 岁儿童）",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vibe-kids",
-        "product_link": "https://www.producthunt.com/r/p/1354818?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Clarify Signals",
-        "slug": "clarify-6",
-        "desc": "Buying signals, right in your CRM.",
-        "desc_zh": "购买信号就在您的 CRM 中。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/clarify-6",
-        "product_link": "https://www.producthunt.com/r/p/1354577?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Behavly",
-        "slug": "behavly-2",
-        "desc": "Agentic Analytics and Lifecycle Email for SaaS",
-        "desc_zh": "适用于 SaaS 的代理分析和生命周期电子邮件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/behavly-2",
-        "product_link": "https://www.producthunt.com/r/p/1354573?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Texthyper",
-        "slug": "texthyper",
-        "desc": "Open source read-it-later app built around highlights",
-        "desc_zh": "围绕亮点构建的开源稍后阅读应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/texthyper",
-        "product_link": "https://www.producthunt.com/r/p/1354505?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "frugl",
-        "slug": "frugl-3",
-        "desc": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
-        "desc_zh": "在你的机器上微调 1B LLM。没有云 GPU。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/frugl-3",
-        "product_link": "https://www.producthunt.com/r/p/1354313?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Qwen-SVG",
-        "slug": "qwen4-max-preview",
-        "desc": "Unified Vision, Language & Audio Generation Through Code",
-        "desc_zh": "通过代码生成统一视觉、语言和音频",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/qwen4-max-preview",
-        "product_link": "https://www.producthunt.com/r/p/1354133?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SKYWALL",
-        "slug": "skywall-2",
-        "desc": "Set digital restrictions. Choose when and where to undo them",
-        "desc_zh": "设置数字限制。选择撤消它们的时间和地点",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/skywall-2",
-        "product_link": "https://www.producthunt.com/r/p/1354010?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "OpenNetMeter",
-        "slug": "opennetmeter",
-        "desc": "Know exactly which app is eating your data",
-        "desc_zh": "确切地知道哪个应用程序正在消耗您的数据",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/opennetmeter",
-        "product_link": "https://www.producthunt.com/r/p/1353827?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "TouchBar Layers",
-        "slug": "touchbar-layers",
-        "desc": "Your Claude and Codex limits, live on the Touch Bar",
-        "desc_zh": "您的 Claude 和 Codex 限制在 Touch Bar 上实时显示",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/touchbar-layers",
-        "product_link": "https://www.producthunt.com/r/p/1353605?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Exa 3.1",
-        "slug": "exa-ai",
-        "desc": "Faster search for AI agents, with a bigger structured index",
-        "desc_zh": "更快地搜索人工智能代理，具有更大的结构化索引",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/exa-ai",
-        "product_link": "https://www.producthunt.com/r/p/1354719?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Weaver",
-        "slug": "weaver-5",
-        "desc": "Your proactive AI agent for email and message",
-        "desc_zh": "您的电子邮件和消息主动人工智能代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/weaver-5",
-        "product_link": "https://www.producthunt.com/r/p/1355076?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Claude Duet",
-        "slug": "claude",
-        "desc": "Proactive AI agent for work",
-        "desc_zh": "主动式 AI 工作代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/claude",
-        "product_link": "https://www.producthunt.com/r/p/1355028?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "LockView",
-        "slug": "lockview",
-        "desc": "Watch videos, browse the web and share apps on a locked Mac",
-        "desc_zh": "在锁定的 Mac 上观看视频、浏览网页和共享应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/lockview",
-        "product_link": "https://www.producthunt.com/r/p/1355088?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Gemini Transcribe 1 & Live 1",
-        "slug": "gemini-6",
-        "desc": "Google's speech-to-text for live calls and long recordings",
-        "desc_zh": "Google 用于实时通话和长时间录音的语音转文本功能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/gemini-6",
-        "product_link": "https://www.producthunt.com/r/p/1354535?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Alrighty",
-        "slug": "alrighty",
-        "desc": "A 10x better email experience",
-        "desc_zh": "A 10x better email experience",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/alrighty",
-        "product_link": "https://www.producthunt.com/r/p/1354881?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Lumier",
-        "slug": "lumier",
-        "desc": "Chat any idea into a studio-quality video",
-        "desc_zh": "Chat any idea into a studio-quality video",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/lumier",
-        "product_link": "https://www.producthunt.com/r/p/1355061?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Brandy",
-        "slug": "brandy-6",
-        "desc": "See what ChatGPT, Gemini and Perplexity say about you",
-        "desc_zh": "See what ChatGPT, Gemini and Perplexity say about you",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/brandy-6",
-        "product_link": "https://www.producthunt.com/r/p/1354835?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Website Conversion Audit",
-        "slug": "website-conversion-audit",
-        "desc": "Find where your site loses conversions (5 minutes AI audit).",
-        "desc_zh": "Find where your site loses conversions (5 minutes AI audit).",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/website-conversion-audit",
-        "product_link": "https://www.producthunt.com/r/p/1354854?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "TurnShift",
-        "slug": "turnshift",
-        "desc": "Google Calendar, for teams",
-        "desc_zh": "Google 日历，适用于团队",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/turnshift",
-        "product_link": "https://www.producthunt.com/r/p/1353948?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Blip AI for Linux",
-        "slug": "blip-ai-for-linux",
-        "desc": "Speech-to-text that works in every Linux app",
-        "desc_zh": "适用于每个 Linux 应用程序的语音转文本",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/blip-ai-for-linux",
-        "product_link": "https://www.producthunt.com/r/p/1354874?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "RideMyPark",
-        "slug": "ridemypark",
-        "desc": "Find skateparks, street spots and pump tracks near you",
-        "desc_zh": "查找您附近的滑板公园、街道景点和泵道",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ridemypark",
-        "product_link": "https://www.producthunt.com/r/p/1354921?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-11": [
       {
         "name": "GPT-6.3 Astra",
@@ -413,6 +151,16 @@
         "ph_link": "https://www.producthunt.com/products/motionmallow",
         "product_link": "https://www.producthunt.com/r/p/1356564?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Vibe Buddy",
+        "slug": "vibe-buddy",
+        "desc": "The desk robot that keeps an eye on your AI",
+        "desc_zh": "密切关注您的人工智能的桌面机器人",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vibe-buddy",
+        "product_link": "https://www.producthunt.com/r/p/1356803?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-12": [
@@ -525,6 +273,16 @@
         "ph_link": "https://www.producthunt.com/products/captable-by-lovie",
         "product_link": "https://www.producthunt.com/r/p/1358116?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "OneStats",
+        "slug": "onestats",
+        "desc": "37 million official statistics on a 3D globe, free API",
+        "desc_zh": "3700 万个 3D 地球官方统计数据，免费 API",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/onestats",
+        "product_link": "https://www.producthunt.com/r/p/1357466?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-13": [
@@ -606,6 +364,26 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/graphide-ci",
         "product_link": "https://www.producthunt.com/r/p/1359776?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Keyplar",
+        "slug": "keyplar",
+        "desc": "License keys, downloads & a customer portal for Stripe",
+        "desc_zh": "Stripe 的许可证密钥、下载和客户门户",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/keyplar",
+        "product_link": "https://www.producthunt.com/r/p/1359360?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Infino for OpenSearch",
+        "slug": "infino-ai",
+        "desc": "OpenSearch at 1/10th the cost. Same APIs, no Lucene",
+        "desc_zh": "OpenSearch 的成本只有 1/10。相同的 API，没有 Lucene",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/infino-ai",
+        "product_link": "https://www.producthunt.com/r/p/1360323?app_id=339",
         "source": "feed"
       }
     ],
@@ -940,6 +718,218 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/clypy",
         "product_link": "https://www.producthunt.com/r/p/1364586?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Maptera",
+        "slug": "maptera",
+        "desc": "A map of places chosen by people you trust",
+        "desc_zh": "由您信任的人选择的地点的地图",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/maptera",
+        "product_link": "https://www.producthunt.com/r/p/1363289?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Vocci",
+        "slug": "vocci",
+        "desc": "Turn conversations into tasks for Claude or Codex",
+        "desc_zh": "将对话变成 Claude 或 Codex 的任务",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vocci",
+        "product_link": "https://www.producthunt.com/r/p/1364391?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Aina Ring",
+        "slug": "dune-4",
+        "desc": "AI ring that knows what you need. Control apps, agents, Mac.",
+        "desc_zh": "AI 戒指知道您需要什么。控制应用程序、代理、Mac。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dune-4",
+        "product_link": "https://www.producthunt.com/r/p/1364719?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Ateve",
+        "slug": "ateve",
+        "desc": "Search built for AI Agents for a fraction of the cost of Exa",
+        "desc_zh": "为 AI 代理构建的搜索，成本仅为 Exa 的一小部分",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ateve",
+        "product_link": "https://www.producthunt.com/r/p/1363308?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Bug Scouts",
+        "slug": "qa-tech",
+        "desc": "Agents map every user journey and hunt for hidden bugs",
+        "desc_zh": "代理绘制每个用户旅程并寻找隐藏的错误",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/qa-tech",
+        "product_link": "https://www.producthunt.com/r/p/1362899?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "EvalRouter by Kimpton",
+        "slug": "evalrouter-by-kimpton-2",
+        "desc": "One platform to run, compare and automate AI evals",
+        "desc_zh": "一个运行、比较和自动化人工智能评估的平台",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
+        "product_link": "https://www.producthunt.com/r/p/1363916?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SideChime",
+        "slug": "sidechime",
+        "desc": "Find your next customers in social conversations",
+        "desc_zh": "在社交对话中寻找您的下一个客户",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/sidechime",
+        "product_link": "https://www.producthunt.com/r/p/1364606?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Bezelcut",
+        "slug": "bezelcut",
+        "desc": "Turn any app screen recording into a 3D demo video on Mac",
+        "desc_zh": "在 Mac 上将任何应用程序屏幕录制转换为 3D 演示视频",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/bezelcut",
+        "product_link": "https://www.producthunt.com/r/p/1362832?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "name": "Tonen",
+        "slug": "tonen",
+        "desc": "Comments directly on your websites and prototypes",
+        "desc_zh": "直接在您的网站和原型上发表评论",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tonen",
+        "product_link": "https://www.producthunt.com/r/p/1364911?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Mailspring 2.0",
+        "slug": "mailspring",
+        "desc": "An email client you can reshape with a sentence",
+        "desc_zh": "一个可以用一句话重塑的电子邮件客户端",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/mailspring",
+        "product_link": "https://www.producthunt.com/r/p/1365673?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Gemini Decision 2",
+        "slug": "gemini-6",
+        "desc": "Faster multimodal decisions, tied #1 on AA Decision Index",
+        "desc_zh": "更快的多式联运决策，在 AA 决策指数中并列第一",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/gemini-6",
+        "product_link": "https://www.producthunt.com/r/p/1365295?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Google Maps Driving Simulator",
+        "slug": "google-maps-driving-simulator",
+        "desc": "Drive cars and trains anywhere on Earth in your browser",
+        "desc_zh": "在浏览器中驾驶汽车和火车前往地球上的任何地方",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/google-maps-driving-simulator",
+        "product_link": "https://www.producthunt.com/r/p/1366350?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Clueso AI",
+        "slug": "clueso",
+        "desc": "Edit any video by chatting",
+        "desc_zh": "通过聊天编辑任何视频",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/clueso",
+        "product_link": "https://www.producthunt.com/r/p/1365450?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Gemini Live 1 & Gemini Live Duplex 1",
+        "slug": "google",
+        "desc": "Real-time AI that sees, listens and speaks simultaneously",
+        "desc_zh": "同时看、听、说的实时人工智能",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/google",
+        "product_link": "https://www.producthunt.com/r/p/1366819?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Search Everything by Context.dev",
+        "slug": "context-dev",
+        "desc": "One API for web, papers, news, people, and companies",
+        "desc_zh": "适用于网络、论文、新闻、人员和公司的一个 API",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/context-dev",
+        "product_link": "https://www.producthunt.com/r/p/1366611?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Caramel-2",
+        "slug": "caramel-2-3",
+        "desc": "A free, open source voice model that sounds very human",
+        "desc_zh": "一个听起来非常人性化的免费开源语音模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/caramel-2-3",
+        "product_link": "https://www.producthunt.com/r/p/1365820?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Asa: Calendar",
+        "slug": "asa-calendar",
+        "desc": "A calm calendar for iCloud, Google and Outlook",
+        "desc_zh": "适用于 iCloud、Google 和 Outlook 的平静日历",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/asa-calendar",
+        "product_link": "https://www.producthunt.com/r/p/1365023?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hermes Mobile",
+        "slug": "hermes-4",
+        "desc": "The official Hermes Agent app for iOS and Android",
+        "desc_zh": "适用于 iOS 和 Android 的官方 Hermes Agent 应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hermes-4",
+        "product_link": "https://www.producthunt.com/r/p/1366436?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Metergraph Fine Tuned Models",
+        "slug": "metergraph",
+        "desc": "Fine-tune open-weight models on your production traces",
+        "desc_zh": "根据您的生产轨迹微调开放重量模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/metergraph",
+        "product_link": "https://www.producthunt.com/r/p/1366370?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ZPLAYER",
+        "slug": "zplayer",
+        "desc": "Zune HD-inspired Spotify player for Windows, Android and TV",
+        "desc_zh": "受 Zune HD 启发的 Spotify 播放器，适用于 Windows、Android 和电视",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/zplayer",
+        "product_link": "https://www.producthunt.com/r/p/1365541?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "InferCloud",
+        "slug": "infercloud",
+        "desc": "Provisioning and connecting local AI inference",
+        "desc_zh": "配置和连接本地人工智能推理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/infercloud",
+        "product_link": "https://www.producthunt.com/r/p/1365737?app_id=339",
         "source": "feed"
       }
     ]
