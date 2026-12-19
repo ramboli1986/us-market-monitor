@@ -1,168 +1,6 @@
 {
-  "updated_at": "2026-12-18T01:10:21",
+  "updated_at": "2026-12-19T01:03:46",
   "days": {
-    "2026-12-11": [
-      {
-        "name": "GPT-6.3 Astra",
-        "slug": "openai",
-        "desc": "OpenAI's new flagship that sees, hears and works for hours",
-        "desc_zh": "OpenAI 的新旗舰可连续数小时观看、聆听和工作",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/openai",
-        "product_link": "https://www.producthunt.com/r/p/1356662?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SoloRiff",
-        "slug": "soloriff",
-        "desc": "AI sales agent that finds buyers, demos and closes",
-        "desc_zh": "人工智能销售代理寻找买家、演示并成交",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/soloriff",
-        "product_link": "https://www.producthunt.com/r/p/1356257?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Roma",
-        "slug": "roma-2",
-        "desc": "The to-do list for your AI agents",
-        "desc_zh": "AI 代理的待办事项列表",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/roma-2",
-        "product_link": "https://www.producthunt.com/r/p/1356260?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "POKO",
-        "slug": "poko",
-        "desc": "Your pet cat with superpowers",
-        "desc_zh": "你的宠物猫拥有超能力",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/poko",
-        "product_link": "https://www.producthunt.com/r/p/1357161?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Aucert",
-        "slug": "aucert",
-        "desc": "AI experts that test your mobile app on every build",
-        "desc_zh": "人工智能专家在每个版本上测试您的移动应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aucert",
-        "product_link": "https://www.producthunt.com/r/p/1356393?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Free AI Mastering",
-        "slug": "free-ai-mastering",
-        "desc": "AI mastering that runs in your browser – no upload to master",
-        "desc_zh": "AI mastering that runs in your browser – no upload to master",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/free-ai-mastering",
-        "product_link": "https://www.producthunt.com/r/p/1357136?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "DocsAlot Support Widget",
-        "slug": "docsalot-2",
-        "desc": "AI support answers from your docs, right on your website",
-        "desc_zh": "AI 支持您的文档中的答案，就在您的网站上",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/docsalot-2",
-        "product_link": "https://www.producthunt.com/r/p/1356712?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Voyager",
-        "slug": "voyager-8",
-        "desc": "The AI studio for video, animation, music and 3D",
-        "desc_zh": "The AI studio for video, animation, music and 3D",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/voyager-8",
-        "product_link": "https://www.producthunt.com/r/p/1356395?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Instinct app",
-        "slug": "instinct-3",
-        "desc": "Message-first personal AI agent, now with its own app",
-        "desc_zh": "Message-first personal AI agent, now with its own app",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/instinct-3",
-        "product_link": "https://www.producthunt.com/r/p/1356085?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Ralio",
-        "slug": "ralio",
-        "desc": "Guardrails, identity and audit for AI agent payments",
-        "desc_zh": "Guardrails, identity and audit for AI agent payments",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ralio",
-        "product_link": "https://www.producthunt.com/r/p/1356396?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Oriancy StackGuard",
-        "slug": "oriancy-stackguard",
-        "desc": "Offline AST security linter + Auto-Fix for MCP & Docker",
-        "desc_zh": "Offline AST security linter + Auto-Fix for MCP & Docker",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/oriancy-stackguard",
-        "product_link": "https://www.producthunt.com/r/p/1356354?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Satellite",
-        "slug": "satellite-4",
-        "desc": "The development environment for coding agents",
-        "desc_zh": "The development environment for coding agents",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/satellite-4",
-        "product_link": "https://www.producthunt.com/r/p/1355670?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Agent Max by Animaker",
-        "slug": "animaker",
-        "desc": "An entire animation studio, packed into one AI agent",
-        "desc_zh": "整个动画工作室，打包到一个 AI 代理中",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/animaker",
-        "product_link": "https://www.producthunt.com/r/p/1355517?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SciSpace API",
-        "slug": "typeset",
-        "desc": "Run a full research agent in your app with one API call",
-        "desc_zh": "通过一次 API 调用在您的应用程序中运行完整的研究代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/typeset",
-        "product_link": "https://www.producthunt.com/r/p/1355878?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Motionmallow",
-        "slug": "motionmallow",
-        "desc": "The video editor for people who hate editing",
-        "desc_zh": "适合讨厌编辑的人的视频编辑器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/motionmallow",
-        "product_link": "https://www.producthunt.com/r/p/1356564?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Vibe Buddy",
-        "slug": "vibe-buddy",
-        "desc": "The desk robot that keeps an eye on your AI",
-        "desc_zh": "密切关注您的人工智能的桌面机器人",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vibe-buddy",
-        "product_link": "https://www.producthunt.com/r/p/1356803?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-12": [
       {
         "name": "CabinCRM",
@@ -282,6 +120,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/onestats",
         "product_link": "https://www.producthunt.com/r/p/1357466?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Revternal",
+        "slug": "revternal",
+        "desc": "Turn your product demo into a list of potential customers",
+        "desc_zh": "将您的产品演示变成潜在客户列表",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/revternal",
+        "product_link": "https://www.producthunt.com/r/p/1357979?app_id=339",
         "source": "feed"
       }
     ],
@@ -617,6 +465,26 @@
         "ph_link": "https://www.producthunt.com/products/tempo-labs",
         "product_link": "https://www.producthunt.com/r/p/1361565?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "KADS",
+        "slug": "kads",
+        "desc": "Turn your AI into a top 1% performance marketer",
+        "desc_zh": "将您的 AI 打造成排名前 1% 的绩效营销人员",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/kads",
+        "product_link": "https://www.producthunt.com/r/p/1362149?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Wandeo",
+        "slug": "wandeo",
+        "desc": "Your end-to-end AI director for product videos",
+        "desc_zh": "您的产品视频端到端 AI 总监",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/wandeo",
+        "product_link": "https://www.producthunt.com/r/p/1362167?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-15": [
@@ -799,6 +667,46 @@
         "ph_link": "https://www.producthunt.com/products/bezelcut",
         "product_link": "https://www.producthunt.com/r/p/1362832?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Clipwing",
+        "slug": "clipwing",
+        "desc": "Turn your startup content into videos",
+        "desc_zh": "将您的启动内容变成视频",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/clipwing",
+        "product_link": "https://www.producthunt.com/r/p/1363215?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Space World ’96",
+        "slug": "space-world-96",
+        "desc": "Immersive re-creation of the Nintendo Space World 1996 expo",
+        "desc_zh": "身临其境地重现 1996 年任天堂太空世界博览会",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/space-world-96",
+        "product_link": "https://www.producthunt.com/r/p/1363042?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Nabbra",
+        "slug": "nabbra",
+        "desc": "Clearer speech for people with hearing loss, on your phone",
+        "desc_zh": "让听力损失人士在手机上获得更清晰的语音",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nabbra",
+        "product_link": "https://www.producthunt.com/r/p/1364268?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "B8Grid",
+        "slug": "b8grid",
+        "desc": "Source control for parallel AI coding agents",
+        "desc_zh": "并行 AI 编码代理的源代码控制",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/b8grid",
+        "product_link": "https://www.producthunt.com/r/p/1364475?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-16": [
@@ -930,6 +838,358 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/infercloud",
         "product_link": "https://www.producthunt.com/r/p/1365737?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "FeatureTape",
+        "slug": "featuretape",
+        "desc": "Automate your products videos with prompts E2E!",
+        "desc_zh": "通过 E2E 提示自动化您的产品视频！",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/featuretape",
+        "product_link": "https://www.producthunt.com/r/p/1365260?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Habit Spatial",
+        "slug": "rtrvr-ai",
+        "desc": "RL environments that train AI on 3D CAD and real physics",
+        "desc_zh": "在 3D CAD 和真实物理上训练 AI 的 RL 环境",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rtrvr-ai",
+        "product_link": "https://www.producthunt.com/r/p/1366183?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Tandem for Mac",
+        "slug": "tandem-for-mac",
+        "desc": "Open-source Skydive alternative: a voice agent for your Mac",
+        "desc_zh": "开源 Skydive 替代方案：适用于 Mac 的语音代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tandem-for-mac",
+        "product_link": "https://www.producthunt.com/r/p/1365455?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "MAO",
+        "slug": "mao-multi-agentic-orchestration-tool",
+        "desc": "MAO is a desktop app for multi-agent coding",
+        "desc_zh": "MAO 是一个用于多代理编码的桌面应用程序",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
+        "product_link": "https://www.producthunt.com/r/p/1365604?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Gesit",
+        "slug": "gesit",
+        "desc": "Hands, eyes and ears for any AI app, and for accessibility",
+        "desc_zh": "任何人工智能应用程序的手、眼睛和耳朵，以及可访问性",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/gesit",
+        "product_link": "https://www.producthunt.com/r/p/1365343?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Proto-Mind",
+        "slug": "proto-mind",
+        "desc": "Turn a screen recording into a prototype you can try in chat",
+        "desc_zh": "将屏幕录制变成可以在聊天中尝试的原型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/proto-mind",
+        "product_link": "https://www.producthunt.com/r/p/1365412?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Infinomni",
+        "slug": "infinomni",
+        "desc": "Easily create and edit realistic 3D simulation environments",
+        "desc_zh": "轻松创建和编辑逼真的 3D 模拟环境",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/infinomni",
+        "product_link": "https://www.producthunt.com/r/p/1366175?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "OpenQodex",
+        "slug": "openqodex",
+        "desc": "Open source AI code review with your own AI subscription",
+        "desc_zh": "使用您自己的 AI 订阅进行开源 AI 代码审查",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/openqodex",
+        "product_link": "https://www.producthunt.com/r/p/1366854?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "name": "Murshid Browser",
+        "slug": "murshid-browser",
+        "desc": "An open-source Arc alternative with WebBrain AI in ⌘T",
+        "desc_zh": "⌘T 中 WebBrain AI 的开源 Arc 替代方案",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/murshid-browser",
+        "product_link": "https://www.producthunt.com/r/p/1366969?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Open Racer Sim",
+        "slug": "open-racer-sim",
+        "desc": "A racing sim in your browser",
+        "desc_zh": "浏览器中的赛车模拟游戏",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/open-racer-sim",
+        "product_link": "https://www.producthunt.com/r/p/1367194?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "stepinside",
+        "slug": "stepinside",
+        "desc": "Turn a real estate listing into a walkable 3D home tour",
+        "desc_zh": "将房地产列表变成适合步行的 3D 家居之旅",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/stepinside",
+        "product_link": "https://www.producthunt.com/r/p/1368029?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Yakatale",
+        "slug": "yakatale",
+        "desc": "Build-A-Bear for your kid's Yoto card icons",
+        "desc_zh": "为您孩子的 Yoto 卡片图标打造熊",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/yakatale",
+        "product_link": "https://www.producthunt.com/r/p/1368152?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Radiq",
+        "slug": "radiq",
+        "desc": "Radiq spots the work you repeat and builds the automation",
+        "desc_zh": "Radiq 发现您重复的工作并构建自动化",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/radiq",
+        "product_link": "https://www.producthunt.com/r/p/1368685?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Gamabl",
+        "slug": "gamabl",
+        "desc": "Play and make 3D games by chatting",
+        "desc_zh": "通过聊天玩和制作 3D 游戏",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/gamabl",
+        "product_link": "https://www.producthunt.com/r/p/1368750?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Termexo Server",
+        "slug": "termexo",
+        "desc": "Phone terminal for agents on servers that can't reach npm",
+        "desc_zh": "无法访问 npm 的服务器上的代理的电话终端",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/termexo",
+        "product_link": "https://www.producthunt.com/r/p/1367888?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Sprocket",
+        "slug": "sprocket-2",
+        "desc": "AI agent for building hardware products",
+        "desc_zh": "构建硬件产品的AI代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/sprocket-2",
+        "product_link": "https://www.producthunt.com/r/p/1367795?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Purrsuit",
+        "slug": "purrsuit-2",
+        "desc": "A cozy 3D cat-petting game you can play with friends",
+        "desc_zh": "一款舒适的 3D 猫咪抚摸游戏，您可以与朋友一起玩",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/purrsuit-2",
+        "product_link": "https://www.producthunt.com/r/p/1369117?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "FindMeProfit",
+        "slug": "findmeprofit",
+        "desc": "Your second set of eyes at every garage sale.",
+        "desc_zh": "每次车库拍卖时你的第二双眼睛。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/findmeprofit",
+        "product_link": "https://www.producthunt.com/r/p/1368592?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Ichi Go",
+        "slug": "ichi-go",
+        "desc": "From a prompt to a 3D house and permit plans",
+        "desc_zh": "从提示到 3D 房屋和许可计划",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ichi-go",
+        "product_link": "https://www.producthunt.com/r/p/1368689?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Aura",
+        "slug": "aura-50",
+        "desc": "Pendant that remembers your deliverables and gets them done",
+        "desc_zh": "吊坠可以记住您的交付成果并完成它们",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/aura-50",
+        "product_link": "https://www.producthunt.com/r/p/1368080?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "tinytoken",
+        "slug": "tinytoken",
+        "desc": "Track AI agent usage & resume chats from your Mac menu bar",
+        "desc_zh": "跟踪 AI 代理的使用情况并从 Mac 菜单栏恢复聊天",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tinytoken",
+        "product_link": "https://www.producthunt.com/r/p/1368448?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Suzu Transcribe",
+        "slug": "suzu-transcribe",
+        "desc": "Turn a song into sheet music for every instrument",
+        "desc_zh": "将歌曲变成每种乐器的乐谱",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/suzu-transcribe",
+        "product_link": "https://www.producthunt.com/r/p/1368474?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Neural Canvas",
+        "slug": "neural-canvas-3",
+        "desc": "AI draws as it talks. You change what happens next.",
+        "desc_zh": "人工智能边说话边画画。你改变接下来发生的事情。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/neural-canvas-3",
+        "product_link": "https://www.producthunt.com/r/p/1368384?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "NanoCorp",
+        "slug": "nanocorp",
+        "desc": "AI agents that build, launch and run your online business",
+        "desc_zh": "构建、启动和运营您的在线业务的人工智能代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nanocorp",
+        "product_link": "https://www.producthunt.com/r/p/1367946?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Drift: One Life",
+        "slug": "drift-one-life",
+        "desc": "Play a whole life from inside the human body",
+        "desc_zh": "从人体内部演绎一生",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/drift-one-life",
+        "product_link": "https://www.producthunt.com/r/p/1368567?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "TinySearch",
+        "slug": "tinysearch",
+        "desc": "Web search API built for agents",
+        "desc_zh": "为代理构建的网络搜索 API",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tinysearch",
+        "product_link": "https://www.producthunt.com/r/p/1368835?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Vaultite",
+        "slug": "vaultite",
+        "desc": "An knowledge base that you and all your AIs write together",
+        "desc_zh": "您和所有人工智能共同编写的知识库",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vaultite",
+        "product_link": "https://www.producthunt.com/r/p/1368729?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Spitball",
+        "slug": "spitball",
+        "desc": "Turn team brainstorms into working prototypes",
+        "desc_zh": "将团队头脑风暴转化为工作原型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/spitball",
+        "product_link": "https://www.producthunt.com/r/p/1368776?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hebbian RUA",
+        "slug": "hebbian-rua",
+        "desc": "The fastest, simplest way to control robots with AI",
+        "desc_zh": "用人工智能控制机器人的最快、最简单的方法",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hebbian-rua",
+        "product_link": "https://www.producthunt.com/r/p/1367604?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Bombastra",
+        "slug": "bombastra",
+        "desc": "Build shared worlds with ChatGPT and Astra 6.3",
+        "desc_zh": "使用 ChatGPT 和 Astra 6.3 构建共享世界",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/bombastra",
+        "product_link": "https://www.producthunt.com/r/p/1367360?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Cubicles",
+        "slug": "cubicles-lol",
+        "desc": "A world for builders to showcase, explore, and connect",
+        "desc_zh": "一个供构建者展示、探索和联系的世界",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/cubicles-lol",
+        "product_link": "https://www.producthunt.com/r/p/1368318?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ulpaso",
+        "slug": "ulpaso-2",
+        "desc": "Make a song with AI and edit it track by track",
+        "desc_zh": "使用 AI 制作歌曲并逐首编辑",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ulpaso-2",
+        "product_link": "https://www.producthunt.com/r/p/1367536?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Inflow AI",
+        "slug": "meridian-16",
+        "desc": "Bring AI to every text field for context aware output",
+        "desc_zh": "将人工智能引入每个文本字段以实现上下文感知输出",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/meridian-16",
+        "product_link": "https://www.producthunt.com/r/p/1367462?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Snap by Brila",
+        "slug": "snap-by-brila",
+        "desc": "Build a website from a single video of your business",
+        "desc_zh": "利用您企业的单个视频构建网站",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/snap-by-brila",
+        "product_link": "https://www.producthunt.com/r/p/1368016?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Revolte 2.0",
+        "slug": "revolte",
+        "desc": "Your always-on software factory. You approve what ships.",
+        "desc_zh": "您永远在线的软件工厂。你批准什么船。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/revolte",
+        "product_link": "https://www.producthunt.com/r/p/1368533?app_id=339",
         "source": "feed"
       }
     ]
