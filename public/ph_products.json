@@ -1,138 +1,6 @@
 {
-  "updated_at": "2026-12-19T01:03:46",
+  "updated_at": "2026-12-20T00:23:02",
   "days": {
-    "2026-12-12": [
-      {
-        "name": "CabinCRM",
-        "slug": "cabincrm",
-        "desc": "A simple CRM that lives on your Mac. Pay once",
-        "desc_zh": "运行在 Mac 上的简单 CRM。支付一次",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/cabincrm",
-        "product_link": "https://www.producthunt.com/r/p/1357281?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "LittlePost",
-        "slug": "littlepost",
-        "desc": "Talk to your phone, and a real photo postcard is mailed",
-        "desc_zh": "对你的手机说话，一张真实的照片明信片就会寄出",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/littlepost",
-        "product_link": "https://www.producthunt.com/r/p/1357662?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Kite",
-        "slug": "kite-14",
-        "desc": "A calm, private, sidebar-first browser for Mac",
-        "desc_zh": "适用于 Mac 的平静、私密、侧边栏优先的浏览器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/kite-14",
-        "product_link": "https://www.producthunt.com/r/p/1357246?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Doc2Doodle",
-        "slug": "doc2doodle",
-        "desc": "Turn any document into an AI explainer video in minutes",
-        "desc_zh": "Turn any document into an AI explainer video in minutes",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/doc2doodle",
-        "product_link": "https://www.producthunt.com/r/p/1357294?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Filament",
-        "slug": "filament-3",
-        "desc": "The free group chat for friends and their agents",
-        "desc_zh": "The free group chat for friends and their agents",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/filament-3",
-        "product_link": "https://www.producthunt.com/r/p/1357802?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SocialInbox",
-        "slug": "socialinbox",
-        "desc": "Read Threads and X in a Gmail- or Outlook-style inbox",
-        "desc_zh": "Read Threads and X in a Gmail- or Outlook-style inbox",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/socialinbox",
-        "product_link": "https://www.producthunt.com/r/p/1357983?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Oey! by VoiceTaking",
-        "slug": "voicetaking",
-        "desc": "Meeting notes with AI buddies, plus a one-line journal",
-        "desc_zh": "Meeting notes with AI buddies, plus a one-line journal",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/voicetaking",
-        "product_link": "https://www.producthunt.com/r/p/1358487?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Chargerless Ray",
-        "slug": "chargerless-ray",
-        "desc": "A 7g health tracker that charges from sunlight",
-        "desc_zh": "A 7g health tracker that charges from sunlight",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/chargerless-ray",
-        "product_link": "https://www.producthunt.com/r/p/1357269?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Aglit AI",
-        "slug": "aglit-ai",
-        "desc": "Control AI agents and desktops with your team",
-        "desc_zh": "与您的团队一起控制 AI 代理和桌面",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aglit-ai",
-        "product_link": "https://www.producthunt.com/r/p/1358065?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Freesolo Gym",
-        "slug": "freesolo-gym",
-        "desc": "Turn your AI product into a model you own",
-        "desc_zh": "将您的人工智能产品变成您拥有的模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/freesolo-gym",
-        "product_link": "https://www.producthunt.com/r/p/1357421?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "CapTable by Lovie",
-        "slug": "captable-by-lovie",
-        "desc": "Your cap table, MCP first. Built from the SAFEs you signed.",
-        "desc_zh": "你的股权结构表，首先是 MCP。根据您签署的 SAFE 构建。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/captable-by-lovie",
-        "product_link": "https://www.producthunt.com/r/p/1358116?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "OneStats",
-        "slug": "onestats",
-        "desc": "37 million official statistics on a 3D globe, free API",
-        "desc_zh": "3700 万个 3D 地球官方统计数据，免费 API",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/onestats",
-        "product_link": "https://www.producthunt.com/r/p/1357466?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Revternal",
-        "slug": "revternal",
-        "desc": "Turn your product demo into a list of potential customers",
-        "desc_zh": "将您的产品演示变成潜在客户列表",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/revternal",
-        "product_link": "https://www.producthunt.com/r/p/1357979?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-13": [
       {
         "name": "Google Antigravity v2.39.0",
@@ -485,6 +353,16 @@
         "ph_link": "https://www.producthunt.com/products/wandeo",
         "product_link": "https://www.producthunt.com/r/p/1362167?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "slug": "deepseek",
+        "desc": "Open-weight 1M-context model with parallel tool execution",
+        "desc_zh": "具有并行工具执行的开放权重 1M 上下文模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/deepseek",
+        "product_link": "https://www.producthunt.com/r/p/1361005?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-15": [
@@ -707,6 +585,16 @@
         "ph_link": "https://www.producthunt.com/products/b8grid",
         "product_link": "https://www.producthunt.com/r/p/1364475?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "polystatus.dev",
+        "slug": "polylane",
+        "desc": "A free status page for your site in seconds",
+        "desc_zh": "几秒钟内即可为您的网站提供免费状态页面",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/polylane",
+        "product_link": "https://www.producthunt.com/r/p/1363885?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-16": [
@@ -918,6 +806,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/openqodex",
         "product_link": "https://www.producthunt.com/r/p/1366854?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Agentrail",
+        "slug": "agentrail-2",
+        "desc": "Analytics, Evals & Gateway for AI Agent Users",
+        "desc_zh": "面向 AI 代理用户的分析、评估和网关",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/agentrail-2",
+        "product_link": "https://www.producthunt.com/r/p/1365425?app_id=339",
         "source": "feed"
       }
     ],
@@ -1190,6 +1088,58 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/revolte",
         "product_link": "https://www.producthunt.com/r/p/1368533?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Wring 2.0",
+        "slug": "wring",
+        "desc": "Redact secrets before you paste into AI, offline on your Mac",
+        "desc_zh": "在 Mac 上离线粘贴到 AI 之前编辑机密",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/wring",
+        "product_link": "https://www.producthunt.com/r/p/1367776?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Perplexity for Engineering",
+        "slug": "perplexity-ai",
+        "desc": "The coding agent that switches models mid-task",
+        "desc_zh": "在任务中切换模型的编码代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/perplexity-ai",
+        "product_link": "https://www.producthunt.com/r/p/1368066?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Muse Realtime Voice",
+        "slug": "meta-ai",
+        "desc": "Meta's real-time voice model with 200+ preset voices",
+        "desc_zh": "Meta的实时语音模型，预设200多种语音",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/meta-ai",
+        "product_link": "https://www.producthunt.com/r/p/1367900?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ElevenLabs Voice Changer v2",
+        "slug": "elevenlabs",
+        "desc": "Swap your voice but keep your emotion and timing",
+        "desc_zh": "改变你的声音，但保持你的情绪和时机",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/elevenlabs",
+        "product_link": "https://www.producthunt.com/r/p/1367277?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "name": "HeyGen Identity Vault",
+        "slug": "heygen",
+        "desc": "Protect your likeness from unauthorized AI avatar creation",
+        "desc_zh": "保护您的肖像免遭未经授权的人工智能头像创建",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/heygen",
+        "product_link": "https://www.producthunt.com/r/p/1369847?app_id=339",
         "source": "feed"
       }
     ]
