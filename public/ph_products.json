@@ -1,108 +1,6 @@
 {
-  "updated_at": "2026-12-20T00:23:02",
+  "updated_at": "2026-12-21T00:56:39",
   "days": {
-    "2026-12-13": [
-      {
-        "name": "Google Antigravity v2.39.0",
-        "slug": "google-antigravity",
-        "desc": "Fork conversations and bring your own Gemini API key",
-        "desc_zh": "Fork conversations and bring your own Gemini API key",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/google-antigravity",
-        "product_link": "https://www.producthunt.com/r/p/1359487?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Searchlight",
-        "slug": "searchlight-3",
-        "desc": "Search Mac apps, files and your Codex and Claude threads",
-        "desc_zh": "Search Mac apps, files and your Codex and Claude threads",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/searchlight-3",
-        "product_link": "https://www.producthunt.com/r/p/1359874?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Enio",
-        "slug": "enio",
-        "desc": "A local AI agent that does things on your computer",
-        "desc_zh": "A local AI agent that does things on your computer",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/enio",
-        "product_link": "https://www.producthunt.com/r/p/1360081?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "PixVerse V7",
-        "slug": "pixverse",
-        "desc": "A flagship AI video model for fast, precise production",
-        "desc_zh": "A flagship AI video model for fast, precise production",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/pixverse",
-        "product_link": "https://www.producthunt.com/r/p/1359227?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Workout Notes: Gym Tracker Log",
-        "slug": "workout-notes-gym-tracker-log",
-        "desc": "A convenient workout log. Can talk you through your routine.",
-        "desc_zh": "A convenient workout log. Can talk you through your routine.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
-        "product_link": "https://www.producthunt.com/r/p/1359970?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "notarity",
-        "slug": "notarity",
-        "desc": "Sign, notarise and apostille documents online",
-        "desc_zh": "在线签署、公证和海牙认证文件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/notarity",
-        "product_link": "https://www.producthunt.com/r/p/1359242?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ProxyRouter",
-        "slug": "proxyrouter",
-        "desc": "Give every Mac app its own proxy with no domain list, no TUN",
-        "desc_zh": "为每个 Mac 应用程序提供自己的代理，无需域列表，无需 TUN",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/proxyrouter",
-        "product_link": "https://www.producthunt.com/r/p/1359379?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Graphide CI",
-        "slug": "graphide-ci",
-        "desc": "GitHub Actions runners that scale builds and split tests",
-        "desc_zh": "可扩展构建和拆分测试的 GitHub Actions 运行器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/graphide-ci",
-        "product_link": "https://www.producthunt.com/r/p/1359776?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Keyplar",
-        "slug": "keyplar",
-        "desc": "License keys, downloads & a customer portal for Stripe",
-        "desc_zh": "Stripe 的许可证密钥、下载和客户门户",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/keyplar",
-        "product_link": "https://www.producthunt.com/r/p/1359360?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Infino for OpenSearch",
-        "slug": "infino-ai",
-        "desc": "OpenSearch at 1/10th the cost. Same APIs, no Lucene",
-        "desc_zh": "OpenSearch 的成本只有 1/10。相同的 API，没有 Lucene",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/infino-ai",
-        "product_link": "https://www.producthunt.com/r/p/1360323?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-14": [
       {
         "name": "Interarchy",
@@ -363,6 +261,36 @@
         "ph_link": "https://www.producthunt.com/products/deepseek",
         "product_link": "https://www.producthunt.com/r/p/1361005?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Fish Audio Realtime1-Mini",
+        "slug": "fish-speech",
+        "desc": "Open-weight full-duplex voice agent with 77 ms latency",
+        "desc_zh": "Open-weight full-duplex voice agent with 77 ms latency",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/fish-speech",
+        "product_link": "https://www.producthunt.com/r/p/1361495?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Helmo",
+        "slug": "helmo",
+        "desc": "Your coding agents, in the MacBook notch",
+        "desc_zh": "Your coding agents, in the MacBook notch",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/helmo",
+        "product_link": "https://www.producthunt.com/r/p/1360675?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Circul",
+        "slug": "circul",
+        "desc": "Garbage collection days for 1,600+ cities in Japan",
+        "desc_zh": "Garbage collection days for 1,600+ cities in Japan",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/circul",
+        "product_link": "https://www.producthunt.com/r/p/1361224?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-15": [
@@ -594,6 +522,36 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/polylane",
         "product_link": "https://www.producthunt.com/r/p/1363885?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "NotchOne",
+        "slug": "notchone",
+        "desc": "Your Mac's notch, for coding agents and everyday tools",
+        "desc_zh": "Your Mac's notch, for coding agents and everyday tools",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/notchone",
+        "product_link": "https://www.producthunt.com/r/p/1362727?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Upwind",
+        "slug": "upwind",
+        "desc": "Open-source Next.js runtime for Cloudflare Workers",
+        "desc_zh": "Open-source Next.js runtime for Cloudflare Workers",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/upwind",
+        "product_link": "https://www.producthunt.com/r/p/1364693?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Awake",
+        "slug": "awake-6",
+        "desc": "Keep your Mac awake when you need it",
+        "desc_zh": "Keep your Mac awake when you need it",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/awake-6",
+        "product_link": "https://www.producthunt.com/r/p/1363173?app_id=339",
         "source": "feed"
       }
     ],
@@ -1129,6 +1087,36 @@
         "ph_link": "https://www.producthunt.com/products/elevenlabs",
         "product_link": "https://www.producthunt.com/r/p/1367277?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "FolderKlick",
+        "slug": "folderklick",
+        "desc": "Click a Finder window and your save dialog jumps there",
+        "desc_zh": "Click a Finder window and your save dialog jumps there",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/folderklick",
+        "product_link": "https://www.producthunt.com/r/p/1368090?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hue",
+        "slug": "hue-5",
+        "desc": "Test your AI agent in simulated Gmail, Slack and more",
+        "desc_zh": "Test your AI agent in simulated Gmail, Slack and more",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hue-5",
+        "product_link": "https://www.producthunt.com/r/p/1368124?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Rocky",
+        "slug": "rocky-2",
+        "desc": "AI Code Review With Your Own Models & Cloud",
+        "desc_zh": "AI Code Review With Your Own Models & Cloud",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rocky-2",
+        "product_link": "https://www.producthunt.com/r/p/1369142?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-18": [
@@ -1140,6 +1128,28 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/heygen",
         "product_link": "https://www.producthunt.com/r/p/1369847?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Aureum",
+        "slug": "aureum-3",
+        "desc": "Talk to satellites. Track what’s really happening on Earth.",
+        "desc_zh": "Talk to satellites. Track what’s really happening on Earth.",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/aureum-3",
+        "product_link": "https://www.producthunt.com/r/p/1369872?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "name": "Tarry",
+        "slug": "tarry",
+        "desc": "A personal assistant that runs the AI on your own PC",
+        "desc_zh": "A personal assistant that runs the AI on your own PC",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tarry",
+        "product_link": "https://www.producthunt.com/r/p/1372290?app_id=339",
         "source": "feed"
       }
     ]
