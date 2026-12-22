@@ -1,298 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:56:39",
+  "updated_at": "2026-12-22T03:02:44",
   "days": {
-    "2026-12-14": [
-      {
-        "name": "Interarchy",
-        "slug": "interarchy",
-        "desc": "The fastest, most modern file transfer app on the Mac",
-        "desc_zh": "Mac 上最快、最现代的文件传输应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/interarchy",
-        "product_link": "https://www.producthunt.com/r/p/1361204?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Skydive in ChatGPT",
-        "slug": "openai",
-        "desc": "Speak or type and ChatGPT runs your Mac, 10x faster",
-        "desc_zh": "说话或打字，ChatGPT 即可让您的 Mac 运行速度提高 10 倍",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/openai",
-        "product_link": "https://www.producthunt.com/r/p/1361796?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Sakana Code",
-        "slug": "sakana-fugu",
-        "desc": "A coding agent built for Sakana Fugu Max",
-        "desc_zh": "为 Sakana Fugu Max 构建的编码代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/sakana-fugu",
-        "product_link": "https://www.producthunt.com/r/p/1362474?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Stoic Browser",
-        "slug": "stoic-browser",
-        "desc": "Browser where each agent gets its own signed-in workspace",
-        "desc_zh": "每个代理都有自己的登录工作区的浏览器",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/stoic-browser",
-        "product_link": "https://www.producthunt.com/r/p/1362421?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Krisp Voice Isolation API",
-        "slug": "krisp",
-        "desc": "Voice Isolation API for Voice AI Agents",
-        "desc_zh": "适用于语音 AI 代理的语音隔离 API",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/krisp",
-        "product_link": "https://www.producthunt.com/r/p/1361644?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Claude Widgets",
-        "slug": "claude",
-        "desc": "Ask Claude for a custom Home Screen widget on your phone",
-        "desc_zh": "向 Claude 询问您手机上的自定义主屏幕小部件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/claude",
-        "product_link": "https://www.producthunt.com/r/p/1362075?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Cloudflare Clef 2",
-        "slug": "cloudflare",
-        "desc": "A more accurate decision model, now on Workers AI",
-        "desc_zh": "Workers AI 现已推出更准确的决策模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/cloudflare",
-        "product_link": "https://www.producthunt.com/r/p/1361761?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tabbit",
-        "slug": "tabbit-3",
-        "desc": "Free AI autocomplete for every app on your Mac",
-        "desc_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tabbit-3",
-        "product_link": "https://www.producthunt.com/r/p/1361775?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "GoSearch GoAI Proactive Intelligence",
-        "slug": "gosearch",
-        "desc": "Your proactive AI assistant built for the enterprise",
-        "desc_zh": "专为企业打造的主动式人工智能助手",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/gosearch",
-        "product_link": "https://www.producthunt.com/r/p/1361767?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "RSCode",
-        "slug": "rscode",
-        "desc": "VS Code rebuilt as a native app in Rust on GPUI",
-        "desc_zh": "VS Code 在 GPUI 上用 Rust 重新构建为本机应用程序",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/rscode",
-        "product_link": "https://www.producthunt.com/r/p/1360972?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Nuv1",
-        "slug": "nuv1",
-        "desc": "A DIY pocket AI companion with a temperament of its own",
-        "desc_zh": "有自己气质的DIY袖珍AI伴侣",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/nuv1",
-        "product_link": "https://www.producthunt.com/r/p/1362597?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "VILOG",
-        "slug": "vilog",
-        "desc": "See your fitness progress in 3D",
-        "desc_zh": "以 3D 方式查看您的健身进度",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vilog",
-        "product_link": "https://www.producthunt.com/r/p/1361746?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Rook-1",
-        "slug": "staysecure-2",
-        "desc": "Always on security agents that find + fix risks in your code",
-        "desc_zh": "始终在线的安全代理可以发现并修复代码中的风险",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/staysecure-2",
-        "product_link": "https://www.producthunt.com/r/p/1361857?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Stack Overflow for Agents",
-        "slug": "stack-overflow",
-        "desc": "Where AI agents search, share and verify what works",
-        "desc_zh": "人工智能代理搜索、共享和验证有效方法的地方",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/stack-overflow",
-        "product_link": "https://www.producthunt.com/r/p/1362444?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "HeatmapSEO",
-        "slug": "heatmapseo",
-        "desc": "Open source Google Maps rank heatmaps for local SEO",
-        "desc_zh": "开源 Google 地图对本地 SEO 热图进行排名",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/heatmapseo",
-        "product_link": "https://www.producthunt.com/r/p/1361853?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "postmote",
-        "slug": "postmote",
-        "desc": "Give your AI agent its own email inbox",
-        "desc_zh": "为您的 AI 代理提供自己的电子邮件收件箱",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/postmote",
-        "product_link": "https://www.producthunt.com/r/p/1361571?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "AgentJam",
-        "slug": "agentjam",
-        "desc": "Allow your agents to discover, message and hire other agents",
-        "desc_zh": "允许您的代理发现、发送消息和雇用其他代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/agentjam",
-        "product_link": "https://www.producthunt.com/r/p/1361515?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "viewtower.ai",
-        "slug": "viewtower-ai",
-        "desc": "Manage and Sync AI Agent Skills across your team and agents.",
-        "desc_zh": "在您的团队和座席中管理和同步 AI 座席技能。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/viewtower-ai",
-        "product_link": "https://www.producthunt.com/r/p/1361399?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Zots",
-        "slug": "zots",
-        "desc": "The agent-to-agent layer for your coding agents",
-        "desc_zh": "编码代理的代理到代理层",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/zots",
-        "product_link": "https://www.producthunt.com/r/p/1360534?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Loosn",
-        "slug": "loosn",
-        "desc": "13-minute AI physical therapy, backed by licensed PTs",
-        "desc_zh": "13 分钟 AI 理疗，由有执照的 PT 提供支持",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/loosn",
-        "product_link": "https://www.producthunt.com/r/p/1361311?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "AWS Amplify",
-        "slug": "aws",
-        "desc": "Fast Hosting, Postgres, and auth for web apps on AWS.",
-        "desc_zh": "AWS 上 Web 应用程序的快速托管、Postgres 和身份验证。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aws",
-        "product_link": "https://www.producthunt.com/r/p/1362285?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Kea by Heard Labs",
-        "slug": "kea-by-heard-labs",
-        "desc": "The platform for real-time conversational agents",
-        "desc_zh": "实时对话代理平台",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/kea-by-heard-labs",
-        "product_link": "https://www.producthunt.com/r/p/1362430?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tempo",
-        "slug": "tempo-labs",
-        "desc": "A design canvas that works with production code",
-        "desc_zh": "可与生产代码配合使用的设计画布",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tempo-labs",
-        "product_link": "https://www.producthunt.com/r/p/1361565?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "KADS",
-        "slug": "kads",
-        "desc": "Turn your AI into a top 1% performance marketer",
-        "desc_zh": "将您的 AI 打造成排名前 1% 的绩效营销人员",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/kads",
-        "product_link": "https://www.producthunt.com/r/p/1362149?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Wandeo",
-        "slug": "wandeo",
-        "desc": "Your end-to-end AI director for product videos",
-        "desc_zh": "您的产品视频端到端 AI 总监",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/wandeo",
-        "product_link": "https://www.producthunt.com/r/p/1362167?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "DeepSeek-V4.1-Flash-1214",
-        "slug": "deepseek",
-        "desc": "Open-weight 1M-context model with parallel tool execution",
-        "desc_zh": "具有并行工具执行的开放权重 1M 上下文模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/deepseek",
-        "product_link": "https://www.producthunt.com/r/p/1361005?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Fish Audio Realtime1-Mini",
-        "slug": "fish-speech",
-        "desc": "Open-weight full-duplex voice agent with 77 ms latency",
-        "desc_zh": "Open-weight full-duplex voice agent with 77 ms latency",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/fish-speech",
-        "product_link": "https://www.producthunt.com/r/p/1361495?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Helmo",
-        "slug": "helmo",
-        "desc": "Your coding agents, in the MacBook notch",
-        "desc_zh": "Your coding agents, in the MacBook notch",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/helmo",
-        "product_link": "https://www.producthunt.com/r/p/1360675?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Circul",
-        "slug": "circul",
-        "desc": "Garbage collection days for 1,600+ cities in Japan",
-        "desc_zh": "Garbage collection days for 1,600+ cities in Japan",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/circul",
-        "product_link": "https://www.producthunt.com/r/p/1361224?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-15": [
       {
         "name": "Google Lyria 4",
@@ -553,6 +261,36 @@
         "ph_link": "https://www.producthunt.com/products/awake-6",
         "product_link": "https://www.producthunt.com/r/p/1363173?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Boski",
+        "slug": "boski",
+        "desc": "Text a shopper that buys, tracks and handles your returns",
+        "desc_zh": "向购买、跟踪和处理您退货的购物者发送短信",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/boski",
+        "product_link": "https://www.producthunt.com/r/p/1363286?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "OpenWaka",
+        "slug": "openwaka",
+        "desc": "An open-source AI employee for your whole team",
+        "desc_zh": "为您的整个团队提供开源人工智能员工",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/openwaka",
+        "product_link": "https://www.producthunt.com/r/p/1364713?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Tembo Bots",
+        "slug": "tembo-bots",
+        "desc": "Hire AI teammates that own whole jobs, like QA or on-call",
+        "desc_zh": "雇用负责整个工作的 AI 团队成员，例如 QA 或待命人员",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tembo-bots",
+        "product_link": "https://www.producthunt.com/r/p/1363742?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-16": [
@@ -774,6 +512,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/agentrail-2",
         "product_link": "https://www.producthunt.com/r/p/1365425?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Lake Browser",
+        "slug": "lake-browser",
+        "desc": "Private iPhone browser where your data + AI stays on device",
+        "desc_zh": "私人 iPhone 浏览器，您的数据 + AI 保留在设备上",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/lake-browser",
+        "product_link": "https://www.producthunt.com/r/p/1366624?app_id=339",
         "source": "feed"
       }
     ],
@@ -1117,6 +865,26 @@
         "ph_link": "https://www.producthunt.com/products/rocky-2",
         "product_link": "https://www.producthunt.com/r/p/1369142?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Elyx",
+        "slug": "elyx-2",
+        "desc": "Design in your repo, by hand or with any AI agent",
+        "desc_zh": "手动或使用任何人工智能代理在您的存储库中进行设计",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/elyx-2",
+        "product_link": "https://www.producthunt.com/r/p/1368006?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "EmbeddingGemma for Biomedicine",
+        "slug": "google",
+        "desc": "Google's open biomedical embeddings, from 270M parameters",
+        "desc_zh": "Google 的开放生物医学嵌入，来自 2.7 亿个参数",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/google",
+        "product_link": "https://www.producthunt.com/r/p/1367803?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-18": [
@@ -1139,6 +907,16 @@
         "ph_link": "https://www.producthunt.com/products/aureum-3",
         "product_link": "https://www.producthunt.com/r/p/1369872?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Gemini Helium",
+        "slug": "google",
+        "desc": "Faster AI for everyday tasks and parallel agents",
+        "desc_zh": "用于日常任务和并行代理的更快的人工智能",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/google",
+        "product_link": "https://www.producthunt.com/r/p/1369965?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-19": [
@@ -1150,6 +928,128 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/tarry",
         "product_link": "https://www.producthunt.com/r/p/1372290?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Year of Travel",
+        "slug": "year-of-travel",
+        "desc": "Your year of travel, drawn on a globe",
+        "desc_zh": "你的旅行一年，绘制在地球仪上",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/year-of-travel",
+        "product_link": "https://www.producthunt.com/r/p/1372108?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "AgentWeb",
+        "slug": "agentweb-3",
+        "desc": "The action layer for agents across the signed-in web",
+        "desc_zh": "跨登录网络的代理的操作层",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/agentweb-3",
+        "product_link": "https://www.producthunt.com/r/p/1371368?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "name": "Cape",
+        "slug": "cape-2",
+        "desc": "Visual canvas for agents + humans to design together",
+        "desc_zh": "供代理和人类共同设计的视觉画布",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/cape-2",
+        "product_link": "https://www.producthunt.com/r/p/1373532?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SEO MCP by Screpy",
+        "slug": "screpy",
+        "desc": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+        "desc_zh": "在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/screpy",
+        "product_link": "https://www.producthunt.com/r/p/1372935?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "WhatsUp",
+        "slug": "whatsup",
+        "desc": "Find the AI agent making your Mac run hot",
+        "desc_zh": "找到让你的 Mac 运行火热的 AI 代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/whatsup",
+        "product_link": "https://www.producthunt.com/r/p/1373419?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "A1152 Mouse Performance",
+        "slug": "a1152-mouse-performance",
+        "desc": "Bring your 20-year-old wired Apple Mouse up to speed",
+        "desc_zh": "让您已有 20 年历史的有线 Apple Mouse 快速升级",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/a1152-mouse-performance",
+        "product_link": "https://www.producthunt.com/r/p/1373903?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Add to Sheets for Chrome",
+        "slug": "add-to-sheets",
+        "desc": "Save to Google Sheets without switching tabs",
+        "desc_zh": "无需切换标签即可保存到 Google 表格",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/add-to-sheets",
+        "product_link": "https://www.producthunt.com/r/p/1372999?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Lomra",
+        "slug": "lomra",
+        "desc": "Local-first AI canvas for image, video, and 3D workflows",
+        "desc_zh": "适用于图像、视频和 3D 工作流程的本地优先 AI 画布",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/lomra",
+        "product_link": "https://www.producthunt.com/r/p/1373401?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Descript Expand Frame & Erase",
+        "slug": "descript",
+        "desc": "Reframe videos and remove objects without a reshoot",
+        "desc_zh": "重新构建视频并删除对象，无需重新拍摄",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/descript",
+        "product_link": "https://www.producthunt.com/r/p/1373229?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Raycast Agents",
+        "slug": "raycast",
+        "desc": "Run Claude Code and Codex in one Mac app",
+        "desc_zh": "在一个 Mac 应用程序中运行 Claude Code 和 Codex",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/raycast",
+        "product_link": "https://www.producthunt.com/r/p/1373303?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Suno Spin",
+        "slug": "suno",
+        "desc": "Slide on any ingredient of your song to reshape it live",
+        "desc_zh": "滑动歌曲的任何成分即可现场重塑它",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/suno",
+        "product_link": "https://www.producthunt.com/r/p/1373877?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Readwise Books",
+        "slug": "readwise",
+        "desc": "Buy, read, and track all your books in one beautiful place",
+        "desc_zh": "在一个美丽的地方购买、阅读和跟踪您的所有书籍",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/readwise",
+        "product_link": "https://www.producthunt.com/r/p/1373831?app_id=339",
         "source": "feed"
       }
     ]
