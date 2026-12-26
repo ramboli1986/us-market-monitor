@@ -1,68 +1,6 @@
 {
-  "updated_at": "2026-12-25T02:04:54",
+  "updated_at": "2026-12-26T02:00:49",
   "days": {
-    "2026-12-18": [
-      {
-        "name": "HeyGen Identity Vault",
-        "slug": "heygen",
-        "desc": "Protect your likeness from unauthorized AI avatar creation",
-        "desc_zh": "保护您的肖像免遭未经授权的人工智能头像创建",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/heygen",
-        "product_link": "https://www.producthunt.com/r/p/1369847?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Aureum",
-        "slug": "aureum-3",
-        "desc": "Talk to satellites. Track what’s really happening on Earth.",
-        "desc_zh": "Talk to satellites. Track what’s really happening on Earth.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/aureum-3",
-        "product_link": "https://www.producthunt.com/r/p/1369872?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Gemini Helium",
-        "slug": "google",
-        "desc": "Faster AI for everyday tasks and parallel agents",
-        "desc_zh": "用于日常任务和并行代理的更快的人工智能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/google",
-        "product_link": "https://www.producthunt.com/r/p/1369965?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Hinode",
-        "slug": "hinode",
-        "desc": "Cloud GPUs that keep your setup and pause themselves",
-        "desc_zh": "云 GPU 可保持您的设置并自行暂停",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/hinode",
-        "product_link": "https://www.producthunt.com/r/p/1369939?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Tidy Pane",
-        "slug": "tidy-pane",
-        "desc": "Mac windows that tidy themselves",
-        "desc_zh": "Mac 窗口可以自动清理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tidy-pane",
-        "product_link": "https://www.producthunt.com/r/p/1369684?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "edie",
-        "slug": "edie",
-        "desc": "Agentic video editor. Edit videos by just describing.",
-        "desc_zh": "Agentic video editor. Edit videos by just describing.",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/edie",
-        "product_link": "https://www.producthunt.com/r/p/1369390?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-19": [
       {
         "name": "Tarry",
@@ -497,6 +435,16 @@
         "ph_link": "https://www.producthunt.com/products/git-gp",
         "product_link": "https://www.producthunt.com/r/p/1375260?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Diffkind",
+        "slug": "diffkind",
+        "desc": "Catch broken API calls and get draft PRs when APIs change",
+        "desc_zh": "捕获损坏的 API 调用并在 API 更改时获取草稿 PR",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/diffkind",
+        "product_link": "https://www.producthunt.com/r/p/1374987?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-22": [
@@ -659,6 +607,16 @@
         "ph_link": "https://www.producthunt.com/products/prismfold",
         "product_link": "https://www.producthunt.com/r/p/1378063?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "ChatGPT Dot for Meetings",
+        "slug": "chatgpt",
+        "desc": "An AI meeting assistant that acts on your next steps",
+        "desc_zh": "指导您下一步行动的人工智能会议助手",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/chatgpt",
+        "product_link": "https://www.producthunt.com/r/p/1378106?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-23": [
@@ -770,6 +728,98 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/skylight-5",
         "product_link": "https://www.producthunt.com/r/p/1379889?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Airgen",
+        "slug": "airgen",
+        "desc": "Self-improving AI agent teams in your own cloud",
+        "desc_zh": "在您自己的云中自我完善的人工智能代理团队",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/airgen",
+        "product_link": "https://www.producthunt.com/r/p/1378677?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Flights by The Weather Channel",
+        "slug": "the-weather-channel",
+        "desc": "Know why your flight is late, not only that it is",
+        "desc_zh": "了解您的航班延误的原因，而不仅仅是原因",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/the-weather-channel",
+        "product_link": "https://www.producthunt.com/r/p/1379380?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-24": [
+      {
+        "name": "Vercel Drives",
+        "slug": "vercel",
+        "desc": "Persistent file storage for AI agents without a sandbox",
+        "desc_zh": "无需沙箱即可为 AI 代理提供持久文件存储",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vercel",
+        "product_link": "https://www.producthunt.com/r/p/1381025?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Comilla",
+        "slug": "comilla",
+        "desc": "Type on your Mac by moving your lips, no microphone",
+        "desc_zh": "通过移动嘴唇在 Mac 上打字，无需麦克风",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/comilla",
+        "product_link": "https://www.producthunt.com/r/p/1381071?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Bun 1.5",
+        "slug": "bun-4",
+        "desc": "Compile TypeScript and JavaScript to native executables",
+        "desc_zh": "将 TypeScript 和 JavaScript 编译为本机可执行文件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/bun-4",
+        "product_link": "https://www.producthunt.com/r/p/1381076?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "HeyMint",
+        "slug": "hey-mint",
+        "desc": "Open-source voice assistant that lives in your Mac's notch",
+        "desc_zh": "Mac 中的开源语音助手",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hey-mint",
+        "product_link": "https://www.producthunt.com/r/p/1381362?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Sound Generation in ChatGPT and Codex",
+        "slug": "chatgpt",
+        "desc": "Generate realistic sound for games, videos and animations",
+        "desc_zh": "为游戏、视频和动画生成逼真的声音",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/chatgpt",
+        "product_link": "https://www.producthunt.com/r/p/1380511?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Apps in ElevenCreative",
+        "slug": "elevencreative-by-elevenlabs",
+        "desc": "Turn the creative work you repeat into a one-click tool",
+        "desc_zh": "将您重复的创意工作变成一键工具",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+        "product_link": "https://www.producthunt.com/r/p/1380796?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Neutrino-2",
+        "slug": "neutrino-2",
+        "desc": "Frontier 26B reasoning in 4.8GB",
+        "desc_zh": "4.8GB 前沿 26B 推理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/neutrino-2",
+        "product_link": "https://www.producthunt.com/r/p/1381637?app_id=339",
         "source": "feed"
       }
     ]
