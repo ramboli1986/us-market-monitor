@@ -1,238 +1,6 @@
 {
-  "updated_at": "2026-12-28T01:55:29",
+  "updated_at": "2026-12-29T04:09:31",
   "days": {
-    "2026-12-21": [
-      {
-        "name": "Shell",
-        "slug": "shopify",
-        "desc": "Bespoke software for every business",
-        "desc_zh": "为每个企业定制软件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/shopify",
-        "product_link": "https://www.producthunt.com/r/p/1375701?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "tastelab",
-        "slug": "tastelab-2",
-        "desc": "Pick UI sketches before your coding agent builds them",
-        "desc_zh": "在编码代理构建 UI 草图之前选择它们",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/tastelab-2",
-        "product_link": "https://www.producthunt.com/r/p/1375252?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Matty",
-        "slug": "matty-2",
-        "desc": "Open-source chat client for desktop and web",
-        "desc_zh": "适用于桌面和 Web 的开源聊天客户端",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/matty-2",
-        "product_link": "https://www.producthunt.com/r/p/1375017?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "GPT-Ada",
-        "slug": "openai",
-        "desc": "OpenAI's new frontier model for chips, code and robots",
-        "desc_zh": "OpenAI 芯片、代码和机器人的新前沿模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/openai",
-        "product_link": "https://www.producthunt.com/r/p/1374917?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Claude Opus 5.6",
-        "slug": "claude",
-        "desc": "Anthropic's new model for coding, design and 3D builds",
-        "desc_zh": "Anthropic 用于编码、设计和 3D 构建的新模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/claude",
-        "product_link": "https://www.producthunt.com/r/p/1375417?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Eleven Lipsync",
-        "slug": "elevenlabs",
-        "desc": "Match each speaker’s lip movements to dubbed audio",
-        "desc_zh": "将每个演讲者的嘴唇动作与配音音频相匹配",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/elevenlabs",
-        "product_link": "https://www.producthunt.com/r/p/1374681?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "String",
-        "slug": "string-3",
-        "desc": "A marketplace where AI agents trade with each other",
-        "desc_zh": "人工智能代理相互交易的市场",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/string-3",
-        "product_link": "https://www.producthunt.com/r/p/1375891?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Muse Network by Meta",
-        "slug": "muse-by-meta",
-        "desc": "Let your AI agent make plans with your friends' agents",
-        "desc_zh": "让您的 AI 代理与朋友的代理一起制定计划",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/muse-by-meta",
-        "product_link": "https://www.producthunt.com/r/p/1375483?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Kimi K3.2 Flash",
-        "slug": "kimi-ai-assistant",
-        "desc": "Kimi’s first Flash model for everyday work",
-        "desc_zh": "Kimi 的第一个日常工作 Flash 模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/kimi-ai-assistant",
-        "product_link": "https://www.producthunt.com/r/p/1375804?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Flytrap",
-        "slug": "flytrap-2",
-        "desc": "The open-source firewall for AI hacking agents",
-        "desc_zh": "AI 黑客代理的开源防火墙",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/flytrap-2",
-        "product_link": "https://www.producthunt.com/r/p/1374553?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ox",
-        "slug": "ox",
-        "desc": "Text a bug, get a pull request",
-        "desc_zh": "发短信发送错误，获取拉取请求",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ox",
-        "product_link": "https://www.producthunt.com/r/p/1375102?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "T3 Air",
-        "slug": "t3-air",
-        "desc": "Free cloud agents for T3 Code",
-        "desc_zh": "T3 代码的免费云代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/t3-air",
-        "product_link": "https://www.producthunt.com/r/p/1374724?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Higgsfield Anime Studio",
-        "slug": "higgsfield",
-        "desc": "Turn scripts and manga into original anime series",
-        "desc_zh": "将剧本和漫画变成原创动画系列",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/higgsfield",
-        "product_link": "https://www.producthunt.com/r/p/1375290?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "PitchPop",
-        "slug": "pitchpop",
-        "desc": "Real-time vocal pitch monitor & 98 guided singing lessons",
-        "desc_zh": "实时音高监控和 98 门指导歌唱课程",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/pitchpop",
-        "product_link": "https://www.producthunt.com/r/p/1374189?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Flowhow",
-        "slug": "flowhow",
-        "desc": "The context layer for how your company works",
-        "desc_zh": "您公司运作方式的上下文层",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/flowhow",
-        "product_link": "https://www.producthunt.com/r/p/1374482?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Prohostings",
-        "slug": "prohostings",
-        "desc": "AI co-host for Airbnb and STR hosts, all on WhatsApp",
-        "desc_zh": "Airbnb 和 STR 房东的 AI 联合房东，全部通过 WhatsApp 进行",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/prohostings",
-        "product_link": "https://www.producthunt.com/r/p/1376158?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Suno Studio 2.1",
-        "slug": "suno",
-        "desc": "More control over video, vocals, and tools.",
-        "desc_zh": "对视频、声音和工具的更多控制。",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/suno",
-        "product_link": "https://www.producthunt.com/r/p/1375408?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "LFM3-DFlash2",
-        "slug": "lfm2",
-        "desc": "Run on-device LLMs up to 4.5x faster with draft trees",
-        "desc_zh": "使用草稿树，设备上的 LLM 运行速度提高了 4.5 倍",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/lfm2",
-        "product_link": "https://www.producthunt.com/r/p/1375340?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Google Antigravity Mobile",
-        "slug": "google-antigravity",
-        "desc": "Build, monitor and control AI agents from your phone",
-        "desc_zh": "通过手机构建、监控和控制 AI 代理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/google-antigravity",
-        "product_link": "https://www.producthunt.com/r/p/1375338?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Playyy",
-        "slug": "playyy",
-        "desc": "Create editable designs, decks & sites on one AI canvas",
-        "desc_zh": "Create editable designs, decks & sites on one AI canvas",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/playyy",
-        "product_link": "https://www.producthunt.com/r/p/1376114?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Mistral 5",
-        "slug": "mistral-7b",
-        "desc": "Open-weight frontier models for agentic and coding workloads",
-        "desc_zh": "Open-weight frontier models for agentic and coding workloads",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/mistral-7b",
-        "product_link": "https://www.producthunt.com/r/p/1375024?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "git.gp",
-        "slug": "git-gp",
-        "desc": "Turn your GitHub commits into a racing game",
-        "desc_zh": "Turn your GitHub commits into a racing game",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/git-gp",
-        "product_link": "https://www.producthunt.com/r/p/1375260?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Diffkind",
-        "slug": "diffkind",
-        "desc": "Catch broken API calls and get draft PRs when APIs change",
-        "desc_zh": "捕获损坏的 API 调用并在 API 更改时获取草稿 PR",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/diffkind",
-        "product_link": "https://www.producthunt.com/r/p/1374987?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-22": [
       {
         "name": "Perplexity Search API",
@@ -412,6 +180,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/second-brain-cloudflare",
         "product_link": "https://www.producthunt.com/r/p/1377989?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Conjuro",
+        "slug": "conjuro",
+        "desc": "Client calls to tasks to invoices, nothing goes unbilled",
+        "desc_zh": "客户调用任务到发票，没有任何未开票的情况",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/conjuro",
+        "product_link": "https://www.producthunt.com/r/p/1376384?app_id=339",
         "source": "feed"
       }
     ],
@@ -770,6 +548,58 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/kineforge-walker",
         "product_link": "https://www.producthunt.com/r/p/1383478?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "name": "Willow Notetaker for iOS",
+        "slug": "willow-voice",
+        "desc": "Meeting notes you can take with you",
+        "desc_zh": "您可以随身携带的会议记录",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/willow-voice",
+        "product_link": "https://www.producthunt.com/r/p/1386818?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Grind",
+        "slug": "grind-4",
+        "desc": "A macOS app for managing your beats and loops",
+        "desc_zh": "用于管理节拍和循环的 macOS 应用",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/grind-4",
+        "product_link": "https://www.producthunt.com/r/p/1386334?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Claude Cross-Project Messaging",
+        "slug": "claude",
+        "desc": "Let your Claude projects talk to each other",
+        "desc_zh": "让您的 Claude 项目相互对话",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/claude",
+        "product_link": "https://www.producthunt.com/r/p/1386062?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "visiongrep",
+        "slug": "visiongrep",
+        "desc": "grep for images, built for AI agents",
+        "desc_zh": "grep 用于图像，为 AI 代理构建",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/visiongrep",
+        "product_link": "https://www.producthunt.com/r/p/1385486?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ZigZag",
+        "slug": "zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+        "desc": "Modern tools for machine embroidery",
+        "desc_zh": "现代机绣工具",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+        "product_link": "https://www.producthunt.com/r/p/1386770?app_id=339",
         "source": "feed"
       }
     ]
