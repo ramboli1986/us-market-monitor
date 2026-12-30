@@ -1,198 +1,6 @@
 {
-  "updated_at": "2026-12-29T04:09:31",
+  "updated_at": "2026-12-30T02:24:55",
   "days": {
-    "2026-12-22": [
-      {
-        "name": "Perplexity Search API",
-        "slug": "perplexity-ai",
-        "desc": "Fast web search for AI agents, rebuilt on 100B+ documents",
-        "desc_zh": "Fast web search for AI agents, rebuilt on 100B+ documents",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/perplexity-ai",
-        "product_link": "https://www.producthunt.com/r/p/1376710?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Things MCP",
-        "slug": "things",
-        "desc": "Let your AI assistant organize your to-dos in Things",
-        "desc_zh": "Let your AI assistant organize your to-dos in Things",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/things",
-        "product_link": "https://www.producthunt.com/r/p/1377353?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Starship Tracker",
-        "slug": "starship-tracker",
-        "desc": "See where SpaceX's Starship is and replay every flight",
-        "desc_zh": "See where SpaceX's Starship is and replay every flight",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/starship-tracker",
-        "product_link": "https://www.producthunt.com/r/p/1376637?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "HNPeek",
-        "slug": "hnpeek",
-        "desc": "A friendlier way to read Hacker News’s comment section",
-        "desc_zh": "A friendlier way to read Hacker News’s comment section",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/hnpeek",
-        "product_link": "https://www.producthunt.com/r/p/1376744?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Lelu",
-        "slug": "lelu-ai",
-        "desc": "Guardrails for Claude Code, Codex and AI Agents",
-        "desc_zh": "Guardrails for Claude Code, Codex and AI Agents",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/lelu-ai",
-        "product_link": "https://www.producthunt.com/r/p/1378161?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Snugward",
-        "slug": "snugward",
-        "desc": "Find leaked API keys on your Mac and clear out the junk",
-        "desc_zh": "Find leaked API keys on your Mac and clear out the junk",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/snugward",
-        "product_link": "https://www.producthunt.com/r/p/1377833?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Ideogram 4.6 Layerize",
-        "slug": "ideogram",
-        "desc": "Turn any flat image into editable layers, text included",
-        "desc_zh": "Turn any flat image into editable layers, text included",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/ideogram",
-        "product_link": "https://www.producthunt.com/r/p/1377233?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Speechless",
-        "slug": "speechless-2",
-        "desc": "Silent Dictation for Mac",
-        "desc_zh": "Silent Dictation for Mac",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/speechless-2",
-        "product_link": "https://www.producthunt.com/r/p/1376837?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Bob",
-        "slug": "bob-6",
-        "desc": "Open-source 3D engine your AI agent can drive",
-        "desc_zh": "Open-source 3D engine your AI agent can drive",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/bob-6",
-        "product_link": "https://www.producthunt.com/r/p/1377569?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Devin for iPhone and iPad",
-        "slug": "devin-by-cognition",
-        "desc": "Start, steer and merge coding agent work from your phone",
-        "desc_zh": "Start, steer and merge coding agent work from your phone",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/devin-by-cognition",
-        "product_link": "https://www.producthunt.com/r/p/1377568?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "MusicXML Singer",
-        "slug": "musicxml-singer",
-        "desc": "Hear every choir part sung, by you or by your AI agent",
-        "desc_zh": "Hear every choir part sung, by you or by your AI agent",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/musicxml-singer",
-        "product_link": "https://www.producthunt.com/r/p/1376435?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Cherrypick",
-        "slug": "cherrypick-2",
-        "desc": "Turn visual references into AI-ready design instructions",
-        "desc_zh": "Turn visual references into AI-ready design instructions",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/cherrypick-2",
-        "product_link": "https://www.producthunt.com/r/p/1376805?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Osaurus for iPhone and iPad",
-        "slug": "osaurus",
-        "desc": "Call your agents running locally and have them call you back",
-        "desc_zh": "Call your agents running locally and have them call you back",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/osaurus",
-        "product_link": "https://www.producthunt.com/r/p/1377893?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SpareScope",
-        "slug": "sparescope",
-        "desc": "Turn a spare phone into a PCB microscope in your browser",
-        "desc_zh": "Turn a spare phone into a PCB microscope in your browser",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/sparescope",
-        "product_link": "https://www.producthunt.com/r/p/1377271?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ChatGPT Dot for Meetings",
-        "slug": "openai",
-        "desc": "An AI meeting assistant that acts on your next steps",
-        "desc_zh": "An AI meeting assistant that acts on your next steps",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/openai",
-        "product_link": "https://www.producthunt.com/r/p/1378106?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Prismfold",
-        "slug": "prismfold",
-        "desc": "A kaleidoscope camera you play by folding your iPhone",
-        "desc_zh": "A kaleidoscope camera you play by folding your iPhone",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/prismfold",
-        "product_link": "https://www.producthunt.com/r/p/1378063?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "ChatGPT Dot for Meetings",
-        "slug": "chatgpt",
-        "desc": "An AI meeting assistant that acts on your next steps",
-        "desc_zh": "指导您下一步行动的人工智能会议助手",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/chatgpt",
-        "product_link": "https://www.producthunt.com/r/p/1378106?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Second Brain for AI 4.2",
-        "slug": "second-brain-cloudflare",
-        "desc": "One open-source memory for Claude, ChatGPT and Cursor",
-        "desc_zh": "一种用于 Claude、ChatGPT 和 Cursor 的开源内存",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/second-brain-cloudflare",
-        "product_link": "https://www.producthunt.com/r/p/1377989?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Conjuro",
-        "slug": "conjuro",
-        "desc": "Client calls to tasks to invoices, nothing goes unbilled",
-        "desc_zh": "客户调用任务到发票，没有任何未开票的情况",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/conjuro",
-        "product_link": "https://www.producthunt.com/r/p/1376384?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-23": [
       {
         "name": "Flights by The Weather Channel",
@@ -457,6 +265,16 @@
         "ph_link": "https://www.producthunt.com/products/google-flow",
         "product_link": "https://www.producthunt.com/r/p/1382296?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Wee Woo",
+        "slug": "wee-woo",
+        "desc": "A security guard for your MacBook",
+        "desc_zh": "MacBook 的保安",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/wee-woo",
+        "product_link": "https://www.producthunt.com/r/p/1382693?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-26": [
@@ -549,6 +367,26 @@
         "ph_link": "https://www.producthunt.com/products/kineforge-walker",
         "product_link": "https://www.producthunt.com/r/p/1383478?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Invofox Field Provenance",
+        "slug": "invofox",
+        "desc": "See where every extracted value came from",
+        "desc_zh": "查看每个提取的值来自哪里",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/invofox",
+        "product_link": "https://www.producthunt.com/r/p/1384725?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Vessel",
+        "slug": "vessel-10",
+        "desc": "The fastest React framework",
+        "desc_zh": "最快的 React 框架",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vessel-10",
+        "product_link": "https://www.producthunt.com/r/p/1384564?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-27": [
@@ -600,6 +438,178 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
         "product_link": "https://www.producthunt.com/r/p/1386770?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Dinghy Chat",
+        "slug": "dinghy-2",
+        "desc": "Simple, open-source alternative to Crisp and Intercom",
+        "desc_zh": "Crisp 和 Intercom 的简单开源替代品",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dinghy-2",
+        "product_link": "https://www.producthunt.com/r/p/1385550?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "name": "NVIDIA Open Computer Agent (NOCA)",
+        "slug": "nvidia",
+        "desc": "Open-source AI agent for secure computer automation",
+        "desc_zh": "用于安全计算机自动化的开源人工智能代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nvidia",
+        "product_link": "https://www.producthunt.com/r/p/1388722?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Stint Browser",
+        "slug": "stint",
+        "desc": "A headless browser in Rust for scripts, crawlers and agents",
+        "desc_zh": "Rust 中的无头浏览器，用于脚本、爬虫和代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/stint",
+        "product_link": "https://www.producthunt.com/r/p/1388163?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Ask by AllthingsPM",
+        "slug": "all-things-pm-ai-pm-course",
+        "desc": "Ask a product question, see who said it and where",
+        "desc_zh": "询问产品问题，看看是谁说的以及在哪里说的",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+        "product_link": "https://www.producthunt.com/r/p/1387638?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Rimlet",
+        "slug": "rimlet",
+        "desc": "Control your Mac from the edges of its trackpad",
+        "desc_zh": "从触控板的边缘控制您的 Mac",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/rimlet",
+        "product_link": "https://www.producthunt.com/r/p/1388229?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Latte",
+        "slug": "latte",
+        "desc": "Queue up Claude Code, close your laptop, go to bed",
+        "desc_zh": "排队克劳德·代码，关闭笔记本电脑，上床睡觉",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/latte",
+        "product_link": "https://www.producthunt.com/r/p/1387672?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Andromedus",
+        "slug": "andromedus",
+        "desc": "The open-source realtime database for TypeScript",
+        "desc_zh": "TypeScript 的开源实时数据库",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/andromedus",
+        "product_link": "https://www.producthunt.com/r/p/1389022?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Nuko",
+        "slug": "nuko",
+        "desc": "AI-friendly browser-based motion design tool",
+        "desc_zh": "基于浏览器的人工智能友好运动设计工具",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/nuko",
+        "product_link": "https://www.producthunt.com/r/p/1388941?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "TinyASR by Telegram",
+        "slug": "telegram-messenger",
+        "desc": "Offline speech to text in 75 languages, about 35 MB a model",
+        "desc_zh": "75 种语言的离线语音转文本，每个模型约 35 MB",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/telegram-messenger",
+        "product_link": "https://www.producthunt.com/r/p/1387407?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Trinkets",
+        "slug": "trinkets",
+        "desc": "Tiny animated SVG illustrations",
+        "desc_zh": "微小的动画 SVG 插图",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/trinkets",
+        "product_link": "https://www.producthunt.com/r/p/1389026?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Cloudy",
+        "slug": "cloudy-7",
+        "desc": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+        "desc_zh": "仅 567 KB – Mac 菜单栏中的 Cloudflare Workers",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/cloudy-7",
+        "product_link": "https://www.producthunt.com/r/p/1387637?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Step Code",
+        "slug": "step-3-5-flash",
+        "desc": "StepFun’s coding agent for long-running tasks",
+        "desc_zh": "StepFun 用于长时间运行任务的编码代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/step-3-5-flash",
+        "product_link": "https://www.producthunt.com/r/p/1388631?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "SwapCap",
+        "slug": "swapcap",
+        "desc": "Remap your Mac keyboard visually like swapping keycaps",
+        "desc_zh": "以视觉方式重新映射 Mac 键盘，就像交换键帽一样",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/swapcap",
+        "product_link": "https://www.producthunt.com/r/p/1387818?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ClipStyles",
+        "slug": "clipstyles",
+        "desc": "The video editor for Claude that makes finished reels",
+        "desc_zh": "克劳德的视频编辑器，制作成品卷轴",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/clipstyles",
+        "product_link": "https://www.producthunt.com/r/p/1387313?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Resaved",
+        "slug": "resaved",
+        "desc": "Every post you saved. One library on your Mac",
+        "desc_zh": "您保存的每个帖子。 Mac 上的一个库",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/resaved",
+        "product_link": "https://www.producthunt.com/r/p/1387094?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Geulsoe",
+        "slug": "geulsoe",
+        "desc": "A typewriter diary for 2027 that never leaves your PC",
+        "desc_zh": "永远不会离开您电脑的 2027 年打字机日记",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/geulsoe",
+        "product_link": "https://www.producthunt.com/r/p/1388155?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Jife",
+        "slug": "jife",
+        "desc": "Live English subtitles for Japanese TV, on your Google TV",
+        "desc_zh": "在 Google TV 上观看日本电视节目的实时英文字幕",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/jife",
+        "product_link": "https://www.producthunt.com/r/p/1387118?app_id=339",
         "source": "feed"
       }
     ]
