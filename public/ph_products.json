@@ -1,168 +1,6 @@
 {
-  "updated_at": "2026-12-30T02:24:55",
+  "updated_at": "2026-12-31T02:08:07",
   "days": {
-    "2026-12-23": [
-      {
-        "name": "Flights by The Weather Channel",
-        "slug": "flights-by-the-weather-channel",
-        "desc": "Know why your flight is late, not only that it is",
-        "desc_zh": "Know why your flight is late, not only that it is",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-        "product_link": "https://www.producthunt.com/r/p/1379380?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "n8n Werk",
-        "slug": "n8n-io",
-        "desc": "Run coding agents and bots in one open-source workspace",
-        "desc_zh": "Run coding agents and bots in one open-source workspace",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/n8n-io",
-        "product_link": "https://www.producthunt.com/r/p/1379389?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Railway Express",
-        "slug": "railway-2",
-        "desc": "Give every coding agent its own copy of your cloud stack",
-        "desc_zh": "Give every coding agent its own copy of your cloud stack",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/railway-2",
-        "product_link": "https://www.producthunt.com/r/p/1379387?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Clips Collect",
-        "slug": "clips-collect",
-        "desc": "Chord diagrams that sync to your guitar videos",
-        "desc_zh": "Chord diagrams that sync to your guitar videos",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/clips-collect",
-        "product_link": "https://www.producthunt.com/r/p/1379497?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "PlainReq",
-        "slug": "plainreq",
-        "desc": "Local Git-native .http API client for VS Code & Cursor",
-        "desc_zh": "Local Git-native .http API client for VS Code & Cursor",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/plainreq",
-        "product_link": "https://www.producthunt.com/r/p/1379819?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Stream My Drone",
-        "slug": "dji-live-bridge",
-        "desc": "Live stream your DJI drone from your phone, no computer",
-        "desc_zh": "Live stream your DJI drone from your phone, no computer",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/dji-live-bridge",
-        "product_link": "https://www.producthunt.com/r/p/1379382?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Roblox Build",
-        "slug": "roblox",
-        "desc": "Describe a game and Roblox builds it, right on your phone",
-        "desc_zh": "Describe a game and Roblox builds it, right on your phone",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/roblox",
-        "product_link": "https://www.producthunt.com/r/p/1379336?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "OpenSurgery",
-        "slug": "opensurgery",
-        "desc": "Take over a simulated gallbladder operation in your browser",
-        "desc_zh": "Take over a simulated gallbladder operation in your browser",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/opensurgery",
-        "product_link": "https://www.producthunt.com/r/p/1378929?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Fastdive",
-        "slug": "fastdive",
-        "desc": "Talk to your Mac: it sees your screen and does the work",
-        "desc_zh": "Talk to your Mac: it sees your screen and does the work",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/fastdive",
-        "product_link": "https://www.producthunt.com/r/p/1379516?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "21st",
-        "slug": "21st-dev-the-npm-for-design-engineers",
-        "desc": "Teach your coding agent your design taste",
-        "desc_zh": "Teach your coding agent your design taste",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-        "product_link": "https://www.producthunt.com/r/p/1379328?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Skylight",
-        "slug": "skylight-5",
-        "desc": "The best open source dynamic island for Windows, Mac & Linux",
-        "desc_zh": "The best open source dynamic island for Windows, Mac & Linux",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/skylight-5",
-        "product_link": "https://www.producthunt.com/r/p/1379889?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Airgen",
-        "slug": "airgen",
-        "desc": "Self-improving AI agent teams in your own cloud",
-        "desc_zh": "在您自己的云中自我完善的人工智能代理团队",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/airgen",
-        "product_link": "https://www.producthunt.com/r/p/1378677?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Flights by The Weather Channel",
-        "slug": "the-weather-channel",
-        "desc": "Know why your flight is late, not only that it is",
-        "desc_zh": "了解您的航班延误的原因，而不仅仅是原因",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/the-weather-channel",
-        "product_link": "https://www.producthunt.com/r/p/1379380?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Vercel Racing Club",
-        "slug": "vercel",
-        "desc": "Race against drivers trained by leading AI models",
-        "desc_zh": "与由领先人工智能模型训练的驾驶员比赛",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vercel",
-        "product_link": "https://www.producthunt.com/r/p/1379473?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Loglane",
-        "slug": "polylane",
-        "desc": "Free Open Source observability for you and your agents",
-        "desc_zh": "为您和您的代理提供免费的开源可观察性",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/polylane",
-        "product_link": "https://www.producthunt.com/r/p/1379261?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Hy4.1-flash",
-        "slug": "hunyuan-a13b",
-        "desc": "Tencent's cost-efficient 220B model, 1M context, with vision",
-        "desc_zh": "Tencent's cost-efficient 220B model, 1M context, with vision",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/hunyuan-a13b",
-        "product_link": "https://www.producthunt.com/r/p/1380003?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-24": [
       {
         "name": "Vercel Drives",
@@ -242,6 +80,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/solidcraft",
         "product_link": "https://www.producthunt.com/r/p/1381680?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Anvil",
+        "slug": "anvil-9",
+        "desc": "Train open models with Claude Code, Codex, or any agent",
+        "desc_zh": "使用 Claude Code、Codex 或任何代理训练开放模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/anvil-9",
+        "product_link": "https://www.producthunt.com/r/p/1381815?app_id=339",
         "source": "feed"
       }
     ],
@@ -449,6 +297,16 @@
         "ph_link": "https://www.producthunt.com/products/dinghy-2",
         "product_link": "https://www.producthunt.com/r/p/1385550?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Magic Middle Click",
+        "slug": "magic-middle-click",
+        "desc": "Middle click for the Apple Magic Mouse",
+        "desc_zh": "中键单击 Apple Magic Mouse",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/magic-middle-click",
+        "product_link": "https://www.producthunt.com/r/p/1385859?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-28": [
@@ -610,6 +468,158 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/jife",
         "product_link": "https://www.producthunt.com/r/p/1387118?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Tencent Hy Hypa",
+        "slug": "hunyuan-a13b",
+        "desc": "Coding-agent harnesses, adapted to control robots",
+        "desc_zh": "编码代理线束，适用于控制机器人",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hunyuan-a13b",
+        "product_link": "https://www.producthunt.com/r/p/1387527?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "GitHub Copilot Automations for JetBrains",
+        "slug": "github-copilot",
+        "desc": "Schedule recurring AI coding tasks in JetBrains IDEs",
+        "desc_zh": "在 JetBrains IDE 中安排重复的 AI 编码任务",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/github-copilot",
+        "product_link": "https://www.producthunt.com/r/p/1388999?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "YapShelf",
+        "slug": "yapshelf",
+        "desc": "Turn the AI chats you already have into a second brain",
+        "desc_zh": "将您已有的人工智能聊天变成第二大脑",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/yapshelf",
+        "product_link": "https://www.producthunt.com/r/p/1388924?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "git-jukebox",
+        "slug": "git-jukebox",
+        "desc": "Turn your GitHub commits into a cozy little song",
+        "desc_zh": "将您的 GitHub 提交变成一首温馨的小歌",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/git-jukebox",
+        "product_link": "https://www.producthunt.com/r/p/1388107?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "name": "Wislet",
+        "slug": "wislet",
+        "desc": "Your weather as a small living 3D island",
+        "desc_zh": "你的天气就像一个活生生的 3D 小岛",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/wislet",
+        "product_link": "https://www.producthunt.com/r/p/1390754?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Bloodmotion",
+        "slug": "bloodmotion",
+        "desc": "Open-source software to turn HTML to video without a browser",
+        "desc_zh": "无需浏览器即可将 HTML 转换为视频的开源软件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/bloodmotion",
+        "product_link": "https://www.producthunt.com/r/p/1390441?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "AI USB Hub",
+        "slug": "ai-usb-hub",
+        "desc": "Let your AI agent reboot one USB device at a time",
+        "desc_zh": "让您的 AI 代理一次重新启动一个 USB 设备",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ai-usb-hub",
+        "product_link": "https://www.producthunt.com/r/p/1391005?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Remote for Aware Sessions",
+        "slug": "aware-10",
+        "desc": "Share a live coding agent session with a link",
+        "desc_zh": "通过链接共享实时编码代理会话",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/aware-10",
+        "product_link": "https://www.producthunt.com/r/p/1389133?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "CPM-o Desktop",
+        "slug": "minicpm-4-0",
+        "desc": "Talk to your AI agent while it works",
+        "desc_zh": "当你的人工智能代理工作时与它交谈",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/minicpm-4-0",
+        "product_link": "https://www.producthunt.com/r/p/1390787?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Left on README",
+        "slug": "left-on-readme",
+        "desc": "See how you treat your coding agents, and what they cost",
+        "desc_zh": "了解您如何对待您的编码剂以及它们的费用",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/left-on-readme",
+        "product_link": "https://www.producthunt.com/r/p/1389964?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Tesser",
+        "slug": "tesser-2",
+        "desc": "A cloud machine for every coding agent and worktree",
+        "desc_zh": "适用于每个编码代理和工作树的云机器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/tesser-2",
+        "product_link": "https://www.producthunt.com/r/p/1390446?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Ideogram Canvas",
+        "slug": "ideogram",
+        "desc": "Build reusable AI workflows for image, video and 3D",
+        "desc_zh": "为图像、视频和 3D 构建可重复使用的 AI 工作流程",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ideogram",
+        "product_link": "https://www.producthunt.com/r/p/1389271?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "TapeREC - Cassette Memo",
+        "slug": "taperec-cassette-memo",
+        "desc": "A tactile analog cassette voice recorder for iPhone",
+        "desc_zh": "适用于 iPhone 的触觉模拟盒式录音机",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/taperec-cassette-memo",
+        "product_link": "https://www.producthunt.com/r/p/1389135?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Outpost",
+        "slug": "outpost-7",
+        "desc": "Security for the machines that build software",
+        "desc_zh": "构建软件的机器的安全性",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/outpost-7",
+        "product_link": "https://www.producthunt.com/r/p/1390818?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "workflou",
+        "slug": "workflou",
+        "desc": "AI wrote your app. Now see how it works.",
+        "desc_zh": "人工智能编写了你的​​应用程序。现在看看它是如何工作的。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/workflou",
+        "product_link": "https://www.producthunt.com/r/p/1390485?app_id=339",
         "source": "feed"
       }
     ]
