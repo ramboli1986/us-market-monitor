@@ -1,98 +1,6 @@
 {
-  "updated_at": "2026-12-31T02:08:07",
+  "updated_at": "2027-01-01T02:24:54",
   "days": {
-    "2026-12-24": [
-      {
-        "name": "Vercel Drives",
-        "slug": "vercel",
-        "desc": "Persistent file storage for AI agents without a sandbox",
-        "desc_zh": "无需沙箱即可为 AI 代理提供持久文件存储",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/vercel",
-        "product_link": "https://www.producthunt.com/r/p/1381025?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Comilla",
-        "slug": "comilla",
-        "desc": "Type on your Mac by moving your lips, no microphone",
-        "desc_zh": "通过移动嘴唇在 Mac 上打字，无需麦克风",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/comilla",
-        "product_link": "https://www.producthunt.com/r/p/1381071?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Bun 1.5",
-        "slug": "bun-4",
-        "desc": "Compile TypeScript and JavaScript to native executables",
-        "desc_zh": "将 TypeScript 和 JavaScript 编译为本机可执行文件",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/bun-4",
-        "product_link": "https://www.producthunt.com/r/p/1381076?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "HeyMint",
-        "slug": "hey-mint",
-        "desc": "Open-source voice assistant that lives in your Mac's notch",
-        "desc_zh": "Mac 中的开源语音助手",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/hey-mint",
-        "product_link": "https://www.producthunt.com/r/p/1381362?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Sound Generation in ChatGPT and Codex",
-        "slug": "chatgpt",
-        "desc": "Generate realistic sound for games, videos and animations",
-        "desc_zh": "为游戏、视频和动画生成逼真的声音",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/chatgpt",
-        "product_link": "https://www.producthunt.com/r/p/1380511?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Apps in ElevenCreative",
-        "slug": "elevencreative-by-elevenlabs",
-        "desc": "Turn the creative work you repeat into a one-click tool",
-        "desc_zh": "将您重复的创意工作变成一键工具",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-        "product_link": "https://www.producthunt.com/r/p/1380796?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Neutrino-2",
-        "slug": "neutrino-2",
-        "desc": "Frontier 26B reasoning in 4.8GB",
-        "desc_zh": "4.8GB 前沿 26B 推理",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/neutrino-2",
-        "product_link": "https://www.producthunt.com/r/p/1381637?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "SolidCraft",
-        "slug": "solidcraft",
-        "desc": "Open-source 3D CAD for you and your coding agent",
-        "desc_zh": "为您和您的编码代理提供的开源 3D CAD",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/solidcraft",
-        "product_link": "https://www.producthunt.com/r/p/1381680?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Anvil",
-        "slug": "anvil-9",
-        "desc": "Train open models with Claude Code, Codex, or any agent",
-        "desc_zh": "使用 Claude Code、Codex 或任何代理训练开放模型",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/anvil-9",
-        "product_link": "https://www.producthunt.com/r/p/1381815?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-25": [
       {
         "name": "Google Stitch Skills",
@@ -234,6 +142,16 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/vessel-10",
         "product_link": "https://www.producthunt.com/r/p/1384564?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Notion Custom Blocks",
+        "slug": "notion",
+        "desc": "Build your own tools inside Notion by describing them",
+        "desc_zh": "通过描述在 Notion 中构建您自己的工具",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/notion",
+        "product_link": "https://www.producthunt.com/r/p/1384029?app_id=339",
         "source": "feed"
       }
     ],
@@ -620,6 +538,68 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/workflou",
         "product_link": "https://www.producthunt.com/r/p/1390485?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Firecrawl People Search",
+        "slug": "extract-by-firecrawl",
+        "desc": "Search 250M+ people directly in ChatGPT and Claude",
+        "desc_zh": "直接在 ChatGPT 和 Claude 中搜索超过 2.5 亿人",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/extract-by-firecrawl",
+        "product_link": "https://www.producthunt.com/r/p/1390140?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ActionMeshV2 by Meta",
+        "slug": "meta",
+        "desc": "Turn a video into a moving 3D model",
+        "desc_zh": "将视频变成移动的 3D 模型",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/meta",
+        "product_link": "https://www.producthunt.com/r/p/1389507?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "name": "0security",
+        "slug": "0security",
+        "desc": "Open source AI agents that find and fix security holes",
+        "desc_zh": "发现并修复安全漏洞的开源人工智能代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/0security",
+        "product_link": "https://www.producthunt.com/r/p/1392298?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Stem Fission by Meta",
+        "slug": "meta",
+        "desc": "Split any song into vocals, drums, bass and the rest",
+        "desc_zh": "将任何歌曲分为人声、鼓、贝斯和其余部分",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/meta",
+        "product_link": "https://www.producthunt.com/r/p/1391715?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Unsloth Creative Studio",
+        "slug": "unsloth",
+        "desc": "Create images, video and audio with local AI",
+        "desc_zh": "使用本地 AI 创建图像、视频和音频",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/unsloth",
+        "product_link": "https://www.producthunt.com/r/p/1393047?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "blood-dav",
+        "slug": "blood-dav",
+        "desc": "WebDAV in one binary. Written in Blood.",
+        "desc_zh": "一个二进制文件中的 WebDAV。用血写成的。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/blood-dav",
+        "product_link": "https://www.producthunt.com/r/p/1391870?app_id=339",
         "source": "feed"
       }
     ]
