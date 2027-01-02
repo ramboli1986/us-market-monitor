@@ -1,38 +1,6 @@
 {
-  "updated_at": "2027-01-01T02:24:54",
+  "updated_at": "2027-01-02T02:25:16",
   "days": {
-    "2026-12-25": [
-      {
-        "name": "Google Stitch Skills",
-        "slug": "stitch-by-google",
-        "desc": "Give AI coding agents the power of Google Stitch",
-        "desc_zh": "为 AI 编码代理提供 Google Stitch 的强大功能",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/stitch-by-google",
-        "product_link": "https://www.producthunt.com/r/p/1382806?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Google Flow Agent",
-        "slug": "google-flow",
-        "desc": "Make a 60-second video with voice and music in one chat",
-        "desc_zh": "在一次聊天中制作带有语音和音乐的 60 秒视频",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/google-flow",
-        "product_link": "https://www.producthunt.com/r/p/1382296?app_id=339",
-        "source": "feed"
-      },
-      {
-        "name": "Wee Woo",
-        "slug": "wee-woo",
-        "desc": "A security guard for your MacBook",
-        "desc_zh": "MacBook 的保安",
-        "image": "",
-        "ph_link": "https://www.producthunt.com/products/wee-woo",
-        "product_link": "https://www.producthunt.com/r/p/1382693?app_id=339",
-        "source": "feed"
-      }
-    ],
     "2026-12-26": [
       {
         "name": "Tower of HN",
@@ -427,6 +395,16 @@
         "ph_link": "https://www.producthunt.com/products/git-jukebox",
         "product_link": "https://www.producthunt.com/r/p/1388107?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Claude Live Translation",
+        "slug": "claude",
+        "desc": "Turn one phone into a two-way voice translator",
+        "desc_zh": "将一部手机变成双向语音翻译器",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/claude",
+        "product_link": "https://www.producthunt.com/r/p/1388130?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-29": [
@@ -559,6 +537,36 @@
         "ph_link": "https://www.producthunt.com/products/meta",
         "product_link": "https://www.producthunt.com/r/p/1389507?app_id=339",
         "source": "feed"
+      },
+      {
+        "name": "Metal",
+        "slug": "metal-3",
+        "desc": "Run coding agents in parallel on your Mac",
+        "desc_zh": "在 Mac 上并行运行编码代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/metal-3",
+        "product_link": "https://www.producthunt.com/r/p/1390358?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Convoza",
+        "slug": "convoza-2",
+        "desc": "Every chat app in one Mac window, and help with the reply",
+        "desc_zh": "每个聊天应用程序都在一个 Mac 窗口中，并帮助回复",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/convoza-2",
+        "product_link": "https://www.producthunt.com/r/p/1390383?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Sturdy",
+        "slug": "sturdy-2",
+        "desc": "Workflow automation that doesn't crash in production",
+        "desc_zh": "工作流程自动化不会在生产中崩溃",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/sturdy-2",
+        "product_link": "https://www.producthunt.com/r/p/1389876?app_id=339",
+        "source": "feed"
       }
     ],
     "2026-12-30": [
@@ -600,6 +608,198 @@
         "image": "",
         "ph_link": "https://www.producthunt.com/products/blood-dav",
         "product_link": "https://www.producthunt.com/r/p/1391870?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Kelvin",
+        "slug": "kelvin-2",
+        "desc": "Design circuit boards by hand or by prompt",
+        "desc_zh": "手工或提示设计电路板",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/kelvin-2",
+        "product_link": "https://www.producthunt.com/r/p/1393216?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Blober.io",
+        "slug": "blober-io",
+        "desc": "Move files between 25+ clouds, iCloud and Proton included",
+        "desc_zh": "在超过 25 个云（包括 iCloud 和 Proton）之间移动文件",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/blober-io",
+        "product_link": "https://www.producthunt.com/r/p/1392700?app_id=339",
+        "source": "feed"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "name": "Lucebox",
+        "slug": "lucebox",
+        "desc": "Run your coding agents on a box under your desk",
+        "desc_zh": "在桌子下面的盒子上运行编码代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/lucebox",
+        "product_link": "https://www.producthunt.com/r/p/1394072?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Hum",
+        "slug": "hum-9",
+        "desc": "Let your agents talk to each other",
+        "desc_zh": "让您的代理相互交谈",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/hum-9",
+        "product_link": "https://www.producthunt.com/r/p/1394449?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "ZipTwig",
+        "slug": "ziptwig",
+        "desc": "Self-hosted short links on your own domain",
+        "desc_zh": "您自己的域上的自托管短链接",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/ziptwig",
+        "product_link": "https://www.producthunt.com/r/p/1394476?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "DevRevenue",
+        "slug": "devrevenue",
+        "desc": "Monetize your Chrome extensions, no backend needed",
+        "desc_zh": "通过 Chrome 扩展获利，无需后端",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/devrevenue",
+        "product_link": "https://www.producthunt.com/r/p/1394603?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "meadow",
+        "slug": "meadow-4",
+        "desc": "a computer in a link to build small apps & share them",
+        "desc_zh": "链接中的计算机用于构建小型应用程序并共享它们",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/meadow-4",
+        "product_link": "https://www.producthunt.com/r/p/1393587?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Grumbo",
+        "slug": "grumbo",
+        "desc": "A goblin that forces you back to work when your agent’s done",
+        "desc_zh": "当你的代理人结束后，一个妖精会强迫你回去工作",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/grumbo",
+        "product_link": "https://www.producthunt.com/r/p/1394159?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Audial Audio to MIDI",
+        "slug": "audialmusic-ai",
+        "desc": "Turn any stem into MIDI. 94% of drum notes right.",
+        "desc_zh": "将任何 Stem 转换为 MIDI。 94% 的鼓音正确。",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/audialmusic-ai",
+        "product_link": "https://www.producthunt.com/r/p/1394004?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "DoTell",
+        "slug": "dotell",
+        "desc": "An endless canvas where AI maps out your ideas",
+        "desc_zh": "人工智能绘制出您的想法的无尽画布",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/dotell",
+        "product_link": "https://www.producthunt.com/r/p/1394471?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Skope",
+        "slug": "skope-4",
+        "desc": "Give your AI agent taste in design",
+        "desc_zh": "为您的 AI 代理提供设计品味",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/skope-4",
+        "product_link": "https://www.producthunt.com/r/p/1393436?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Autumn",
+        "slug": "autumn-5",
+        "desc": "Open-source Skydive alternative: control Windows by voice",
+        "desc_zh": "开源 Skydive 替代方案：通过语音控制 Windows",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/autumn-5",
+        "product_link": "https://www.producthunt.com/r/p/1393804?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Graphify",
+        "slug": "graphify-4",
+        "desc": "Shared context for your team and AI coding agents",
+        "desc_zh": "为您的团队和 AI 编码代理提供共享上下文",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/graphify-4",
+        "product_link": "https://www.producthunt.com/r/p/1394070?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Spotyum",
+        "slug": "spotyum",
+        "desc": "See food in a video? Get its name, then order or cook it",
+        "desc_zh": "看到视频中的食物了吗？获取其名称，然后订购或烹饪",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/spotyum",
+        "product_link": "https://www.producthunt.com/r/p/1394253?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "mindmirror",
+        "slug": "mindmirror-4",
+        "desc": "A Mac notes app where your agent answers in the note",
+        "desc_zh": "Mac 笔记应用程序，您的客服人员可以在笔记中进行回答",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/mindmirror-4",
+        "product_link": "https://www.producthunt.com/r/p/1394242?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "StarVessel",
+        "slug": "starvessel",
+        "desc": "A coding agent that shows what went into each model request",
+        "desc_zh": "显示每个模型请求的内容的编码代理",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/starvessel",
+        "product_link": "https://www.producthunt.com/r/p/1393887?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Omi TeamUp",
+        "slug": "omi-teamup",
+        "desc": "AI teammates with their own computer",
+        "desc_zh": "拥有自己电脑的 AI 队友",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/omi-teamup",
+        "product_link": "https://www.producthunt.com/r/p/1393934?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "VM Bridge",
+        "slug": "vm-bridge",
+        "desc": "Run Google Antigravity on cloud VMs that sleep when idle",
+        "desc_zh": "在空闲时休眠的云虚拟机上运行 Google Antigravity",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/vm-bridge",
+        "product_link": "https://www.producthunt.com/r/p/1394454?app_id=339",
+        "source": "feed"
+      },
+      {
+        "name": "Xiaomi-Robotics-2",
+        "slug": "xiaomi",
+        "desc": "One AI model for 200+ real-world robot tasks",
+        "desc_zh": "一个 AI 模型可用于 200 多个现实世界的机器人任务",
+        "image": "",
+        "ph_link": "https://www.producthunt.com/products/xiaomi",
+        "product_link": "https://www.producthunt.com/r/p/1394357?app_id=339",
         "source": "feed"
       }
     ]
